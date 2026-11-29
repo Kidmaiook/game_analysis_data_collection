@@ -2,8 +2,7 @@ name: compressor
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "25 7 2 * *" #Every month 
+
 jobs:
   my_job:
     runs-on: ubuntu-latest
