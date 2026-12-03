@@ -6,6 +6,20 @@
    The schedule heatmap (a CSS grid, not an SVG) registers its own
    exporters through GRDownload.attach(host, { png, csv }).
    ============================================================ */
+/* Chart toolbar: ONE row that holds every per-chart control (zoom a/A/reset
+   and Download). Both used to be absolutely positioned at the same corner of
+   the card, so they stacked on top of each other. As a real grid row of its
+   own it can never overlap the chart, the text, or itself. */
+function grChartTools(host) {
+  let bar = host.querySelector(':scope > .chart-tools');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.className = 'chart-tools';
+    host.insertBefore(bar, host.firstChild);
+  }
+  return bar;
+}
+
 const GRDownload = (() => {
   const STYLE_PROPS = [
     'fill', 'fill-opacity', 'stroke', 'stroke-width', 'stroke-opacity', 'stroke-dasharray',
@@ -163,7 +177,7 @@ const GRDownload = (() => {
      opts.svg: function returning the <svg> to export (defaults to the first chart svg in host).
      opts.png / opts.csv: override exporters (used by the schedule heatmap). */
   function attach(host, opts = {}) {
-    if (!host || host.querySelector(':scope > .dl-wrap')) return;
+    if (!host || host.querySelector(':scope > .dl-wrap, :scope > .chart-tools .dl-wrap')) return;
     const wrap = document.createElement('div');
     wrap.className = 'dl-wrap';
     wrap.innerHTML = `
@@ -177,7 +191,11 @@ const GRDownload = (() => {
         <button type="button" role="menuitem" data-fmt="csv">${tr('dl.csv', 'Data (CSV)')}</button>
       </div>`;
     if (!getComputedStyle(host).position || getComputedStyle(host).position === 'static') host.style.position = 'relative';
-    host.appendChild(wrap);
+    if (host.classList.contains('insight-block')) {
+      grChartTools(host).appendChild(wrap);   // Deep Analysis cards: toolbar row
+    } else {
+      host.appendChild(wrap);                 // modal / GPU card / board keep their own corner
+    }
 
     const btn = wrap.querySelector('.dl-btn');
     const menu = wrap.querySelector('.dl-menu');

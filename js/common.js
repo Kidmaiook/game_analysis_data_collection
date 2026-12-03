@@ -311,17 +311,13 @@ function initSiteZoomControl() {
 document.addEventListener('DOMContentLoaded', initSiteZoomControl);
 
 /* Per-chart zoom: adds a small a/A/reset trio to the top-right corner of a
-   chart card that scales just that chart in place (transform: scale),
-   leaving the rest of the page alone. `wrapEl` is the element to scale;
-   its parent is given an explicit height so scaling up doesn't make it
-   overlap whatever comes after it in normal flow. */
+   chart card that zooms just that chart (by widening it; the card switches to
+   one column while zoomed), leaving the rest of the page alone. */
 const GRAPH_ZOOM_STEPS = [0.75, 1, 1.25, 1.5, 1.75];
 const GRAPH_ZOOM_DEFAULT_IDX = 1;
 function initGraphZoom(hostEl, wrapEl) {
   if (!hostEl || !wrapEl || hostEl.querySelector('.graph-zoom-controls')) return;
   let idx = GRAPH_ZOOM_DEFAULT_IDX;
-  const baseHeight = wrapEl.getBoundingClientRect().height || wrapEl.scrollHeight;
-  wrapEl.style.transformOrigin = 'top left';
 
   const controls = document.createElement('div');
   controls.className = 'graph-zoom-controls';
@@ -331,17 +327,30 @@ function initGraphZoom(hostEl, wrapEl) {
     <button type="button" class="zoom-btn" data-reset="1" title="Reset size" aria-label="Reset size">&#8635;</button>
   `;
   hostEl.style.position = hostEl.style.position || 'relative';
-  hostEl.appendChild(controls);
+  if (hostEl.classList.contains('insight-block') && typeof grChartTools === 'function') {
+    // Deep Analysis cards: share the toolbar row with the Download button
+    // (zoom first, Download last) instead of sitting on top of it.
+    grChartTools(hostEl).insertBefore(controls, grChartTools(hostEl).firstChild);
+  } else {
+    hostEl.appendChild(controls);
+  }
 
   const apply = () => {
     const scale = GRAPH_ZOOM_STEPS[idx];
-    wrapEl.style.transform = `scale(${scale})`;
-    wrapEl.parentElement.style.height = `${baseHeight * scale}px`;
-    wrapEl.parentElement.style.overflow = scale > 1 ? 'auto' : 'visible';
-    // A scaled-up chart needs the full card width to grow into, or it
-    // visually overlaps the text column next to it (transform doesn't
-    // change layout size, only paint) -- so drop to a single column
-    // while zoomed in, same as the site's own narrow-viewport behavior.
+    // Zoom by WIDTH instead of transform:scale. A transform doesn't change the
+    // layout box, so the old code had to guess the new height up front -- and
+    // guessed wrong once the card switched to one column (chart got cropped
+    // at the bottom). With a real width the browser works the height out
+    // itself, so nothing is clipped and nothing can spill onto the next block.
+    wrapEl.style.transform = 'none';
+    wrapEl.style.width = `${scale * 100}%`;
+    wrapEl.style.maxWidth = 'none';
+    const outer = wrapEl.parentElement;
+    outer.style.height = '';
+    outer.style.overflowX = scale > 1 ? 'auto' : 'visible';
+    outer.style.overflowY = 'visible';
+    // A zoomed-in chart needs the whole card width, so drop to one column
+    // while zoomed (same as the narrow-viewport layout).
     hostEl.classList.toggle('graph-zoomed', scale > 1);
   };
   controls.querySelectorAll('[data-dir]').forEach(btn => {

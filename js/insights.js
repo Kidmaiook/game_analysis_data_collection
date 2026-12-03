@@ -765,7 +765,8 @@ function svgScatterChart(points) {
   for (let g = 0; g <= 2; g++) {
     const gx = padL + (innerW * g) / 2;
     const val = Math.round((maxX * g) / 2);
-    xticks += `<text x="${gx.toFixed(1)}" y="${height - padB + 16}" text-anchor="middle" class="chart-axis-label">${fmt(val)}</text>`;
+    const xAnchor = g === 2 ? 'end' : 'middle'; // keep the last tick fully inside the chart
+    xticks += `<text x="${gx.toFixed(1)}" y="${height - padB + 16}" text-anchor="${xAnchor}" class="chart-axis-label">${fmt(val)}</text>`;
   }
   const dots = points.map(p => {
     const tip = `<strong>${escapeHtml(p.game)}</strong><br>${t('ins.q1.tip_x')}: ${fmt(Math.round(p.x))}<br>${t('ins.q1.tip_y')}: ${fmt(Math.round(p.y))}`;
