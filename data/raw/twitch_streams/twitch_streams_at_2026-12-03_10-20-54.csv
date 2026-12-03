@@ -1,0 +1,993 @@
+id,user_id,user_login,game_id,game_name,viewer_count,started_at,language,tags,snapshot_date,snapshot_time,snapshot_day
+321719535200,472066926,theburntpeanut,1753787976,ROB RUN,40774,2026-12-03T00:20:31Z,en,['English'],2026-12-03,10-20-54,Thursday
+321421421150,267160288,caseoh_,509658,Just Chatting,34562,2026-12-03T03:04:20Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321714457440,552120296,zackrawrr,18122,World of Warcraft,25274,2026-12-02T18:41:44Z,en,"['English', 'politics', 'bald', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321481103196,207813352,hasanabi,1867279146,Grand Theft Auto VI,21515,2026-12-02T19:22:29Z,en,"['news', 'politics', 'adhd', 'English', 'GamerRage']",2026-12-03,10-20-54,Thursday
+322528783705,27992608,pikabooirl,18122,World of Warcraft,15070,2026-12-02T23:00:06Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321722353504,36926489,yourragegaming,509658,Just Chatting,13867,2026-12-03T02:25:08Z,en,"['YRG', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321411791198,60056333,tfue,1753787976,ROB RUN,11999,2026-12-02T14:10:18Z,en,"['English', 'Fortnite']",2026-12-03,10-20-54,Thursday
+322527493849,26490481,summit1g,18122,World of Warcraft,11851,2026-12-02T21:15:04Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322577362778,40934651,ludwig,509658,Just Chatting,9181,2026-12-03T02:34:38Z,en,"['English', 'lolcow', 'AIOptedOut', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319807774324,28579002,cellbit,1867279146,Grand Theft Auto VI,8980,2026-12-02T20:21:26Z,pt,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+321418615518,997729120,2xrakai,509658,Just Chatting,8252,2026-12-03T00:39:26Z,en,"['English', 'rakai', 'funny', 'lit', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318547334115,1333550860,deadlocknightshift,2132205352,Deadlock,7518,2026-12-02T20:49:11Z,en,['English'],2026-12-03,10-20-54,Thursday
+321711637472,155601320,jltomy,509658,Just Chatting,6864,2026-12-02T11:40:04Z,fr,"['Français', 'DropsActivés']",2026-12-03,10-20-54,Thursday
+321412564830,128293484,k3soju,513143,Teamfight Tactics,6747,2026-12-02T16:06:38Z,en,['English'],2026-12-03,10-20-54,Thursday
+321722033504,25725272,vinesauce,1867279146,Grand Theft Auto VI,6648,2026-12-03T02:10:03Z,en,"['English', 'lenoverse', 'bingbingwahooman', 'variety', 'pizzarat', 'questionableitalianman', 'solidhog', 'trash', 'Aliens', 'barkfart']",2026-12-03,10-20-54,Thursday
+321480664156,56582404,chrismelberger,9618,Pokémon Trading Card Game,6471,2026-12-02T18:38:32Z,en,"['Loud', 'AlwaysHasBeen', 'English', 'GrownMan', 'BetterThanSamiAtFortnite', 'OldButStillChillLowkey', 'neatdude', 'NoBackseating', 'Unc', 'Charity']",2026-12-03,10-20-54,Thursday
+318541749731,182714869,peereira7,509658,Just Chatting,6162,2026-12-02T10:48:42Z,es,"['Español', 'GANGATHON', 'SUBATHON', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+318773519064,139251406,fanum,1867279146,Grand Theft Auto VI,5711,2026-12-03T02:37:30Z,en,['English'],2026-12-03,10-20-54,Thursday
+321719741024,59635827,supertf,1867279146,Grand Theft Auto VI,5688,2026-12-03T00:30:24Z,en,"['English', 'FleshTuber']",2026-12-03,10-20-54,Thursday
+321480696412,254947119,nattynattlol,21779,League of Legends,5662,2026-12-02T18:42:00Z,en,['English'],2026-12-03,10-20-54,Thursday
+321415442398,40017619,doublelift,21779,League of Legends,5596,2026-12-02T21:14:20Z,en,"['English', 'FurryFriendly', 'Vtuber', 'MoggingExpert', 'looksmaxxing', 'chadmaxxing', 'pngtuber']",2026-12-03,10-20-54,Thursday
+321414991454,660840731,happyhappygal,33214,Fortnite,5493,2026-12-02T20:33:12Z,en,"['Christian', 'Woman', 'Female', 'PlayingWithViewers', 'FamilyFriendly', 'Fortnite', 'ZeroBuild', 'English', 'COSTREAM']",2026-12-03,10-20-54,Thursday
+321716230496,83402203,fuslie,32399,Counter-Strike,5330,2026-12-02T21:10:19Z,en,['English'],2026-12-03,10-20-54,Thursday
+321418806238,936171791,yugi2x,509658,Just Chatting,5269,2026-12-03T00:50:06Z,en,"['English', 'yugi2x', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318014408823,7154733,typicalgamer,33214,Fortnite,5141,2026-12-03T03:05:33Z,en,"['English', 'PC', 'Multiplayer', 'PvP', 'Fortnite']",2026-12-03,10-20-54,Thursday
+315738385134,882546504,ow_esports_jp,515025,Overwatch,5063,2026-12-03T03:02:08Z,ja,"['Esports', '日本語', 'Drops有効']",2026-12-03,10-20-54,Thursday
+319812934772,471175257,facada,509658,Just Chatting,5061,2026-12-03T03:00:15Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+321417670622,23220337,emongg,515025,Overwatch,4978,2026-12-02T23:50:12Z,en,"['English', 'overwatch', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318548285540,48878319,thegrefg,1867279146,Grand Theft Auto VI,4801,2026-12-03T00:37:46Z,es,['Español'],2026-12-03,10-20-54,Thursday
+319647636454,78874179,krokoboss,512953,ELDEN RING,4796,2026-12-02T19:53:15Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+321718618208,151283108,gothamchess,743,Chess,4493,2026-12-02T23:35:09Z,en,['English'],2026-12-03,10-20-54,Thursday
+316424807402,131986952,froggerow,515025,Overwatch,4282,2026-12-02T16:01:43Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319583060965,1165108539,clixoffline,33214,Fortnite,4079,2026-12-02T17:53:52Z,en,"['English', 'Fortnite', 'Clix', 'Lacy', 'StableRonaldo', 'XSET', 'FaZe', 'jynxzi']",2026-12-03,10-20-54,Thursday
+319455430887,45912780,mistafaker,509658,Just Chatting,4019,2026-12-02T11:07:07Z,ru,"['Русский', 'DropsВключены']",2026-12-03,10-20-54,Thursday
+320126371159,119795835,aldo_geo,1867279146,Grand Theft Auto VI,3971,2026-12-02T21:43:31Z,es,"['Español', 'Guapo', 'Nahual', 'Piedrita', 'Hidrocalido', 'Aguascalientes', 'México', 'SingleMotherHunter', 'NiñoNintendo', 'DropsEnable']",2026-12-03,10-20-54,Thursday
+321714826464,120023112,hydron,515025,Overwatch,3872,2026-12-02T19:15:56Z,en,"['Autism', 'Brazilian', 'Dominican', 'DropsEnabled', 'English']",2026-12-03,10-20-54,Thursday
+319575971685,51929371,ml7support,515025,Overwatch,3682,2026-12-02T03:45:38Z,en,"['English', 'gaming', 'overwatch', 'SupportMain', 'DropsEnabled', 'Esports']",2026-12-03,10-20-54,Thursday
+319456981479,821717189,ilrossopiubelloditwitch,509658,Just Chatting,3497,2026-12-02T14:13:47Z,it,"['Italiano', 'ilrosso', 'Cabaret', 'salottino', 'DropAbilitati']",2026-12-03,10-20-54,Thursday
+322574482778,43204993,lilaggy,1122982998,Dark Souls: Remastered,3419,2026-12-02T23:56:37Z,en,['English'],2026-12-03,10-20-54,Thursday
+321717917664,70880222,smoke,65632,DayZ,3186,2026-12-02T22:56:18Z,en,"['English', 'DayZ', 'Adventure', 'Immersion', 'Action', 'Shooter']",2026-12-03,10-20-54,Thursday
+317397053910,116289532,arrowwoods,509658,Just Chatting,3131,2026-12-02T15:49:05Z,ru,"['Русский', 'Чай', 'Лимфа', 'Клетчатка', 'Дети', 'Добро', 'Angrybirds', 'Слайм', 'Безобиден', 'DropsВключены']",2026-12-03,10-20-54,Thursday
+322575105242,167189231,staryuuki,509658,Just Chatting,2995,2026-12-03T00:32:50Z,es,"['Español', 'Yuuki', 'Staryuuki', 'sorteo', 'Cocina', 'Tailandia']",2026-12-03,10-20-54,Thursday
+322573636314,142260777,kumi,766571430,HELLDIVERS 2,2970,2026-12-02T23:00:19Z,en,"['Vtuber', 'Harpy', 'LOUD', 'goodgirl', 'cloaca', 'Divorced17Times', 'gassygirl', 'BushEnjoyer', 'English']",2026-12-03,10-20-54,Thursday
+317454830420,60796327,lasqa,495711,Need for Speed: Most Wanted,2928,2026-12-02T18:17:07Z,ru,"['Русский', 'Геймер', 'Трезвость', 'Озвучка', 'Аукцион', 'Регулярычи', 'RTX5080', 'Нейрохрючево', 'Голосование']",2026-12-03,10-20-54,Thursday
+319808524404,43166942,cateroide,19619,Tibia,2914,2026-12-02T21:43:54Z,pt,"['Português', 'tibia', 'mmorpg', 'rubinot', 'operagx']",2026-12-03,10-20-54,Thursday
+320126231639,38881685,boxbox,513143,Teamfight Tactics,2864,2026-12-02T21:25:06Z,en,['English'],2026-12-03,10-20-54,Thursday
+317449614804,121202124,hadi_ow,515025,Overwatch,2845,2026-12-02T03:13:18Z,en,"['top500', 'german', 'English', 'Reinhardt', 'overwatch', 'OWCS', 'drops', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321718069728,136192832,tminnzy,1867279146,Grand Theft Auto VI,2845,2026-12-02T23:04:20Z,en,"['English', 'GTA6', 'GrandTheftAuto', 'ViceCity', 'StoryMode', 'FirstPlaythrough', 'OpenWorld', 'RockstarGames', 'LiveReactions', 'ADHD']",2026-12-03,10-20-54,Thursday
+320128999127,437396969,jennmcallister,102843409,Relive the Fear: Mistvale Garage,2661,2026-12-03T02:04:50Z,en,"['BeautifulWoman', 'StunninglyBeautiful', 'Mawmaw', 'chill', 'English']",2026-12-03,10-20-54,Thursday
+322698675163,51065352,faide,511224,Apex Legends,2630,2026-12-02T19:19:33Z,en,"['movement', 'solo', 'trios', 'Apex', 'wraith', 'English', 'ADHD']",2026-12-03,10-20-54,Thursday
+321719307232,725072884,yurnboi,509658,Just Chatting,2615,2026-12-03T00:08:55Z,en,"['English', 'yurnboi', 'spanish']",2026-12-03,10-20-54,Thursday
+322700050139,84316241,penta,1867279146,Grand Theft Auto VI,2611,2026-12-02T21:54:19Z,en,"['Educational', 'Socialeating', 'SocialAnxiety', 'AutismSafeZone', 'XXXXL', 'English']",2026-12-03,10-20-54,Thursday
+322527085529,94130217,gingy,1867279146,Grand Theft Auto VI,2565,2026-12-02T20:36:13Z,en,"['English', 'NoSpoilersNoBackseating']",2026-12-03,10-20-54,Thursday
+316867519603,148588540,obormentv,1923895150,Just Weeding,2563,2026-12-03T02:13:11Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+316402088297,542363039,nymphelia,509659,ASMR,2562,2026-12-02T23:01:58Z,en,"['Vtuber', 'Asian', 'Australian', 'Softspoken', 'Woman', 'English', 'ThiccThighsSavesLives', 'asmr', 'AuditoryASMR']",2026-12-03,10-20-54,Thursday
+321418477150,126750144,crystalmolly,1264310518,Marvel Rivals,2538,2026-12-03T00:32:26Z,es,"['Mujer', 'She', 'Español', 'comedia', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+320126111191,145015519,foolish,516575,VALORANT,2488,2026-12-02T21:09:01Z,en,['English'],2026-12-03,10-20-54,Thursday
+321488242268,86224100,pge4,2132205352,Deadlock,2487,2026-12-03T02:36:57Z,en,"['English', 'DidIMentionChill', 'RealBuddha', 'ｃｈｉｌｌ', 'SeriousRolePlay']",2026-12-03,10-20-54,Thursday
+319743502965,63602976,skipnho,1753787976,ROB RUN,2468,2026-12-02T17:45:37Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+322572302682,172390266,hiimsky,515025,Overwatch,2442,2026-12-02T21:13:27Z,en,"['SPEEDSPORT', 'English', 'zarya', 'zarya', 'zarya', 'hi', 'im', 'sky', 'meatball', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318012257015,105584645,zoomaa,1478650472,Call of Duty: Modern Warfare 4,2393,2026-12-02T19:11:15Z,en,['English'],2026-12-03,10-20-54,Thursday
+318547602276,41487980,pauleta_twitch,509658,Just Chatting,2382,2026-12-02T22:35:25Z,fr,"['Français', 'DropsActivés']",2026-12-03,10-20-54,Thursday
+322700303067,148561738,faxuty,498566,Slots,2376,2026-12-02T22:14:45Z,en,['English'],2026-12-03,10-20-54,Thursday
+322574025434,173758090,quarterjade,1867279146,Grand Theft Auto VI,2375,2026-12-02T23:26:51Z,en,['English'],2026-12-03,10-20-54,Thursday
+322524871769,38746172,esfandtv,18122,World of Warcraft,2375,2026-12-02T16:08:11Z,en,"['English', 'NoPixel', 'GTARP', 'Cornwood', 'drops', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317398487766,87481167,voodoosh,1867279146,Grand Theft Auto VI,2367,2026-12-02T18:41:36Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321486485212,55170062,hyoon,509658,Just Chatting,2334,2026-12-03T01:13:29Z,en,"['discomfortstreamer', 'uncomfortablebroadcaster', 'retirementhomefriendly', 'baldpersonality', 'dementiacore', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320128382551,69955030,elfedelobo,1867279146,Grand Theft Auto VI,2330,2026-12-03T01:16:19Z,es,['Español'],2026-12-03,10-20-54,Thursday
+319583050341,1171769612,jynxzi247,499973,Always On,2319,2026-12-02T17:53:15Z,en,"['English', 'jynxzi', 'siege', 'rainbowixsiege', 'caseoh', 'kai']",2026-12-03,10-20-54,Thursday
+321716143840,1054551170,ricci,460630,Rainbow Six Siege,2303,2026-12-02T21:04:17Z,en,"['English', 'DropsActive', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319585789029,266301326,xqn_thesad,138585,Hearthstone,2270,2026-12-02T20:26:35Z,en,['English'],2026-12-03,10-20-54,Thursday
+321414242142,36973271,geega,795788384,Trees Hate You,2221,2026-12-02T19:19:08Z,en,"['English', 'Vtuber', 'Evil', 'CancerSurvivor', 'NoPixel', 'NoPixelV', 'ChillDay']",2026-12-03,10-20-54,Thursday
+318014112887,238498798,kingsman265_twitch,1264310518,Marvel Rivals,2175,2026-12-03T02:12:35Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318540482660,25722719,dakillzor,27546,World of Tanks,2162,2026-12-02T08:19:00Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322572363738,432689780,ravusssss,509658,Just Chatting,2131,2026-12-02T21:18:24Z,fr,"['ravusssss', 'Divertissement', 'Discussions', 'eafc25', 'Football', 'Français', 'EASportsFC26', 'débat', 'ANECTODE', 'gaming']",2026-12-03,10-20-54,Thursday
+317357421653,54742538,karmikkoala,1458157556,Hard Truck 2: King of the Road,2130,2026-12-02T11:31:38Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321718724960,485587109,bonnie,1867279146,Grand Theft Auto VI,2053,2026-12-02T23:41:35Z,en,"['English', 'Normal', 'Bonathan', 'Bonald', 'Fashion']",2026-12-03,10-20-54,Thursday
+321714089696,223191589,tubbo,1422023940,QSMP,2030,2026-12-02T18:05:13Z,en,"['English', 'tubtime', 'sussexgamer', 'cheerfulexpert', 'RealmSMP']",2026-12-03,10-20-54,Thursday
+318771625560,23655287,ssohpkc,1730526563,Killing Floor III,2029,2026-12-02T22:06:06Z,en,"['Moose', 'chill', 'gaming', 'KillingFloor3', 'Commnunity', 'videogame', 'ssoh', 'English']",2026-12-03,10-20-54,Thursday
+315738150510,29528480,greentea,513143,Teamfight Tactics,2001,2026-12-03T01:07:46Z,zh,['中文'],2026-12-03,10-20-54,Thursday
+321483100252,133118594,mingo,460630,Rainbow Six Siege,1976,2026-12-02T22:09:21Z,en,"['English', 'jynxzi', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321719165280,56865374,barbarousking,1435206302,Slay the Spire II,1972,2026-12-03T00:02:32Z,en,"['English', 'BaldWelcome', 'Kaizo', 'GorillaWins', 'memberofparliament', 'bauserhaus']",2026-12-03,10-20-54,Thursday
+318547466980,63675549,kaydop,1867279146,Grand Theft Auto VI,1957,2026-12-02T22:18:43Z,fr,"['Français', 'rocketleague', 'SSL', 'kaydop']",2026-12-03,10-20-54,Thursday
+317361572181,156203554,domenicowaccoo,29056,Knight Online,1951,2026-12-02T20:26:49Z,tr,"['Türkçe', 'TekrarYürüt']",2026-12-03,10-20-54,Thursday
+318012873847,75508096,alpharad,1982936547,Pokémon,1943,2026-12-02T21:46:01Z,en,"['youtube', 'dot', 'com', 'slash', 'alpharad', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318761782104,20694610,towelliee,18122,World of Warcraft,1939,2026-12-01T12:31:26Z,en,"['tank', 'worldofwarcraft', 'English', 'MMORPG', 'wowforever', 'WoWForeverGameplay', 'MarathonStream', 'wowforeverhorde', 'DropsEnabled', 'entertainment']",2026-12-03,10-20-54,Thursday
+320127250903,31062476,fobm4ster,456845141,Zenless Zone Zero,1936,2026-12-02T23:30:14Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318547432419,101572475,mckytv,515024,Diablo IV,1906,2026-12-02T20:56:58Z,de,"['Deutsch', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+322702206683,95055754,diazbiffle,512710,Call of Duty: Warzone,1884,2026-12-03T00:24:53Z,en,"['Warzone', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318773403864,51257099,fryboydb,509658,Just Chatting,1855,2026-12-03T02:23:48Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322531291097,41616317,bigpuffer,1867279146,Grand Theft Auto VI,1794,2026-12-03T01:22:52Z,en,"['jeff', 'English']",2026-12-03,10-20-54,Thursday
+321714103392,24124090,datmodz,515024,Diablo IV,1765,2026-12-02T18:06:32Z,en,"['AMA', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319656724086,582243596,guerreirotetra,19619,Tibia,1754,2026-12-02T20:57:21Z,pt,"['RubinOT', 'DicasParaIniciantes', 'MMORPG', 'Tibia', 'Tetraplegico', 'LiveCoins', 'JogandoComABoca', 'Gaming', 'OTServer', 'DropsOn']",2026-12-03,10-20-54,Thursday
+318013174263,554057125,higgs,33214,Fortnite,1745,2026-12-02T22:59:40Z,en,['English'],2026-12-03,10-20-54,Thursday
+318772861784,163168110,eido,2132205352,Deadlock,1722,2026-12-03T01:14:00Z,en,"['meow', 'mexican', 'English', 'Asian']",2026-12-03,10-20-54,Thursday
+316793593969,119497908,kyo1984123,509658,Just Chatting,1658,2026-12-03T00:47:27Z,zh,"['中文', '時事話題', 'Vtuber', '國際台', '启用掉宝']",2026-12-03,10-20-54,Thursday
+318770283736,248620874,juliakins,9774905,Hela: Of Mice & Magic,1656,2026-12-02T17:23:44Z,en,"['English', 'mommycosplay', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317398754902,70274718,sypeh,1264310518,Marvel Rivals,1646,2026-12-02T19:16:26Z,en,"['Dansk', 'English', 'support', 'strategist', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321487969884,504843877,keemsama_,66082,Games + Demos,1625,2026-12-03T02:24:03Z,en,['English'],2026-12-03,10-20-54,Thursday
+321414162270,151487295,lomein,2132205352,Deadlock,1623,2026-12-02T19:10:29Z,en,"['English', 'deadlock']",2026-12-03,10-20-54,Thursday
+316867117555,162271954,riri_lol,513143,Teamfight Tactics,1616,2026-12-02T23:28:06Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+316290624466,23179441,strippin,1867279146,Grand Theft Auto VI,1581,2026-12-02T15:50:13Z,en,"['English', 'Vtuber', 'RP', 'PingArthur']",2026-12-03,10-20-54,Thursday
+322569493850,31545223,agurin,21779,League of Legends,1567,2026-12-02T16:05:14Z,de,"['Deutsch', 'English']",2026-12-03,10-20-54,Thursday
+322570941658,596031520,fanfan,771448419,AION 2,1550,2026-12-02T19:14:43Z,en,"['English', 'feet', 'fertile', 'anxiety', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319660610806,142125052,sunsetgaiaasmr,509659,ASMR,1543,2026-12-03T02:11:38Z,en,"['English', 'Portuguese']",2026-12-03,10-20-54,Thursday
+322577868122,114942381,coopertv,32399,Counter-Strike,1533,2026-12-03T03:01:56Z,en,['English'],2026-12-03,10-20-54,Thursday
+316425699562,448483289,ponyaaaa,29595,Dota 2,1525,2026-12-03T00:04:47Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+322572168538,53648099,warn,515025,Overwatch,1522,2026-12-02T21:01:54Z,en,"['overwatch', 'Ranked', 'Competitive', 'ADHD', 'Ashe', 'drops', 'English', 'overwatch2', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321409442142,891810381,nahyunworld,509658,Just Chatting,1513,2026-12-02T06:00:36Z,en,"['English', '한국어', 'Korea', 'korean', 'Asian', 'Travel', 'IRL', 'trip', 'Asia', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318013694199,95624475,grizzueisawsome,743,Chess,1491,2026-12-03T00:54:35Z,en,"['chessstream', 'English', 'chess', 'challange', 'geoguessr']",2026-12-03,10-20-54,Thursday
+322700379099,109431309,german_intelligence,27546,World of Tanks,1490,2026-12-02T22:20:44Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319649563622,70075625,silvername,18122,World of Warcraft,1487,2026-12-02T22:20:12Z,ru,"['Русский', 'English', 'cybersport', 'worldrecord', 'DropsВключены']",2026-12-03,10-20-54,Thursday
+318772422872,770768520,esskayuwu,509658,Just Chatting,1480,2026-12-03T00:12:00Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317359777493,44057119,makatao,1753787976,ROB RUN,1467,2026-12-02T17:01:57Z,ru,"['Русский', 'СпасибоЗаКачествоТвич', 'PvP', 'BattleRoyale', 'королевскаябитва']",2026-12-03,10-20-54,Thursday
+320127540567,110623396,nexzou,512710,Call of Duty: Warzone,1458,2026-12-03T00:00:11Z,en,"['English', 'warzone', 'mw3', 'resurgence', 'cdl', 'LOUD', 'rage', 'rebirth', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318770484056,87204022,disguisedtoast,513143,Teamfight Tactics,1424,2026-12-02T18:13:36Z,en,['English'],2026-12-03,10-20-54,Thursday
+316867251187,153034674,alphaazur,1753787976,ROB RUN,1421,2026-12-03T00:22:07Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+315772452080,15027034,zrush,509658,Just Chatting,1419,2026-12-03T02:35:31Z,zh,"['中文', '訂閱免廣告', '启用掉宝']",2026-12-03,10-20-54,Thursday
+319809480948,127863425,rodil,21779,League of Legends,1393,2026-12-02T22:56:38Z,pt,"['Português', 'English', 'proplayer', 'MOBA', 'jungle', 'LGBT', 'petfriendly']",2026-12-03,10-20-54,Thursday
+316269071441,45276816,sliggytv,516575,VALORANT,1383,2026-12-02T21:51:50Z,en,['English'],2026-12-03,10-20-54,Thursday
+321420141534,7010591,uhn,1867279146,Grand Theft Auto VI,1376,2026-12-03T01:56:22Z,en,"['retired', 'unretired', 'English', 'NopixelV']",2026-12-03,10-20-54,Thursday
+322575594458,11824781,themrsark,1273659125,Pestilence,1368,2026-12-03T01:00:25Z,en,"['English', 'NoBackseating']",2026-12-03,10-20-54,Thursday
+316267929937,87803283,the_happy_hob,6756,Crash Bandicoot,1367,2026-12-02T16:33:31Z,en,"['NECK', 'DONK', 'ADHD', 'British', 'English', 'SpanishAsWell']",2026-12-03,10-20-54,Thursday
+318773679192,116673961,lftoxy_val,516575,VALORANT,1355,2026-12-03T02:58:20Z,en,['English'],2026-12-03,10-20-54,Thursday
+319749072117,187404585,vinicius20204,1867279146,Grand Theft Auto VI,1351,2026-12-03T02:54:22Z,pt,"['English', 'Português']",2026-12-03,10-20-54,Thursday
+322578030170,38570357,paizaosemskill,1867279146,Grand Theft Auto VI,1346,2026-12-03T03:10:54Z,pt,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+318771954520,32147593,turinrts,367978322,"Warhammer 40,000: Dawn of War IV",1344,2026-12-02T22:59:54Z,en,"['warhammer', 'RTS', 'English', 'Multiplayer', 'warhammer40k']",2026-12-03,10-20-54,Thursday
+318772413912,26551727,mang0,16282,Super Smash Bros. Melee,1329,2026-12-03T00:10:06Z,en,['English'],2026-12-03,10-20-54,Thursday
+318773797976,43246220,itswill,27471,Minecraft,1326,2026-12-03T03:13:17Z,en,"['English', 'Tomfoolery', 'hijinks', 'wisecracks', 'evil', 'PossibleGasLeak', 'ConfirmedGasLeak', 'VillageIdiot', 'DropsEnabeled']",2026-12-03,10-20-54,Thursday
+320128169815,11001241,kyr_sp33dy,1280401329,Golden Trivia Show,1324,2026-12-03T01:00:06Z,en,['English'],2026-12-03,10-20-54,Thursday
+321418566494,105750155,thimagroo,509658,Just Chatting,1322,2026-12-03T00:37:01Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319462981351,106159308,gronkhtv,1842749272,Moons of Madness,1315,2026-12-02T21:19:43Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+318771807448,42022015,nakkida,32982,Grand Theft Auto V,1311,2026-12-02T22:36:46Z,en,['English'],2026-12-03,10-20-54,Thursday
+316374611688,800587292,guythatdies,1702520304,Path of Exile 2,1309,2026-12-02T20:54:27Z,en,['English'],2026-12-03,10-20-54,Thursday
+321721025504,51454355,secretsleepoversociety,991526531,Milki Delivery,1305,2026-12-03T01:25:40Z,en,"['English', 'LGBTQIAPlus']",2026-12-03,10-20-54,Thursday
+322531140569,103314254,tray,1867279146,Grand Theft Auto VI,1291,2026-12-03T01:14:49Z,en,['English'],2026-12-03,10-20-54,Thursday
+320125621975,46673989,masayoshi,2132205352,Deadlock,1275,2026-12-02T20:01:12Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322700896219,230583557,itskxtlyn,513143,Teamfight Tactics,1271,2026-12-02T22:59:30Z,en,"['English', 'Vtuber', 'ASMR', 'meowmeowmeowmeowmeowmeow', 'ENVtuber', 'ADHD', 'brat']",2026-12-03,10-20-54,Thursday
+321484878300,29795919,nl_kripp,494436328,The Bazaar,1263,2026-12-02T23:58:23Z,en,['English'],2026-12-03,10-20-54,Thursday
+319646994790,636587384,alveussanctuary,272263131,"Animals, Aquariums, and Zoos",1258,2026-12-02T19:12:05Z,en,"['English', 'TogetherForGood', 'DropsEnabled', 'Charity']",2026-12-03,10-20-54,Thursday
+321414985438,31470495,carian,771448419,AION 2,1244,2026-12-02T20:32:32Z,en,"['English', 'Vtuber', 'AION2', '18pluschannel', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322704398427,110276214,cutedog_,1702520304,Path of Exile 2,1237,2026-12-03T02:19:02Z,en,"['English', 'ASMR', 'Vtuber', 'Anime', 'pregnant', 'girl', 'homoerectus', 'Autism', 'findom']",2026-12-03,10-20-54,Thursday
+322703674843,214483682,pattymeza,509658,Just Chatting,1236,2026-12-03T01:46:35Z,es,"['Español', 'pattymeza', 'gtavi', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+321700170976,116706369,mictia00,1032872922,Finals Week ,1230,2026-12-01T22:01:28Z,es,"['Ama', 'comer', 'charlar', 'multijugador', 'espectadores', 'Español']",2026-12-03,10-20-54,Thursday
+321717760736,26696343,coney,11935,"Monsters, Inc.",1217,2026-12-02T22:45:53Z,en,"['English', 'handsome', 'youthful', 'engaging', 'consciencious', 'goodwithpets', 'gaming', 'NOTPREGNANT']",2026-12-03,10-20-54,Thursday
+321415400286,37650924,chiblee,32399,Counter-Strike,1213,2026-12-02T21:10:48Z,en,"['realuncle', 'NZ', 'Ally', 'English']",2026-12-03,10-20-54,Thursday
+322570248538,32093909,ahlaundoh,18122,World of Warcraft,1208,2026-12-02T18:01:42Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318772867672,598826002,tobs,1867279146,Grand Theft Auto VI,1206,2026-12-03T01:14:52Z,en,"['vtuber', 'gluestick', 'batsard', 'tob', 'educacional', 'informative', 'subway5dollarfootlong', 'Walmart', 'English']",2026-12-03,10-20-54,Thursday
+321484045020,414699449,rebeldustypinky,66170,Warframe,1205,2026-12-02T23:10:25Z,en,"['English', 'VarietyStreamer', 'Helldivers', 'Vtuber', 'Arc', 'wow', 'Horror', 'warframe', 'Finals', 'drops']",2026-12-03,10-20-54,Thursday
+319629851238,1510857316,eliasn97_vod,499973,Always On,1200,2026-12-01T11:46:41Z,de,"['Deutsch', 'Wiederholen']",2026-12-03,10-20-54,Thursday
+319462684135,512901888,s_chilla,653624336,Lies of P,1198,2026-12-02T20:55:39Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321415781470,81628627,gladd,1867279146,Grand Theft Auto VI,1194,2026-12-02T21:40:46Z,en,"['English', 'Relatable', 'Chill', 'ChallengeRun', 'Unfiltered']",2026-12-03,10-20-54,Thursday
+320126420183,24174314,zikzlol,516575,VALORANT,1194,2026-12-02T21:50:16Z,en,['English'],2026-12-03,10-20-54,Thursday
+318012643063,64926136,detune,509658,Just Chatting,1192,2026-12-02T20:46:09Z,en,"['lgbtqIa', 'black', 'LGBT', 'horror', 'paranormal', 'English', 'Biracial', 'scary', 'ghosthunting', 'momswelcome']",2026-12-03,10-20-54,Thursday
+322700611163,27787567,iateyourpie,6855,Paper Mario: The Thousand-Year Door,1191,2026-12-02T22:38:36Z,en,"['English', 'PieCommunity', 'Hardcore']",2026-12-03,10-20-54,Thursday
+319742172149,62328653,tftoddy,513143,Teamfight Tactics,1182,2026-12-02T14:04:09Z,pt,"['Português', 'TFT', 'TeamfightsTactics']",2026-12-03,10-20-54,Thursday
+318488098658,51723500,misshardmode,1867279146,Grand Theft Auto VI,1175,2026-12-02T20:40:32Z,en,"['Casual', 'Anxiety', 'noobgamer', 'challenge', 'chill', 'level1', 'yourdad', 'woman', 'English']",2026-12-03,10-20-54,Thursday
+316425900522,693883340,clioaite,509658,Just Chatting,1173,2026-12-03T01:44:44Z,en,"['Vtuber', 'History', 'Chatty', 'Hag', 'LHWHPGFGSGASMRIE', 'Australia', 'English', 'PhaseConnect', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321418523614,25220420,weak3n,2094865572,SMITE 2,1171,2026-12-03T00:34:52Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322698587355,184336761,acie,1867279146,Grand Theft Auto VI,1165,2026-12-02T19:07:13Z,en,"['English', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+318772975704,54989347,fairlight_excalibur,367978322,"Warhammer 40,000: Dawn of War IV",1164,2026-12-03T01:29:33Z,en,"['English', 'UnfathomablyBased', 'Strategy', 'NoPolitics', 'RPG', 'GIGACHAD', 'NonSwearingStreamer', '4X', 'FGC', 'Legendary']",2026-12-03,10-20-54,Thursday
+322701833819,23946146,dolphinchemist,1148684672,Slotbound,1157,2026-12-03T00:00:28Z,en,"['English', 'genius', 'Esperanto', 'NoSpoilers']",2026-12-03,10-20-54,Thursday
+319464885991,1279403264,frostschutz777_,1763263,nanos world,1151,2026-12-03T02:00:55Z,de,"['Zenkai', 'ZenkaiDE', 'NarutoRP', 'Naruto', 'Roleplay', 'RP', 'Anime', 'Deutsch', 'NanosWorld', 'Shinobi']",2026-12-03,10-20-54,Thursday
+316867612147,557633478,dj___shige,509658,Just Chatting,1146,2026-12-03T02:48:51Z,ja,"['日本語', 'DJ', 'GAME', 'Drops有効']",2026-12-03,10-20-54,Thursday
+316866270579,673440976,im_mittiii,21779,League of Legends,1136,2026-12-02T16:58:24Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+320127102423,138094916,sinatraa,2132205352,Deadlock,1135,2026-12-02T23:11:22Z,en,['English'],2026-12-03,10-20-54,Thursday
+320129406807,52891155,lowtiergod,1867279146,Grand Theft Auto VI,1127,2026-12-03T02:38:04Z,en,"['English', 'FORYOUPAGE', 'justchatting', 'lowtiergod', 'drops']",2026-12-03,10-20-54,Thursday
+319656559606,51633358,kennzy,19619,Tibia,1127,2026-12-02T20:37:53Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+321488893148,66967230,skermz,491487,Dead by Daylight,1119,2026-12-03T03:09:31Z,en,"['English', 'meat', 'Balding', 'dbdlover', 'tall', 'cool', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321716999520,277057209,murdercrumpet,499003,VRChat,1111,2026-12-02T21:59:45Z,en,"['Anime', 'ASMR', 'crumpet', 'gaming', 'femboy', 'English', 'Vtuber', 'VR']",2026-12-03,10-20-54,Thursday
+319658403062,509016077,mrconnect10,509658,Just Chatting,1100,2026-12-02T23:24:13Z,pt,"['Lineage', 'pvp', 'Português', 'Leageflegends', 'lineagell', 'Mrconnect10', 'Reposição', 'linegae2', 'gamesstreamer', 'ConversandoEJogando']",2026-12-03,10-20-54,Thursday
+319658144886,187352927,meikodrj,509658,Just Chatting,1097,2026-12-02T23:05:39Z,pt,"['Português', 'PaulinhoLoko', 'alanzoka', 'cellbit', 'loudcoringa', 'bistecone', 'gaules', 'kaicenat', 'ishowspeed', 'yuri22']",2026-12-03,10-20-54,Thursday
+320125785943,138600347,stoopzz,771448419,AION 2,1097,2026-12-02T20:23:40Z,en,"['MMORPG', 'English', 'MMO', 'RPG', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319646816998,25821344,shenpai,23857,Pokémon HeartGold/SoulSilver,1095,2026-12-02T19:01:46Z,en,"['English', 'OhGodHelpMe', 'NoBackseating', 'Bisexual', 'WomenKisser', 'yaoiconnoisseur', 'ADHD', 'TransRights', 'NoGenAI', 'antiGenAI']",2026-12-03,10-20-54,Thursday
+318771314392,526763937,kkatamina,32399,Counter-Strike,1093,2026-12-02T21:10:07Z,en,['English'],2026-12-03,10-20-54,Thursday
+317361243093,1026135703,lesn4ok,29595,Dota 2,1078,2026-12-02T19:40:51Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+320128356439,192352389,julie,26936,Music,1078,2026-12-03T01:14:14Z,en,"['English', 'IRL', 'Musician', 'livemusic', 'acousticpiano', 'piano', 'pianomusic', 'livemusic', 'originalmusic', 'Relaxation']",2026-12-03,10-20-54,Thursday
+320127683543,543631090,gnomonkey,459931,Old School RuneScape,1078,2026-12-03T00:14:15Z,en,"['English', 'OSRS', 'Guidemaker', 'Speedrunner', 'WorldsFirstChaser', 'HCIM', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322526793305,84562480,dishsoap,513143,Teamfight Tactics,1078,2026-12-02T20:05:10Z,en,['English'],2026-12-03,10-20-54,Thursday
+318487433826,426336938,sesuko,515025,Overwatch,1066,2026-12-02T19:56:45Z,es,"['Español', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+322703459931,144448964,risezd,33214,Fortnite,1063,2026-12-03T01:34:34Z,en,['English'],2026-12-03,10-20-54,Thursday
+318489025762,52615982,pieface23,1867279146,Grand Theft Auto VI,1061,2026-12-02T22:09:18Z,en,"['English', 'eafc', 'footballmanager', 'Simulator', 'British', 'supermarketsimulator', 'darts', 'IRL', 'ırl', 'fc27']",2026-12-03,10-20-54,Thursday
+319657211510,197688174,tioorochitwitch,1867279146,Grand Theft Auto VI,1060,2026-12-02T21:49:28Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+317455874644,806175043,lizabaktt,509658,Just Chatting,1060,2026-12-02T20:42:10Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+320129731415,1257065137,canezerraa,516575,VALORANT,1058,2026-12-03T03:01:43Z,en,['English'],2026-12-03,10-20-54,Thursday
+320128704087,236192285,okcrotchney,369252,The Sims 4,1051,2026-12-03T01:41:12Z,en,['English'],2026-12-03,10-20-54,Thursday
+319588810853,36998510,rob2628,515024,Diablo IV,1048,2026-12-03T02:40:54Z,en,"['English', 'Deutsch', 'ARPG', 'DropsEnable', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322702780763,76084292,marymaybe,21779,League of Legends,1048,2026-12-03T00:58:49Z,en,"['English', 'Filipino', 'Asian', 'Comfy']",2026-12-03,10-20-54,Thursday
+319807812468,181743137,xarola_,1867279146,Grand Theft Auto VI,1047,2026-12-02T20:26:09Z,pt,"['lindo', 'Nordeste', 'fortlev', 'Português']",2026-12-03,10-20-54,Thursday
+321418813022,32645411,tampaneversleeps,55453844,Street Fighter 6,1044,2026-12-03T00:50:28Z,en,"['English', 'fgc', 'fighting', 'games', 'fightinggames', 'tournament']",2026-12-03,10-20-54,Thursday
+322574443098,945717679,jadee,516575,VALORANT,1040,2026-12-02T23:54:26Z,en,"['competitive', 'indonesian', 'English', 'fps', 'ADHD', 'ValorantPartner']",2026-12-03,10-20-54,Thursday
+322528915289,1059470859,moonbuvr,499003,VRChat,1026,2026-12-02T23:08:23Z,en,"['ASMR', 'ENVtuber', 'Vtuber', 'feet', 'Latina', 'Español', 'brat', 'mommy', 'ADHD', 'chill']",2026-12-03,10-20-54,Thursday
+321415260254,53741885,crayon_fps,2132205352,Deadlock,1020,2026-12-02T20:59:28Z,en,"['gamer', 'English', 'Vietnamese', 'extremelypassionate', 'richRP', 'eternus', 'deadlock', 'NA']",2026-12-03,10-20-54,Thursday
+319747344117,30672329,felps,509658,Just Chatting,1011,2026-12-03T00:26:09Z,pt,"['Felps', 'Variedade', 'Português', 'FelpsFelps', 'FelpsFelpsFelps', 'FelpsFelpsFelpsFelps', 'FelpsFelpsFelpsFelpsFelps', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319629292646,162757011,leva2k,498592,I'm Only Sleeping,1009,2026-12-01T10:16:30Z,ru,"['Русский', 'GTA']",2026-12-03,10-20-54,Thursday
+321722650336,937051434,benjychavez_,509672,IRL,1007,2026-12-03T02:38:48Z,en,"['English', 'benjychavez']",2026-12-03,10-20-54,Thursday
+322529786073,870681445,braeden,509658,Just Chatting,1003,2026-12-03T00:02:17Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316291009746,163216709,quinnetic,27546,World of Tanks,990,2026-12-02T17:37:15Z,en,"['English', 'Drops', 'WoT', 'WorldofTanks', 'Community', 'Interactive', 'Comedy', 'Sarcasm', 'Chatty', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319583072229,64340525,suun,2067181260,The Legend of Zelda: Ocarina of Time,982,2026-12-02T17:54:22Z,de,"['Musiker', 'Guitar', 'Bass', 'Drums', 'Music', 'Requests', 'Metal', 'Rock', 'Deutsch', 'sauercrowd']",2026-12-03,10-20-54,Thursday
+320124855895,61770627,jenny,771448419,AION 2,982,2026-12-02T18:00:26Z,en,"['English', 'mmo', 'Canadian', 'chill', 'wholesome', 'kpop', 'NewPlayersWelcome', 'cozy', 'DropsEnabeled', 'VarietyStreamer']",2026-12-03,10-20-54,Thursday
+319646556262,810054395,maimaittv,509658,Just Chatting,982,2026-12-02T18:47:02Z,ja,"['日本語', '台灣', 'deadbydaylight', 'dbdcreator', '旅行', 'IRL', '雑談', '中文', 'English', 'Drops有効']",2026-12-03,10-20-54,Thursday
+320128884823,73469143,sonii,18122,World of Warcraft,981,2026-12-03T01:56:47Z,en,"['English', 'Hardcore', 'MMORPG', 'PvP', 'ADHDStreamer', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316375107176,2261919,crream,367978322,"Warhammer 40,000: Dawn of War IV",976,2026-12-03T01:11:53Z,en,"['English', 'LurkerFriendly', 'Jank', 'TwitchAmbassador', 'DadsOfTwitch']",2026-12-03,10-20-54,Thursday
+320127895255,98087706,whatifjulia,1867279146,Grand Theft Auto VI,966,2026-12-03T00:35:57Z,en,"['English', 'pspsps', 'ClosedCaptions', 'LGBTQIAPlus', 'ComfyChaotic', 'FirstPlaythrough']",2026-12-03,10-20-54,Thursday
+318773365464,457124238,adrianachechik_,1867279146,Grand Theft Auto VI,959,2026-12-03T02:18:50Z,en,"['English', 'LGBTQ', 'LGBTQFriendly', 'girlgamer', 'girl', 'magic']",2026-12-03,10-20-54,Thursday
+322530883545,218045682,puddi,509659,ASMR,956,2026-12-03T01:01:39Z,en,"['ParasocialStreamer', 'Unmedicated', 'MisunderstoodGenius', 'Vtuber', 'English', 'uncomfortablestreamer', 'ASMR']",2026-12-03,10-20-54,Thursday
+318772853464,563807568,heyyouvideogame,1867279146,Grand Theft Auto VI,952,2026-12-03T01:12:44Z,en,"['English', 'RP', 'duostream', 'duo', 'Roleplay', 'philosophical', 'Gimmick', 'Juiceman', 'Lemon', 'Lemonsmith']",2026-12-03,10-20-54,Thursday
+321481211100,44858482,mr_mammal,459931,Old School RuneScape,952,2026-12-02T19:32:46Z,en,"['English', 'RecedingHairline', 'AskMeAnything', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321481611484,478290210,sheiden,21779,League of Legends,945,2026-12-02T20:08:36Z,en,"['English', 'LCS', 'Challenger', 'Tagalog', 'pro', 'LEC', 'jungle', 'Rank1', 'Philippines', 'NA']",2026-12-03,10-20-54,Thursday
+318767451096,1305342529,theburntpeanut_247,499973,Always On,943,2026-12-02T06:13:01Z,en,"['Rerun', 'AlwaysOn', 'BUNGULATORS']",2026-12-03,10-20-54,Thursday
+318013987191,408679510,jessu,1669431183,DJs,943,2026-12-03T01:50:54Z,en,"['English', 'House', 'Funk', 'Electronic', 'EDM', 'DJ', 'farts', 'music', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322532451545,20508512,calebhart42,2067181260,The Legend of Zelda: Ocarina of Time,938,2026-12-03T02:20:42Z,en,"['SPEEDRUN', 'SWAG', 'FF7', 'ALLCAPS', 'GENERICTAG', 'WORLDRECORD', 'English', 'MEGAMAN', 'SHINYHUNT', 'ironMON']",2026-12-03,10-20-54,Thursday
+322704855131,1542950169,blackdog_22,1441208453,Once Human,932,2026-12-03T02:41:04Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+315772397552,718820856,ev913,511224,Apex Legends,930,2026-12-03T02:08:28Z,zh,"['中文', '雜談']",2026-12-03,10-20-54,Thursday
+320128317015,82292123,yebshow,509658,Just Chatting,918,2026-12-03T01:10:47Z,en,"['english', 'girl', 'adhd', 'based', 'English', 'Speed', 'Yapper', 'yeb', 'YEB', 'yungelderberry']",2026-12-03,10-20-54,Thursday
+322571530074,96235256,ohtofu,491487,Dead by Daylight,915,2026-12-02T20:07:16Z,en,"['English', 'NoBackseatingAskFirst', 'SpoilersNotAllowed', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319811830260,800249633,pitchularj,29452,Virtual Casino,913,2026-12-03T01:26:47Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+318771843160,60672785,robinsongz,513143,Teamfight Tactics,909,2026-12-02T22:42:49Z,en,['English'],2026-12-03,10-20-54,Thursday
+318486926946,243579697,hakaiwrld,18846,Garry's Mod,907,2026-12-02T19:21:50Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+320128903895,421838340,sashagrey,1867279146,Grand Theft Auto VI,905,2026-12-03T01:58:29Z,en,['English'],2026-12-03,10-20-54,Thursday
+319583587557,601383025,fustler,509658,Just Chatting,903,2026-12-02T18:21:31Z,de,"['flohmarkt', 'reselling', 'anime', 'Deutsch', 'schmeckt', 'Retro', 'vintage', 'Storage', 'StorageHunter', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+320126994519,675283835,uwoslab,509670,Science & Technology,899,2026-12-02T23:00:02Z,en,"['insane', 'English', 'NoBackseating']",2026-12-03,10-20-54,Thursday
+316290119634,59685493,cohh,499973,Always On,897,2026-12-02T13:00:06Z,en,"['ReRun', 'Cozy', 'GoodVibes', 'SFW', 'Parent', 'Chill', 'English']",2026-12-03,10-20-54,Thursday
+321462827228,105458682,bobross,509660,Art,892,2026-12-01T16:25:02Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318014124279,28850398,vio,509658,Just Chatting,870,2026-12-03T02:14:25Z,en,"['English', 'Vtuber', 'ADHD', 'Birthday', 'persian', 'Hasanabi', 'Furry', 'drops', 'h3h3', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321413419358,59573061,detdert,21779,League of Legends,869,2026-12-02T17:50:55Z,en,['English'],2026-12-03,10-20-54,Thursday
+319810291572,196793859,murilinhow,509658,Just Chatting,867,2026-12-02T23:49:43Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+322530200153,547235609,jennsanli,1867279146,Grand Theft Auto VI,860,2026-12-03T00:26:04Z,es,"['Español', 'Gritona', 'Variedad', 'loca', 'esquizofrenica', 'AINSJAIMER']",2026-12-03,10-20-54,Thursday
+318548627811,18641850,lightbringer,2132205352,Deadlock,860,2026-12-02T22:36:30Z,en,['English'],2026-12-03,10-20-54,Thursday
+321484432732,163562674,jankyrondo,509658,Just Chatting,855,2026-12-02T23:33:20Z,en,"['sports', 'Commanders', 'NFL', 'funny', 'funnystream', 'entertaining', 'entertainment', 'English', 'jankyrondo', 'DMV']",2026-12-03,10-20-54,Thursday
+319808605556,124656692,seucreysonreborn,29595,Dota 2,854,2026-12-02T21:51:14Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+321416749662,30666848,hungrybox,504461,Super Smash Bros. Ultimate,853,2026-12-02T22:53:58Z,en,"['English', 'Jigglypuff', 'Español']",2026-12-03,10-20-54,Thursday
+319748391925,926310087,siugeist,32399,Counter-Strike,853,2026-12-03T01:49:36Z,pt,"['Português', 'counterstrike', 'virtualcasino', 'casino', 'counterstrike2', 'CS2']",2026-12-03,10-20-54,Thursday
+317400166870,1608053424,zubarefff_7191302,27471,Minecraft,848,2026-12-03T02:30:49Z,ru,"['Zubarefff', 'Зубареффф', 'Zubarev', 'Зубарев', 'казиноонлайн', 'казинострим', 'стримказино', 'заносынедели', 'slots', 'Трепутин']",2026-12-03,10-20-54,Thursday
+317362875861,1605589544,treputin_lord_4221517,516575,VALORANT,845,2026-12-03T01:44:32Z,ru,"['лорд', 'трепутин', 'казино', 'лудожоп', 'эвелон', 'папич', 'casino', 'Русский', 'хесус', 'Лудоман']",2026-12-03,10-20-54,Thursday
+320124655063,173950952,dubudota,29595,Dota 2,844,2026-12-02T17:22:09Z,en,['English'],2026-12-03,10-20-54,Thursday
+319655052918,62336028,burgaofps,1867279146,Grand Theft Auto VI,844,2026-12-02T17:35:25Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+318013550327,143762141,ezzmoandyoyo,509672,IRL,844,2026-12-03T00:23:18Z,en,"['English', 'MLM', 'IRLStreaming', 'LGBTQ', 'America', 'boyfriend', 'IRL', 'ezzmoandyoyo', 'couple', 'puertorico']",2026-12-03,10-20-54,Thursday
+320128471895,654791928,overezeggs,32399,Counter-Strike,842,2026-12-03T01:23:43Z,en,"['vtuber', 'based', 'English', 'parody', 'cringeandgay', 'darkwoke', 'micowave', 'liar']",2026-12-03,10-20-54,Thursday
+321483626204,705383099,twinkles,32982,Grand Theft Auto V,842,2026-12-02T22:45:55Z,en,"['English', 'NoPixel', 'Latino', 'Vtuber', 'Whitelist', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+321414164574,229056861,kastaclysm,1734648205,DreamWorks Shrek 2 Remastered,840,2026-12-02T19:10:45Z,en,"['Mucinex', 'Snail', 'DistractionOintment', 'WokeUpLikeThis', 'PocketSocket', 'ShrekCanStuffMyHaggis', 'GrandmaBeBlowing']",2026-12-03,10-20-54,Thursday
+319646899686,1500018585,noway24u,21779,League of Legends,829,2026-12-02T19:06:18Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+322701726939,248600377,infume,27471,Minecraft,828,2026-12-02T23:54:16Z,en,"['English', 'Speedrun']",2026-12-03,10-20-54,Thursday
+322530970073,115659124,sanchovies,21779,League of Legends,825,2026-12-03T01:05:52Z,en,['English'],2026-12-03,10-20-54,Thursday
+318772581336,26959170,freakazoid,32399,Counter-Strike,822,2026-12-03T00:35:27Z,en,"['ADHD', 'WORKOUT', '420', 'pro', 'fitness', 'cs', 'English', 'justchatting', 'passion']",2026-12-03,10-20-54,Thursday
+322531775577,1055140844,dnmdota,29595,Dota 2,822,2026-12-03T01:48:51Z,en,"['PMA', 'DnM', 'pro', 'ProfessionalGamer', 'spanish', 'English', 'SEA', 'Chıll', 'Cozy']",2026-12-03,10-20-54,Thursday
+318773675992,664173845,pippa,1798838504,Jurassic World Evolution 3,818,2026-12-03T02:57:43Z,en,"['English', 'yab', '2015was85yearsago', 'vtuber', 'Regarded', 'NTEcreator']",2026-12-03,10-20-54,Thursday
+316798291442,25202416,shuteye_orange,1867279146,Grand Theft Auto VI,817,2026-12-01T12:27:36Z,zh,"['中文', '恐怖遊戲', 'Horror', '恐怖', '燕雲十六聲', 'wherewindsmeet']",2026-12-03,10-20-54,Thursday
+320127451479,735218981,alyb0ba,33214,Fortnite,817,2026-12-02T23:52:29Z,en,"['callofduty', 'mexico', 'English', 'Latina', 'ALYB0BA', 'GIRL', 'girlgamers', 'Goddess', 'spanish', 'exotic']",2026-12-03,10-20-54,Thursday
+318489679970,173713008,waolol1,1753787976,ROB RUN,816,2026-12-02T23:33:47Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+317399526998,174053656,fandercs,29595,Dota 2,812,2026-12-02T21:40:36Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+320128240087,38553197,beaulo,460630,Rainbow Six Siege,809,2026-12-03T01:04:52Z,en,"['English', 'beaulo', 'pro', 'STATE', 'smallpp', 'hugenuts', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317456118868,44442348,finargot,29595,Dota 2,804,2026-12-02T21:43:49Z,ru,"['Русский', 'Пудж']",2026-12-03,10-20-54,Thursday
+318772274520,42896693,jaboodyshow,509658,Just Chatting,799,2026-12-02T23:49:36Z,en,"['news', 'business', 'education', 'ama', 'coop', 'mods', 'retro', 'English', 'VR', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321483930844,738493418,madi2hottyy,509658,Just Chatting,799,2026-12-02T23:03:49Z,en,"['English', 'madi2hottyy', 'IRL', 'streamer', 'justchatting', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320125338071,39464264,aplatypuss,1934479857,Queen's Domain,795,2026-12-02T19:19:36Z,en,"['English', 'seasonofgive', 'seasonofgive']",2026-12-03,10-20-54,Thursday
+320126411479,44426109,redbull,516575,VALORANT,792,2026-12-02T21:49:04Z,en,"['English', 'RedBullGaming', 'RedBull', 'valorant', 'VCT']",2026-12-03,10-20-54,Thursday
+318014050167,24198048,matimi0,367978322,"Warhammer 40,000: Dawn of War IV",782,2026-12-03T02:01:04Z,en,['English'],2026-12-03,10-20-54,Thursday
+318013903607,193424748,ifera9,509659,ASMR,780,2026-12-03T01:33:34Z,en,"['vtuber', 'asmr', 'girlfailure', 'feet', 'earlicking', 'mushroom', 'English', 'weird', 'bakadere']",2026-12-03,10-20-54,Thursday
+319588547045,798314399,tumbluwaitingroom,509658,Just Chatting,779,2026-12-03T01:39:50Z,it,"['Italiano', 'DropAbilitati']",2026-12-03,10-20-54,Thursday
+322529029465,35758713,calebdmtg,2748,Magic: The Gathering,779,2026-12-02T23:16:28Z,en,"['English', 'BeKindToEachOther', 'NOBACKSEATINGPLEASE']",2026-12-03,10-20-54,Thursday
+318535867747,757102582,streamdatabase,2083,RuneScape,776,2026-12-01T17:54:18Z,en,"['English', 'StreamDatabase', 'DropsEnabled', 'Charity', 'twitchtogetherforgood', 'TogetherforGood', 'SeasonofGive', 'TwitchSeasonofGive']",2026-12-03,10-20-54,Thursday
+318011958519,3102991,axialmatt,18791,Ōkami,775,2026-12-02T17:47:12Z,en,"['English', 'Hair', 'VarietyGaming', 'EEEEEEEE', 'SoftAlpha', 'gong', 'Okami', 'OkamiHD', 'Painting']",2026-12-03,10-20-54,Thursday
+319464935143,29188740,fantabobshow,36799602,Clair Obscur: Expedition 33,768,2026-12-03T02:14:49Z,fr,"['Français', 'PyroBarbare', 'BobLennon', 'fantabobshow']",2026-12-03,10-20-54,Thursday
+321420312670,622453208,wehoopinx,509658,Just Chatting,764,2026-12-03T02:03:57Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316804795378,506039737,4rufq,511224,Apex Legends,761,2026-12-03T01:04:28Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+316805044338,472964924,okinawapex,516575,VALORANT,761,2026-12-03T02:45:28Z,ja,"['VALORANT', 'JP', '日本語', 'English', 'okinawa']",2026-12-03,10-20-54,Thursday
+319656926454,214147478,norgannonhh,18122,World of Warcraft,760,2026-12-02T21:19:25Z,es,"['Español', 'MMORPG', 'Argentina', 'Drops', 'PvP', 'Gameplay', 'Noticias', 'Videojuegos', 'wowforever', 'worldofwarcraft']",2026-12-03,10-20-54,Thursday
+319648270438,1298993446,scharo,499634,Crypto,758,2026-12-02T20:34:34Z,en,['English'],2026-12-03,10-20-54,Thursday
+316402370793,115770251,opem,1435206302,Slay the Spire II,754,2026-12-03T01:16:49Z,en,"['defectowns', 'silentsucks', 'English']",2026-12-03,10-20-54,Thursday
+321417700062,22510310,gamesdonequick,2142646770,Silver Pines,749,2026-12-02T23:52:00Z,en,"['English', 'Speedrun']",2026-12-03,10-20-54,Thursday
+318771625304,39249330,mogsy,2014795392,Infinity Nikki,748,2026-12-02T22:06:01Z,en,"['adhd', 'talkstochat', 'ally', 'giveaways', 'interactive', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322576580826,64577558,aliciaxlife,509658,Just Chatting,747,2026-12-03T01:54:57Z,en,"['English', 'VarietyStreamer', 'VarietyGamer', 'aliciaxdeath', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322704753371,141930345,niftski,509508,Super Mario Bros.,746,2026-12-03T02:35:59Z,en,"['Speedrun', 'Speedrunning', 'WRAttempts', 'Mario', 'Gigachad', 'GOAT', 'English']",2026-12-03,10-20-54,Thursday
+316649014891,817971043,w1llyv,509658,Just Chatting,737,2026-12-02T03:55:13Z,ar,"['arabic', 'arab', 'DropsEnabeled', 'العربية', 'تم・تمكين・Drops']",2026-12-03,10-20-54,Thursday
+319658408054,71934478,neskwga,460630,Rainbow Six Siege,737,2026-12-02T23:24:39Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+322577860570,11897156,roflgator,499003,VRChat,737,2026-12-03T03:01:32Z,en,"['English', 'BurgerShot', 'NoPixel']",2026-12-03,10-20-54,Thursday
+319809382516,232730373,odudutips,509672,IRL,736,2026-12-02T22:49:40Z,pt,"['Português', 'odudutips', 'dudutips']",2026-12-03,10-20-54,Thursday
+321715079008,21547838,talkto_megoose,27546,World of Tanks,735,2026-12-02T19:38:27Z,en,"['goodvibes', 'cheers', 'English', 'Canadian', 'Canada', 'EastCoast', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322700241243,111297034,porcelainmaid,1892320206,Am I Nima,735,2026-12-02T22:09:52Z,en,"['VTuber', 'FirstPlaythrough', 'VoiceActing', 'Anime', 'English', 'Horror', 'artist', 'Cozy', 'Doll', 'Dad']",2026-12-03,10-20-54,Thursday
+321419798878,39195935,crispy,509658,Just Chatting,732,2026-12-03T01:38:09Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318480724194,1447297241,gtastyslots,498566,Slots,732,2026-12-01T23:59:40Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+318547601251,119638640,rakanoolive,1753787976,ROB RUN,724,2026-12-02T21:09:56Z,ar,['العربية'],2026-12-03,10-20-54,Thursday
+319656252406,68354829,hardparadox,19619,Tibia,723,2026-12-02T20:00:34Z,pt,"['RubinOT', 'Pokemon', 'Tibia', 'Português']",2026-12-03,10-20-54,Thursday
+321462938716,734132328,timthetatmanvods,499973,Always On,722,2026-12-01T16:40:38Z,en,['English'],2026-12-03,10-20-54,Thursday
+321483798748,149107396,caresapo,21779,League of Legends,722,2026-12-02T22:57:03Z,es,"['Español', 'LoL', 'Vtuber', 'Calvo', 'Furry', 'Therian', 'LGBTQPlus', 'Femboy']",2026-12-03,10-20-54,Thursday
+320127573207,144290352,always_a_failure_,491487,Dead by Daylight,720,2026-12-03T00:02:54Z,en,"['Chill', 'dbd', 'DeadbyDaylight', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317361242581,22950258,zeroji,18122,World of Warcraft,718,2026-12-02T19:40:45Z,en,"['pve', 'learning', 'english', 'bird', 'birdismaster', 'English', 'solo', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319803166836,102786914,cooruja,515025,Overwatch,718,2026-12-02T03:17:29Z,pt,"['SafeSpace', 'Sorteios', 'OWBrasilSorteio', 'Português', 'overwatch', 'AniimoCreator', 'Aniimo', 'MyAniimo', 'OWBRTemporada5', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+322705087835,1485124281,dianagaby04,509658,Just Chatting,717,2026-12-03T02:53:02Z,es,"['English', 'Español', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+321417849950,645498689,paypay,32982,Grand Theft Auto V,716,2026-12-03T00:00:04Z,en,"['English', 'LGBTQ', 'Gay', 'Roleplay']",2026-12-03,10-20-54,Thursday
+321419029086,740545937,tomoeumari,1514404776,Potato Please,714,2026-12-03T01:00:24Z,en,['English'],2026-12-03,10-20-54,Thursday
+317454739540,41995885,webhallen,509658,Just Chatting,714,2026-12-02T18:07:39Z,sv,"['Svenska', 'Webhallen', 'Charity', 'streamhjälpen', 'musikhjälpen']",2026-12-03,10-20-54,Thursday
+321720362720,62965771,mbtyugioh,1119642287,Yu-Gi-Oh! Master Duel,710,2026-12-03T00:58:30Z,en,"['English', 'LGBT', 'MatureLanguage', 'BackseatGamingAllowed', 'yugioh', 'YugiohMasterDuel', 'yugiohTCG', 'readingchat', 'QuirkedUpWhiteBoy', 'Wonky']",2026-12-03,10-20-54,Thursday
+320129405015,217629686,dgthe99,509658,Just Chatting,710,2026-12-03T02:37:55Z,en,"['English', 'dgthe99', 'duketucker', 'GTARP', 'Rerun', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322574189658,36829241,daddydimmutv,1867279146,Grand Theft Auto VI,706,2026-12-02T23:37:48Z,en,"['English', 'Baseball', 'baseballstreamer', 'Football', 'funny', 'fun']",2026-12-03,10-20-54,Thursday
+320129333207,49914195,conterstine,27471,Minecraft,700,2026-12-03T02:32:29Z,es,"['Español', 'English']",2026-12-03,10-20-54,Thursday
+321417850206,96161915,dooleynoted,1414860634,The Binding of Isaac: Repentance,700,2026-12-03T00:00:04Z,en,"['English', 'Vtuber', 'gaming', 'Comedy', 'Spyro']",2026-12-03,10-20-54,Thursday
+321716302944,167124768,t10nat,1867279146,Grand Theft Auto VI,698,2026-12-02T21:15:32Z,en,"['Asian', 'Australia', 'asiangirl', 'Chatty', 'tism', 'ADHD', 'yapper', 'degen', 'VoiceActing', 'English']",2026-12-03,10-20-54,Thursday
+320126175063,215669220,saintsakura,33214,Fortnite,695,2026-12-02T21:17:53Z,en,"['Vtuber', 'ASMR', 'Anime', 'English', 'VerticalStream', 'subathon']",2026-12-03,10-20-54,Thursday
+319747498741,62471807,safiro01,516575,VALORANT,694,2026-12-03T00:38:04Z,es,"['Español', 'drops', 'valorant']",2026-12-03,10-20-54,Thursday
+319807644916,52614128,thedarkness,1867279146,Grand Theft Auto VI,693,2026-12-02T20:05:41Z,pt,"['cs', 'battlefield', 'GTARP', 'GTARP', 'warzone', 'calldofduty', 'Português', 'WARDOGS', 'sniper']",2026-12-03,10-20-54,Thursday
+321420390238,581410479,spoonerdawg,509658,Just Chatting,692,2026-12-03T02:07:25Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318773094744,85093927,rosii,509658,Just Chatting,689,2026-12-03T01:45:00Z,en,"['English', 'Australian', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321418856926,25766032,wintergaming,367978322,"Warhammer 40,000: Dawn of War IV",688,2026-12-03T00:52:51Z,en,"['Chill', 'English', 'Salt', 'RTS', 'Strategy']",2026-12-03,10-20-54,Thursday
+318771630680,763706766,redify,498566,Slots,687,2026-12-02T22:07:02Z,en,"['English', 'catgirl', 'meow', 'oscs', 'catboy', 'femboy', 'NoPixel']",2026-12-03,10-20-54,Thursday
+321722220896,1109821901,lanahcherry,509658,Just Chatting,686,2026-12-03T02:19:01Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319746637429,121361274,paulynhatv,19619,Tibia,685,2026-12-02T23:32:01Z,pt,"['RubinOT', 'Tibia', 'Conversar', 'Knight', 'Jogar', 'Português', 'RPG']",2026-12-03,10-20-54,Thursday
+322532637529,415600627,kitame157,1441208453,Once Human,684,2026-12-03T02:29:52Z,en,"['English', 'Espàñol', 'aniimocreator', 'NarakaBladePoint', 'ONCEHUMANContentCreator', 'NTEcreator', 'GTAVStream', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319642805110,1599272058,hunteratv,19619,Tibia,680,2026-12-01T06:45:24Z,pt,"['Tibia', 'idle', 'MMORPG', 'oldschool', 'freetoplay', 'Português']",2026-12-03,10-20-54,Thursday
+321406609886,197406569,thenicolet,509659,ASMR,680,2026-12-02T02:41:51Z,en,"['English', 'ASMR', 'UWU', 'EGIRL', 'findom']",2026-12-03,10-20-54,Thursday
+318548538724,87510579,adamchico_,847310440,Valor Mortis,680,2026-12-03T01:55:02Z,fr,"['JL', 'DoigTeam', 'GTA', 'GTARP', 'Joblife', 'Français']",2026-12-03,10-20-54,Thursday
+322698854875,136434183,eeveelinh,1867279146,Grand Theft Auto VI,677,2026-12-02T19:45:22Z,es,"['Español', 'Chinese', 'English', '廣東話', 'Cantonese', 'Cosplay', 'English', '中文', '粵語']",2026-12-03,10-20-54,Thursday
+317456706644,52968416,asmodaitv,138585,Hearthstone,677,2026-12-03T02:05:41Z,en,"['English', 'Hearthstone', 'Battlegrounds', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321719921504,139094686,punkdagod,55453844,Street Fighter 6,677,2026-12-03T00:39:06Z,en,"['Tournament', 'English']",2026-12-03,10-20-54,Thursday
+321722295008,24666044,cdewx,498566,Slots,675,2026-12-03T02:22:13Z,en,['English'],2026-12-03,10-20-54,Thursday
+319809768820,187446013,souzasoul,491487,Dead by Daylight,671,2026-12-02T23:15:55Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319809279220,206865739,zanfas_cenegal,509658,Just Chatting,671,2026-12-02T22:41:35Z,pt,"['Português', 'RPG', 'SurvivaI', 'Futebol', 'dota', 'TDAH', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319743321205,96161253,tealzlol,509658,Just Chatting,668,2026-12-02T17:20:42Z,pt,"['Português', 'emo', 'LGBT', 'proplayer', 'LeagueoflegendsWildrift', 'leagueoflegend', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319806199284,73456543,cahos_gaming,771448419,AION 2,666,2026-12-02T16:28:27Z,es,"['Español', 'ARPG', 'drops', 'MMORPG', 'MMO', 'aion2partner', 'AION2', 'Aion', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+316374342504,106013742,pestily,18122,World of Warcraft,665,2026-12-02T19:09:13Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319444486247,61438909,wudijo,515024,Diablo IV,665,2026-12-01T14:17:30Z,en,"['English', 'ARPG', 'Diablo4', 'poe2', 'LastEpoch', 'Isometric', 'RPG', 'Speedrun', 'Educational']",2026-12-03,10-20-54,Thursday
+320127841751,596714492,kyouasmr,509659,ASMR,659,2026-12-03T00:30:47Z,en,"['asmr', 'adhd', 'Comfy', 'mommy', 'SleepAid', 'healing', 'Mature', 'Chatting', 'HAG', 'korean']",2026-12-03,10-20-54,Thursday
+319581663205,251502475,cowfee,515025,Overwatch,657,2026-12-02T16:25:49Z,en,"['English', 'vtuber', 'support', 'kiriko', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319455312743,188614162,gloriamatvien,509658,Just Chatting,657,2026-12-02T10:48:41Z,en,"['irl', 'dance', 'English', 'Chatting', '댄스', 'Русский', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319659379958,29094596,hayashii,1867279146,Grand Theft Auto VI,656,2026-12-03T00:32:00Z,pt,"['Português', 'Brasil', 'PvP', 'fps', 'cod', 'variedades']",2026-12-03,10-20-54,Thursday
+318763128536,1131600178,lirik_247,499973,Always On,654,2026-12-01T18:51:18Z,en,"['English', 'lirik', 'Variety', 'Rerun']",2026-12-03,10-20-54,Thursday
+318013274231,143646010,luckychamu,1867279146,Grand Theft Auto VI,650,2026-12-02T23:23:17Z,en,"['English', 'ADHD', 'warzone', 'rebirth']",2026-12-03,10-20-54,Thursday
+321483830748,62273217,ayofatnap,1867279146,Grand Theft Auto VI,647,2026-12-02T22:58:46Z,en,"['English', 'grateful', 'funny', 'games', 'goofin', 'tucked']",2026-12-03,10-20-54,Thursday
+321420265694,56361303,drgluon,369252,The Sims 4,646,2026-12-03T02:01:36Z,en,"['English', 'BackseatGamingAllowed', 'itsafez', 'funny', 'Cozy', 'wholesome']",2026-12-03,10-20-54,Thursday
+316375225832,76447966,jellyhoshiumi,428189042,IRON NEST: Heavy Turret Simulator,645,2026-12-03T02:05:27Z,en,"['English', 'Vtuber', 'PhaseConnect', 'foid', 'Female', 'girl', 'girlgamer', 'femboy', 'awatism', 'hopemaxxing']",2026-12-03,10-20-54,Thursday
+316692717037,477111082,owbrain,515025,Overwatch,643,2026-12-03T03:10:01Z,ar,"['Arabic', 'العربية', 'تم・تمكين・Drops']",2026-12-03,10-20-54,Thursday
+318773203928,67450965,patstaresat,1867279146,Grand Theft Auto VI,643,2026-12-03T01:59:10Z,en,"['English', 'gaming', 'ObsessiveCompulsive', 'SleepDeprived', 'Dad']",2026-12-03,10-20-54,Thursday
+316867625715,704122424,onigiri,509672,IRL,641,2026-12-03T02:54:39Z,en,"['English', 'Japan', 'Bilingual', 'Chinese', 'Japanese', 'food', 'Cooking']",2026-12-03,10-20-54,Thursday
+321721328864,251125971,natymoon,509659,ASMR,640,2026-12-03T01:38:18Z,es,"['asmr', 'english', 'spanish', 'irl', 'Español']",2026-12-03,10-20-54,Thursday
+320127695959,159143377,stankrat,491931,Escape from Tarkov,639,2026-12-03T00:15:51Z,en,['English'],2026-12-03,10-20-54,Thursday
+316402672745,438944099,hello_kiko,509658,Just Chatting,639,2026-12-03T03:03:09Z,en,"['English', 'Asian', 'korean', 'Japanese', 'Australia', 'Taiwan', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321719400544,12731745,deadlyslob,1867279146,Grand Theft Auto VI,638,2026-12-03T00:13:51Z,en,"['Canada', 'SlightlyAboveAverage', 'English', 'hotdogconversations', '1995FinnishRallyChamp', 'UNC', 'NostraDoofus', 'ToiletVacation', '1440p60fps']",2026-12-03,10-20-54,Thursday
+322575762010,186418297,cherryahrizona,66082,Games + Demos,638,2026-12-03T01:08:41Z,es,"['Español', 'roblox', 'RobloxEspañol', 'LGBTQ', 'Vtuber', 'novelavisual', 'terror']",2026-12-03,10-20-54,Thursday
+322574547674,56642080,shiabun,27471,Minecraft,637,2026-12-03T00:00:06Z,en,"['English', 'bunny', 'Vtuber', 'wet', 'cringe', 'Twunk']",2026-12-03,10-20-54,Thursday
+318489891938,108029226,official__pro,509658,Just Chatting,633,2026-12-03T00:09:29Z,pt,"['Aitum', 'Português', 'chatroulette', 'chatpt', 'omegle', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+320122652503,172312401,nooreax,509658,Just Chatting,633,2026-12-02T08:48:24Z,de,"['Deutsch', 'Arbeitslos', 'notyexpress', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+317456529748,402162586,axellarsen,2067181260,The Legend of Zelda: Ocarina of Time,627,2026-12-03T00:27:51Z,en,"['speedrun', 'zelda', 'oot', 'axel', 'wr', 'WRAttempts', 'English']",2026-12-03,10-20-54,Thursday
+316867272435,884261414,ichinosetohr,516575,VALORANT,626,2026-12-03T00:32:56Z,ja,"['日本語', '集金の悪魔', '4KUltraブス', '日韓通訳ゴッド配信']",2026-12-03,10-20-54,Thursday
+318771772504,22253819,scarra,513143,Teamfight Tactics,624,2026-12-02T22:31:52Z,en,"['English', 'mortdogssecondson', 'water', 'OTV', 'OfflineTV', 'fakefanspodcast', 'asmr', 'fpsprodigy']",2026-12-03,10-20-54,Thursday
+322577183706,564659635,soybranflores,509658,Just Chatting,624,2026-12-03T02:25:03Z,es,"['Español', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+320129488855,213368384,jccaylen,829663749,Devil of the Plague,624,2026-12-03T02:44:12Z,en,['English'],2026-12-03,10-20-54,Thursday
+322574281306,23057278,gassymexican,1867279146,Grand Theft Auto VI,622,2026-12-02T23:43:58Z,en,"['English', 'max', 'gonzalez', 'gassymexican', 'ogtwitch', 'NoBackseatingUnlessAsked', 'NoSpoilersNoBackseating']",2026-12-03,10-20-54,Thursday
+318773009752,865320951,sadgirl,509658,Just Chatting,622,2026-12-03T01:33:03Z,en,"['English', 'news', 'girl', 'Tattoos', 'trending', 'chill', 'Woman', 'DropsEnabled', 'streamoween']",2026-12-03,10-20-54,Thursday
+320128425687,582157315,tuppy,27471,Minecraft,621,2026-12-03T01:19:48Z,en,"['COSPLAY', 'EGIRL', 'LATINA', 'ANGRY', 'Cuban', 'English']",2026-12-03,10-20-54,Thursday
+319456848743,162151864,klupatwins,509658,Just Chatting,621,2026-12-02T14:00:57Z,de,"['Deutsch', 'just', 'chatting', 'zwillinge', 'reactions', 'rp', 'news', 'gaming', 'Diskussion', 'Gruselspiele']",2026-12-03,10-20-54,Thursday
+321723407200,419022345,akatheunre4l,1753787976,ROB RUN,621,2026-12-03T03:15:37Z,en,['English'],2026-12-03,10-20-54,Thursday
+316315495635,20786541,yogscast,509658,Just Chatting,619,2026-12-02T23:10:36Z,en,"['English', 'JingleJam2026', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321414383454,532558261,kumamonster,509672,IRL,619,2026-12-02T19:33:20Z,en,"['IRL', 'Travel', 'English', 'justchatting', 'ADHD', 'NYC', 'NewYorkCity', 'Manhattan', 'thanksgiving', 'Parade']",2026-12-03,10-20-54,Thursday
+321419329758,1114783978,snowcone,1867279146,Grand Theft Auto VI,619,2026-12-03T01:14:50Z,en,"['English', 'ADHD', 'streameruniversity']",2026-12-03,10-20-54,Thursday
+320126353879,85434198,powaslap,13332,Pokémon FireRed/LeafGreen,615,2026-12-02T21:41:01Z,en,"['IronMON', 'KaizoIronMON', 'Pokemon', 'Kaizo', 'Nuzlocke', 'SuperKaizo', 'vtuber', 'SmallAnt', 'pointcrow', 'Ludwig']",2026-12-03,10-20-54,Thursday
+319649555558,1188677689,furo99,1867279146,Grand Theft Auto VI,608,2026-12-02T22:19:24Z,de,"['Deutsch', 'RP']",2026-12-03,10-20-54,Thursday
+319810089076,1073508423,faello1,209738946,Wuthering Waves,608,2026-12-02T23:37:18Z,es,"['Español', 'WutheringWaves', 'Gacha', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+319660421366,159239195,sabrinoca,513143,Teamfight Tactics,607,2026-12-03T01:55:41Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+317445010388,1451311970,badgearena,1433665303,Two Point Museum,606,2026-12-01T12:03:41Z,en,"['English', 'badgedrops', 'BadgeCollectors', 'USA', 'gta6', 'badgedrops', 'oldschoolrunescape', 'twopointmuseum', 'twopointmuseumgameplay', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318487538530,38978803,marco,2067181260,The Legend of Zelda: Ocarina of Time,604,2026-12-02T20:02:04Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+319808172020,35647075,patopapao,31339,Project Zomboid,604,2026-12-02T21:07:29Z,pt,"['Pontual', 'Bonito', 'Fitness', 'Lenhador', 'Português']",2026-12-03,10-20-54,Thursday
+321719002336,266115529,seecatplay,606867561,Smushi Come Home,602,2026-12-02T23:55:45Z,en,"['English', 'VoiceActress', 'SeizureDisorder', 'ISwearALot', 'ADHDHaver', 'AIOptedOut', 'AIDodger', 'FirstPlaythrough', 'SmushiComeHome']",2026-12-03,10-20-54,Thursday
+316800969970,463977359,dgiayenne,509672,IRL,601,2026-12-02T04:44:15Z,zh,"['中文', '英文', '重播']",2026-12-03,10-20-54,Thursday
+322571019482,128105498,n4rrate,516575,VALORANT,601,2026-12-02T19:22:26Z,en,"['English', 'halalmode']",2026-12-03,10-20-54,Thursday
+319748356213,1080334482,cruzslotsofc,29452,Virtual Casino,600,2026-12-03T01:46:49Z,pt,"['Português', 'cassino', 'bet', 'Apostas']",2026-12-03,10-20-54,Thursday
+316402086889,413752272,chromuchromu,626298054,Machine Party,599,2026-12-02T23:01:16Z,en,"['vtuber', 'moe', 'adhd', 'hag', 'English', 'Australia', 'meow', 'trashcat', 'angelicvoice', 'autism']",2026-12-03,10-20-54,Thursday
+319812701940,671922574,lacaluni,509658,Just Chatting,597,2026-12-03T02:37:51Z,es,"['Español', 'Repetir', 'hablando', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+322705254107,1551197034,lasusa0,417752,Talk Shows & Podcasts,593,2026-12-03T03:00:57Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321483877980,43783218,kylebosman,1867279146,Grand Theft Auto VI,593,2026-12-02T23:01:08Z,en,"['English', 'anxious']",2026-12-03,10-20-54,Thursday
+319650134886,601062761,descarlito,32982,Grand Theft Auto V,592,2026-12-02T23:28:01Z,de,"['Deutsch', 'Malta', 'Slots', 'Giveaway', 'Triple7']",2026-12-03,10-20-54,Thursday
+322577195994,190130052,goatr2,1867279146,Grand Theft Auto VI,591,2026-12-03T02:25:43Z,en,"['English', 'tiktok', 'fortnıte', 'Dad', 'Nurse', 'bald']",2026-12-03,10-20-54,Thursday
+318546788579,19013029,carn_,1702520304,Path of Exile 2,591,2026-12-02T20:10:44Z,en,['English'],2026-12-03,10-20-54,Thursday
+321420149086,1614932212,jxoosue,123184772,EA Sports FC 27,590,2026-12-03T01:56:45Z,es,['Español'],2026-12-03,10-20-54,Thursday
+319747988597,485285973,mirys,509659,ASMR,589,2026-12-03T01:16:45Z,pt,"['Português', 'ASMR', 'English', 'Tingles', 'Relaxing', 'Sleep', 'Brasil', 'Tapping', 'Whispering', 'CalmVoice']",2026-12-03,10-20-54,Thursday
+321483767644,6896654,artosis,11989,StarCraft,588,2026-12-02T22:55:22Z,en,"['English', 'starcraft', 'StarCraft2', 'RTS']",2026-12-03,10-20-54,Thursday
+316863439347,199842204,noe_147,509658,Just Chatting,588,2026-12-02T04:37:11Z,zh,"['中文', '启用掉宝']",2026-12-03,10-20-54,Thursday
+316290439762,1017554912,luketheninja,1264310518,Marvel Rivals,587,2026-12-02T14:42:54Z,en,"['English', 'FlankerlyBlessed', 'Deadpool', 'Daredevil', 'Blackcat', 'Spiderman', 'Ironfist', 'Magik', 'Gorr', 'Blackpanther']",2026-12-03,10-20-54,Thursday
+318012011383,42583390,xchocobars,18122,World of Warcraft,587,2026-12-02T18:02:11Z,en,"['English', 'xRizzBars', 'StingerQueen', 'TARJAN', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322575772506,80484610,legendofwinning,518203,Sports,587,2026-12-03T01:09:14Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321421445086,500538599,mole,509658,Just Chatting,582,2026-12-03T03:05:40Z,en,"['irl', 'egirl', 'based', 'women', 'girl', 'feet', 'English', 'singlemom', 'FeetLoversWelcome', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320129759831,114578033,novasobored,1867279146,Grand Theft Auto VI,579,2026-12-03T03:03:39Z,en,"['English', 'gaming', 'NoPixel', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+318771686744,28054687,etalyx,367978322,"Warhammer 40,000: Dawn of War IV",579,2026-12-02T22:16:48Z,en,"['English', 'NoSpoilers', 'NoBackseating', 'VibesBasedTimeouts', 'UnpaidPlaytester']",2026-12-03,10-20-54,Thursday
+321717515104,880562387,rawdogmoon,509658,Just Chatting,577,2026-12-02T22:29:48Z,en,"['English', 'assyrian', 'streameruniversity', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319746681589,68727743,razah,460630,Rainbow Six Siege,576,2026-12-02T23:35:48Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+316804780018,74768886,alex0920x,55453844,Street Fighter 6,574,2026-12-03T00:58:30Z,zh,['中文'],2026-12-03,10-20-54,Thursday
+322525755097,51486023,smokaloke,1725394763,METAL GEAR Ghost Babel,571,2026-12-02T18:08:14Z,en,"['Mature', 'Adventure', 'English', 'Profanity', 'Indie', 'metalgearsolid', 'Zelda', 'DeadWeight']",2026-12-03,10-20-54,Thursday
+322702253147,22916751,bajheera,18122,World of Warcraft,570,2026-12-03T00:27:41Z,en,"['English', 'Warrior', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+315738193262,29066611,yulihong22,19976,MapleStory,569,2026-12-03T01:29:13Z,zh,"['中文', '叉滴娛樂', '抽卡不歪', '超級幸運']",2026-12-03,10-20-54,Thursday
+318772304088,115391948,dhoklalol,21779,League of Legends,567,2026-12-02T23:54:10Z,en,['English'],2026-12-03,10-20-54,Thursday
+321420063710,189297689,gabedotcom1,7232,Phoenix Wright: Ace Attorney - Trials and Tribulations,564,2026-12-03T01:52:13Z,en,"['ADHD', 'gamer', 'progamer', 'English', 'deadweight']",2026-12-03,10-20-54,Thursday
+321487350620,102506019,theresnoee,509672,IRL,563,2026-12-03T01:55:19Z,en,"['English', 'funny', 'Christmas', 'Rerun']",2026-12-03,10-20-54,Thursday
+322570788698,1389671297,shinchan_oficial,1398657661,Anime Squad,561,2026-12-02T19:00:22Z,es,['Español'],2026-12-03,10-20-54,Thursday
+322532578265,29829912,drlupo,1867279146,Grand Theft Auto VI,561,2026-12-03T02:26:59Z,en,"['English', 'Depression', 'Blasting', 'Guys', 'Educational']",2026-12-03,10-20-54,Thursday
+320129726551,103262684,jasonr,32399,Counter-Strike,556,2026-12-03T03:01:27Z,en,['English'],2026-12-03,10-20-54,Thursday
+321482536924,146204792,awd36,18122,World of Warcraft,555,2026-12-02T21:24:32Z,en,"['PvP', 'wowforeverpvp', 'wowforever', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322576012506,48876235,pekinwoof,21779,League of Legends,555,2026-12-03T01:23:23Z,en,['English'],2026-12-03,10-20-54,Thursday
+322698168411,48856368,larxa,65876,Cyberpunk 2077,554,2026-12-02T18:10:00Z,en,"['English', 'ChallengedRunner', 'Vtuber', 'ENVtuber', 'NotAGoat', 'notafemboy']",2026-12-03,10-20-54,Thursday
+318772101720,1477464712,luhliv1,509658,Just Chatting,554,2026-12-02T23:22:33Z,en,"['IRL', 'CookingStream', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321486815324,30184214,shapaz,19976,MapleStory,553,2026-12-03T01:29:02Z,en,['English'],2026-12-03,10-20-54,Thursday
+317399459926,900633547,favorite,32982,Grand Theft Auto V,537,2026-12-02T21:21:36Z,en,"['vrchat', 'Vtuber', 'feet', 'ASMR', 'VR', 'English', 'Gremlin', 'brat', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+316402694633,533244560,tomwalker,1288749557,Dressmaker (2026),537,2026-12-03T03:10:42Z,en,"['grunting', 'honking', 'goingoooooogghhhh', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319653901430,38805734,beltranctz,19619,Tibia,535,2026-12-02T14:11:02Z,en,"['Dropshabilitados', 'Português', 'Tibia', 'English']",2026-12-03,10-20-54,Thursday
+320125941335,1229834254,mikesaboveu,1264310518,Marvel Rivals,533,2026-12-02T20:46:46Z,en,"['humantorch', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316804998514,744183841,chachayourvmom,509672,IRL,533,2026-12-03T02:26:36Z,en,"['English', 'mother']",2026-12-03,10-20-54,Thursday
+318013428087,151819490,keeoh,516575,VALORANT,532,2026-12-02T23:57:46Z,en,"['English', 'adhd', 'trampoline', 'backflip', 'radiant', 'valorant', 'tenz', 'ninja', 'humble']",2026-12-03,10-20-54,Thursday
+322703650267,737803698,gizmoh_ok,509511,Marbles on Stream,531,2026-12-03T01:45:07Z,en,"['English', 'b', 'DINGLENATION', 'MarblesOnSteam', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318772454744,31293153,boltar,509658,Just Chatting,530,2026-12-03T00:17:06Z,en,"['English', 'vegas', 'food', 'DropsEnabled', 'dog', 'IRL']",2026-12-03,10-20-54,Thursday
+316804372082,133605562,heteeel,21779,League of Legends,530,2026-12-02T22:04:04Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+322531988313,711723027,jerseyjerry,1478650472,Call of Duty: Modern Warfare 4,529,2026-12-03T01:59:27Z,en,"['jerseyjerry', 'Bush', 'tellurideBush', 'watchparty', 'CHALLENGERS', 'unshaven', 'English', 'tbush', 'bushgaming']",2026-12-03,10-20-54,Thursday
+322701892059,40968796,lawlman,367978322,"Warhammer 40,000: Dawn of War IV",527,2026-12-03T00:03:48Z,en,['English'],2026-12-03,10-20-54,Thursday
+321486559964,174042222,slevshow,1515862749,Disney Dreamlight Valley,527,2026-12-03T01:17:13Z,en,"['Entertaining', 'Positive', 'PC', 'Funny', 'Adventure', 'Quest', 'English', 'GoodvibesOnly', 'Chattingstream', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319656856822,128775333,coreano,516575,VALORANT,526,2026-12-02T21:11:09Z,en,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+322577801306,910365286,luvokina,491487,Dead by Daylight,525,2026-12-03T02:58:52Z,en,"['English', 'CompDBD', 'deadbydaylight', 'ADHD', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319582166501,106318725,demonzz1,18122,World of Warcraft,522,2026-12-02T16:59:37Z,pl,"['Polski', 'DropyWłączone']",2026-12-03,10-20-54,Thursday
+317361784021,265475151,compl1cs,32399,Counter-Strike,521,2026-12-02T21:06:07Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+322704150875,1527501279,theamericandream32,66082,Games + Demos,520,2026-12-03T02:07:49Z,en,"['English', 'gaming', 'PS5Gamer', 'PS5', 'ＧTA5', 'NBA2K26', 'viralstreams']",2026-12-03,10-20-54,Thursday
+321418888030,152005768,lordnm,2132205352,Deadlock,519,2026-12-03T00:54:23Z,en,"['English', 'persian']",2026-12-03,10-20-54,Thursday
+322527991257,178985519,ceeslay,33214,Fortnite,519,2026-12-02T21:59:47Z,en,['English'],2026-12-03,10-20-54,Thursday
+320128686551,1016183683,fraanticc,33214,Fortnite,518,2026-12-03T01:39:40Z,en,"['English', 'Fortnite']",2026-12-03,10-20-54,Thursday
+321415450718,195166073,hachubby,509672,IRL,517,2026-12-02T21:14:52Z,en,"['English', 'Variety', 'IRL', 'USA', 'gaming', 'korean', 'Cooking', 'music']",2026-12-03,10-20-54,Thursday
+316375130856,569956171,maxiebon1234,138585,Hearthstone,516,2026-12-03T01:23:15Z,en,['English'],2026-12-03,10-20-54,Thursday
+322524787289,238008719,deusamir,1867279146,Grand Theft Auto VI,516,2026-12-02T15:56:25Z,es,"['Español', 'DeusAmir', 'Amir', 'gta', 'gta6', 'gtavi', 'sorteogta6']",2026-12-03,10-20-54,Thursday
+322573884762,489155160,ranboolive,1867279146,Grand Theft Auto VI,514,2026-12-02T23:16:30Z,en,"['unhinged', 'funny', 'ranboo', 'English']",2026-12-03,10-20-54,Thursday
+322577600730,816102664,texplaysss,1478650472,Call of Duty: Modern Warfare 4,514,2026-12-03T02:47:53Z,en,"['funny', 'trolling', 'comedian', 'youtuber', 'mw3', 'bo6', 'BO7', 'calldofduty', 'mw4', 'Pokémon']",2026-12-03,10-20-54,Thursday
+322700941147,809483167,thefancieman,491487,Dead by Daylight,513,2026-12-02T23:01:34Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320129141207,76735118,lord_zath,32502,World of Warships,512,2026-12-03T02:16:43Z,en,"['Drops', 'PlayingWithViewers', 'English', 'AsianAmerican', 'amouranth', '2KPartner', 'CapcomCreator', 'BandaiNamcoCreator', 'Chıll', 'seasonofgive']",2026-12-03,10-20-54,Thursday
+319812344052,42686036,lolmechs,21779,League of Legends,507,2026-12-03T02:06:16Z,es,"['Vtuber', 'EvasorDeImpuestos', 'Español', 'leagueoflegeneds']",2026-12-03,10-20-54,Thursday
+321714476128,166633913,loldonatello,1264310518,Marvel Rivals,507,2026-12-02T18:43:29Z,en,"['top500', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321485848540,509183069,gadamou10_,123184772,EA Sports FC 27,507,2026-12-03T00:45:26Z,en,['English'],2026-12-03,10-20-54,Thursday
+318762894296,7832442,rifftrax,499973,Always On,506,2026-12-01T17:54:48Z,en,['English'],2026-12-03,10-20-54,Thursday
+319812861684,1320982506,mariiontk,33214,Fortnite,501,2026-12-03T02:52:59Z,pt,"['PS5', 'madrugada', 'Português', 'IRL', 'Gameplay', 'Inglés', 'ptbr', 'Fortnite', 'FORTNITEZEROBUIILDS', 'tokenfortnite']",2026-12-03,10-20-54,Thursday
+322532370649,53671473,peegtv,509658,Just Chatting,501,2026-12-03T02:16:47Z,en,"['SomeBros', 'PG', 'RatedPG', 'ToxicGang', 'physicalgamerz', 'English', 'SpanishEnglish', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322527253209,276168724,sunshinebread,2014795392,Infinity Nikki,500,2026-12-02T20:53:59Z,en,"['English', 'Sisyphus', 'Sojourn', 'tracer', 'unemployed', 'NEET', 'LOUD', 'obnoxious', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316426108138,21681549,pgl,32399,Counter-Strike,500,2026-12-03T03:18:53Z,en,"['Esports', 'English']",2026-12-03,10-20-54,Thursday
+320129242071,192765805,kaivtuber,509658,Just Chatting,499,2026-12-03T02:24:55Z,en,"['Vtuber', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320129307991,572435780,onceuponem,32542,Persona 4 Golden,499,2026-12-03T02:30:27Z,en,['English'],2026-12-03,10-20-54,Thursday
+320126453847,245488727,vulture_ow,515025,Overwatch,496,2026-12-02T21:55:11Z,en,"['English', 'Competitive', 'fps', 'junkrat', 'SewerRat', 'overwatch', 'hashtagawesome']",2026-12-03,10-20-54,Thursday
+322530698969,553831447,eros,626298054,Machine Party,493,2026-12-03T00:53:43Z,en,"['English', 'ADHD', 'Furry', 'mpreg', 'Horror', 'Vtuber', 'scary', 'LGBTQ']",2026-12-03,10-20-54,Thursday
+316805104882,207004819,takadakenshi19851216,509658,Just Chatting,491,2026-12-03T03:08:51Z,ja,"['高田健志', '日本', '日本語', 'Drops有効']",2026-12-03,10-20-54,Thursday
+319812012660,189139646,buerinho,21779,League of Legends,491,2026-12-03T01:38:59Z,pt,"['Português', 'ADC', 'buero', 'bootcamp', 'Challenger', 'ADCARRY', 'Coreia', 'pro']",2026-12-03,10-20-54,Thursday
+320128996183,642344820,radiaactive,509658,Just Chatting,489,2026-12-03T02:04:35Z,en,"['Vtuber', 'English', 'engineer', 'Scientist', 'ADHD', 'monstergirl', 'Scorpion', 'Tsundere', 'subathon', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316291643602,55782451,sideshow,516575,VALORANT,488,2026-12-02T20:30:37Z,en,['English'],2026-12-03,10-20-54,Thursday
+321418247390,194968031,johnsenn,1753787976,ROB RUN,485,2026-12-03T00:20:22Z,en,['English'],2026-12-03,10-20-54,Thursday
+317355256661,66628850,arrav,1867279146,Grand Theft Auto VI,482,2026-12-01T22:59:23Z,en,"['English', 'Norway', 'powerlifter', 'Travel', 'IRL', 'Adventure', 'Dreamhack', 'Sweden', 'Survival']",2026-12-03,10-20-54,Thursday
+319659302262,154843490,isaroza_,509658,Just Chatting,482,2026-12-03T00:27:10Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+320127613655,782947440,policechasenetwork,509658,Just Chatting,482,2026-12-03T00:07:15Z,en,"['English', 'feet', 'gta6', 'gta', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322533027033,99169317,xeppaa,516575,VALORANT,480,2026-12-03T02:49:17Z,en,['English'],2026-12-03,10-20-54,Thursday
+322574835162,576223367,trooperslivers,32982,Grand Theft Auto V,480,2026-12-03T00:17:09Z,en,"['english', 'fps', 'English', 'TARP', 'TARPPartnered', 'WhiskeyBendRP', 'gta']",2026-12-03,10-20-54,Thursday
+321486220764,839473171,mapletakes,509658,Just Chatting,479,2026-12-03T01:02:00Z,en,"['hasanabi', 'canada', 'marxism', 'israel', 'palestine', 'socialism', 'politics', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322531493977,135175880,genburten,511224,Apex Legends,479,2026-12-03T01:33:16Z,en,"['English', 'apex', 'Controller', 'apexrankedgrind', 'apexlegends']",2026-12-03,10-20-54,Thursday
+321414014430,212682921,bobbypoffgaming,1867279146,Grand Theft Auto VI,479,2026-12-02T18:55:08Z,en,"['ScarfSquad', '7tv', 'English']",2026-12-03,10-20-54,Thursday
+321716304096,23524577,swifty,18122,World of Warcraft,478,2026-12-02T21:15:37Z,en,"['English', 'swifty', 'warcraft', 'worldofwarcraft', 'worldofwarcraft', 'pvp', 'oneshot', 'IRL', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321478039516,184147110,olesyaliberman,509658,Just Chatting,477,2026-12-02T12:13:02Z,en,"['English', 'GrandTheftAuto6', 'gta6', 'gta', 'GTAVI', 'USA', 'Canada', 'Drops', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322705008219,582059483,vadriss,32982,Grand Theft Auto V,477,2026-12-03T02:48:57Z,en,"['English', 'Gay', 'femboy', 'LGBTQPlus', 'twitchprideguild', 'NoPixel']",2026-12-03,10-20-54,Thursday
+321421517662,935147817,muvaellaivy,1867279146,Grand Theft Auto VI,477,2026-12-03T03:09:38Z,en,['English'],2026-12-03,10-20-54,Thursday
+316793631729,623981355,piapiufo,1867279146,Grand Theft Auto VI,475,2026-12-03T01:02:54Z,en,"['English', 'Vtuber', 'Japan', 'ADHD', 'Yapper', 'Chatty', 'Bratty', 'Gremlin', 'LGBTQ', 'sillylittleguy']",2026-12-03,10-20-54,Thursday
+322527176281,28036688,trick2g,21779,League of Legends,472,2026-12-02T20:45:53Z,en,"['English', 'BALDINGLMAO', 'Dad', 'DadGamer', 'boomer', 'Balding']",2026-12-03,10-20-54,Thursday
+320125535191,270155653,jennybeartv,32982,Grand Theft Auto V,470,2026-12-02T19:48:34Z,en,"['Asian', 'Roleplay', 'Vtuber', 'Educational', 'NoPixelV', 'English', 'DadsWelcome']",2026-12-03,10-20-54,Thursday
+321480298332,69906737,chocotaco,18122,World of Warcraft,469,2026-12-02T17:59:31Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319744584437,112002030,faturetosl,21779,League of Legends,469,2026-12-02T20:09:12Z,pt,"['league', 'leagueoflegends', 'lol', 'moba', 'jogos', 'Portugues', 'Português', 'LGBT']",2026-12-03,10-20-54,Thursday
+318013675767,145782909,saeko,509658,Just Chatting,468,2026-12-03T00:50:30Z,en,"['Vtuber', 'English', 'ENVtuber', 'Anime', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317398975574,462182129,4ivan,29595,Dota 2,467,2026-12-02T19:48:41Z,ru,"['Русский', 'dota', 'English', 'дота', 'Лысый', 'смех']",2026-12-03,10-20-54,Thursday
+322533031641,610611496,blou,509658,Just Chatting,467,2026-12-03T02:49:29Z,en,"['viral', 'funny', 'English', 'SN', 'LIVESPORT', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319660967926,1078196221,rapososlots,29452,Virtual Casino,464,2026-12-03T02:42:45Z,pt,"['Português', 'cassino', 'slots', 'bet', 'aposta']",2026-12-03,10-20-54,Thursday
+319811271668,47192225,tacocs,32399,Counter-Strike,462,2026-12-03T00:50:46Z,pt,"['Brazil', 'counterstrike', 'Português', 'taco', 'tacocs', 'CS2']",2026-12-03,10-20-54,Thursday
+318549844451,55713896,fahhkies,18122,World of Warcraft,461,2026-12-03T01:35:07Z,es,"['Español', 'Vakis', 'Tak', 'Keky', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+319658512118,280036741,rafaao,1867279146,Grand Theft Auto VI,460,2026-12-02T23:32:44Z,pt,"['Português', 'rp', 'OESTERP', 'oeste']",2026-12-03,10-20-54,Thursday
+322576918746,73463218,brawlpro,538054672,TEKKEN 8,460,2026-12-03T02:11:52Z,en,"['depressed', 'haha', 'bipolar', 'Unhygienic', 'English', 'happy']",2026-12-03,10-20-54,Thursday
+316402273769,50191268,crayator,1867279146,Grand Theft Auto VI,459,2026-12-03T00:34:54Z,en,"['overthetop', 'English']",2026-12-03,10-20-54,Thursday
+322574088282,120977175,chrisnxtdoor,1867279146,Grand Theft Auto VI,459,2026-12-02T23:30:52Z,en,"['AMP', 'English', 'worldwide', 'Chrisnxtdoor', 'Black', 'streameruniversity', 'streameruniversity2026']",2026-12-03,10-20-54,Thursday
+322532648665,698164435,onexxgg,491168,Clash Royale,458,2026-12-03T02:30:18Z,es,"['OneXx', 'Latino', 'EnEspañol', 'clashroyale', 'onex', 'videiojuegos', 'Español']",2026-12-03,10-20-54,Thursday
+322577684570,114402277,aruuu,509658,Just Chatting,458,2026-12-03T02:52:32Z,en,"['English', 'Muslim', 'Woman', 'Autism', 'meow', 'kitty', 'insane', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317394477398,1290767200,venom8776,1867279146,Grand Theft Auto VI,458,2026-12-02T08:30:25Z,en,"['English', 'gta', 'Gta6', 'GTA6', 'money', 'bestintheworld']",2026-12-03,10-20-54,Thursday
+316375238504,245910945,sinuuki,509658,Just Chatting,457,2026-12-03T02:10:30Z,en,"['Vtuber', 'Horror', 'artist', 'zombie', 'English', 'Autism', 'SouthAfrica', 'Australia', 'Freak', 'Tomboy']",2026-12-03,10-20-54,Thursday
+321486047068,40043146,t666ommy,417528,Albion Online,457,2026-12-03T00:55:32Z,en,"['PvP', 'English', 'NA', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318544478564,580985449,jizonn,32399,Counter-Strike,457,2026-12-02T18:06:49Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+319648785254,152689574,derkc,123184772,EA Sports FC 27,455,2026-12-02T21:11:34Z,de,"['DerKc', 'Deutsch']",2026-12-03,10-20-54,Thursday
+321487741532,508056306,shamnyc,509658,Just Chatting,455,2026-12-03T02:12:53Z,en,"['English', 'shamnyc', 'STK', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319812265972,1461832395,digitalcrewlive,1441208453,Once Human,455,2026-12-03T01:59:31Z,es,"['digitalcrewlive', 'NarakaBladePoint', 'Español', 'oncehuman', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+319660448502,152904586,brunablince,32982,Grand Theft Auto V,454,2026-12-03T01:57:59Z,pt,"['Português', 'GTARP', 'Dragona', 'GTAV', 'android', 'Imersão', 'complexo', 'travessia', 'rockstar', 'gtavı']",2026-12-03,10-20-54,Thursday
+319660653686,703263403,pardalflexlolo,33214,Fortnite,453,2026-12-03T02:15:31Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+322703661147,476830379,angelz,491487,Dead by Daylight,450,2026-12-03T01:45:49Z,en,"['English', 'Competitive', 'cynic', 'dbd', 'X9', 'CompDBD', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320129523031,902183508,kriss_drummer,26936,Music,449,2026-12-03T02:46:51Z,en,"['English', 'Rock', 'Metal', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322703780059,320878,protonjon,43579844,Lego & Brickbuilding,448,2026-12-03T01:52:09Z,en,"['English', 'Canada', 'Retro', 'Modern', 'Variety', 'AcquiredTaste', 'FlyFree', 'Glitched', 'PsychologicalHorror', 'TechnicalDifficulties']",2026-12-03,10-20-54,Thursday
+321488397660,684393848,raud,509658,Just Chatting,446,2026-12-03T02:44:39Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321720904800,56625428,sentry,32982,Grand Theft Auto V,444,2026-12-03T01:20:23Z,en,"['English', 'VoiceActing', 'Roleplay', 'IRL', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+320123762903,104410477,humzh,498592,I'm Only Sleeping,443,2026-12-02T13:47:52Z,en,['English'],2026-12-03,10-20-54,Thursday
+321486738780,529705123,shvfty__,509658,Just Chatting,443,2026-12-03T01:25:21Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322572642650,590972300,rangerns,2132205352,Deadlock,442,2026-12-02T21:43:10Z,en,"['English', 'skill', 'Competitive', 'sweat', 'fps', 'deadlock', 'drops', 'Educational', 'educationalgameplay', 'AMA']",2026-12-03,10-20-54,Thursday
+316867099507,132763830,kincho0211,972169128,DRAGON QUEST MONSTERS: The Withered World,442,2026-12-02T23:19:51Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+320126103127,38433240,shahzam,1867279146,Grand Theft Auto VI,437,2026-12-02T21:07:46Z,en,['English'],2026-12-03,10-20-54,Thursday
+322531828185,1111930352,socksish,491487,Dead by Daylight,437,2026-12-03T01:51:29Z,en,"['Golf', 'dbd', 'comfy', 'English', 'Chatty', 'SurvivorMain', 'dontshowmeyourtoes', 'dbdcreator', 'sillymaxxing', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321419074014,961444892,kalelsumisu,509658,Just Chatting,437,2026-12-03T01:02:04Z,en,"['cozy', 'chill', 'comfort', 'youtuber', 'english', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317399489110,164695671,sunshineg0d,32399,Counter-Strike,437,2026-12-02T21:29:35Z,ru,"['Русский', 'CS2', 'faceit10lvl']",2026-12-03,10-20-54,Thursday
+319461326951,165897730,lame,1753787976,ROB RUN,435,2026-12-02T19:19:27Z,en,"['Drops', 'LameBR', 'Lame', 'EngIish', 'English']",2026-12-03,10-20-54,Thursday
+322575565914,125387632,amouranth,509658,Just Chatting,432,2026-12-03T00:59:32Z,en,"['English', 'IRL', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318546571492,651300906,dvniel_play,32982,Grand Theft Auto V,430,2026-12-02T20:47:26Z,fr,"['Français', 'gta', 'gta6gameplay', 'gta6', 'gta6rp', 'GTA6Leak', 'gta6trailer', 'GTA6STREAM']",2026-12-03,10-20-54,Thursday
+318773324120,4073179,shofu,1931693784,Pokémon Champions,428,2026-12-03T02:13:06Z,en,['English'],2026-12-03,10-20-54,Thursday
+316791527537,81296754,detonator_robin,972169128,DRAGON QUEST MONSTERS: The Withered World,428,2026-12-02T12:36:14Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+315749482607,29826549,bebelolz,21779,League of Legends,426,2026-12-03T02:17:12Z,zh,['中文'],2026-12-03,10-20-54,Thursday
+321463676892,1149282473,math6tv,509658,Just Chatting,425,2026-12-01T18:01:08Z,fr,"['Français', 'Québec', 'Quebec', 'fr', 'qc', 'IRL', 'DropsActivés']",2026-12-03,10-20-54,Thursday
+322555001434,55899594,corgicam,498592,I'm Only Sleeping,424,2026-12-01T14:07:59Z,en,"['English', 'Vtuber', 'Furry', 'LGBTQIAPlusAlly', 'short', 'LOUD', 'Interactive', 'ClosedCaptions', 'subathon', 'Yapper']",2026-12-03,10-20-54,Thursday
+318773477208,63029227,melizande,489201,Titanfall 2,424,2026-12-03T02:32:42Z,en,"['English', 'Vtuber', 'VoiceActing', 'Anime', 'Gamer', 'Comfy', 'Female', 'ENVtuber', 'Misfit', 'Melizande']",2026-12-03,10-20-54,Thursday
+321419533278,521990982,player5,2067181260,The Legend of Zelda: Ocarina of Time,424,2026-12-03T01:25:04Z,en,"['speedrun', 'WRAttempts', 'NoBackseating', 'English', 'AnyPercent', 'Comedy', '100Percent']",2026-12-03,10-20-54,Thursday
+320123192535,1135522123,paulbelter,21779,League of Legends,424,2026-12-02T11:00:55Z,en,['English'],2026-12-03,10-20-54,Thursday
+320129143511,100369229,desmondpilak,491931,Escape from Tarkov,423,2026-12-03T02:16:51Z,en,['English'],2026-12-03,10-20-54,Thursday
+317399648598,49218669,totless,499003,VRChat,423,2026-12-02T22:18:07Z,en,"['Vtuber', 'swedish', 'English', 'Anime', 'ADHD', 'vcardtcg', 'Scuff', 'yuri', 'Autism', 'sponsored']",2026-12-03,10-20-54,Thursday
+316315490259,28276981,frenchstallion,1867279146,Grand Theft Auto VI,423,2026-12-02T23:06:54Z,en,"['English', 'Montréal', 'guitar', 'Metal', 'GIGACHAD', 'Québécois', 'music', 'Français', 'Metalhead', 'Rocksmith']",2026-12-03,10-20-54,Thursday
+319808496884,61247277,vinicin_lil,509658,Just Chatting,422,2026-12-02T21:41:22Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+317361407829,132420183,mrxsmurf,29595,Dota 2,422,2026-12-02T20:01:54Z,ru,"['Русский', 'дота', 'animal', 'топ1тинкер', 'cybersport']",2026-12-03,10-20-54,Thursday
+322700592219,24057744,sneegsnag,1867279146,Grand Theft Auto VI,422,2026-12-02T22:37:14Z,en,"['English', 'ADHD', 'farts', 'react', 'hardcore', 'horror', 'minecraft', 'mcc', 'truecrime']",2026-12-03,10-20-54,Thursday
+316425996522,21838653,z60411,513143,Teamfight Tactics,421,2026-12-03T02:30:33Z,zh,"['中文', 'Gundam', 'pachinko', 'slots', 'MMORPG', 'fps']",2026-12-03,10-20-54,Thursday
+321460820188,1530094543,xqc247,499973,Always On,420,2026-12-01T10:04:08Z,en,['English'],2026-12-03,10-20-54,Thursday
+318011517303,469158011,kayceeedilla,1264310518,Marvel Rivals,420,2026-12-02T15:05:34Z,en,"['filipino', 'asianamerican', 'Asian', 'Competitive', 'Ranked', 'trending', 'marvelrivals', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319451837927,111882197,emilycc,509672,IRL,420,2026-12-01T22:53:28Z,en,"['English', 'subathon', 'ADHD', 'Marathon', 'girl', 'feet', 'Chatty', 'IRL', 'Travel', 'streameruniversity']",2026-12-03,10-20-54,Thursday
+322572060378,85708507,bgg02,7689,FINAL FANTASY,419,2026-12-02T20:54:08Z,en,"['OriginalHardware', 'NoBackseating', 'GameReviews', 'GameAnalysis', 'NoSpoilers', 'English']",2026-12-03,10-20-54,Thursday
+319658647542,618122049,alapuxaa,19619,Tibia,415,2026-12-02T23:42:12Z,pt,"['Português', 'Tibia', 'rubinot', 'livestream']",2026-12-03,10-20-54,Thursday
+322703257691,645185149,doogile,27471,Minecraft,415,2026-12-03T01:23:05Z,en,"['speedrun', 'mcsr', 'ranked', 'doogie', 'English']",2026-12-03,10-20-54,Thursday
+318540619235,118722736,zerator_247,499973,Always On,413,2026-12-02T04:00:04Z,fr,"['AlwaysOn', '247Stream', '247Live', 'nonstop', 'replay', 'Français', 'Rediffusion']",2026-12-03,10-20-54,Thursday
+319582547941,1169147491,hutchmf_247,499973,Always On,411,2026-12-02T17:22:07Z,en,"['English', 'Rerun']",2026-12-03,10-20-54,Thursday
+319658469238,502620813,veronikavolt,509658,Just Chatting,411,2026-12-02T23:29:26Z,pt,"['Português', 'Nordestina', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+321412716766,516913669,stepz2,21779,League of Legends,410,2026-12-02T16:28:14Z,es,"['Venezuela', 'Español', 'Challenger', 'leagueoflegends']",2026-12-03,10-20-54,Thursday
+318531865699,416031592,solaryhs,138585,Hearthstone,410,2026-12-01T06:06:32Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+317398426326,1054417599,mewyfelo9,29452,Virtual Casino,409,2026-12-02T18:32:43Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+318014237175,651144965,mikamoonlight,499003,VRChat,408,2026-12-03T02:36:50Z,en,"['English', 'Anime', 'Dance', 'Catgirl', 'Glorpmaxxing']",2026-12-03,10-20-54,Thursday
+319745435893,723245995,moitaofc,1867279146,Grand Theft Auto VI,407,2026-12-02T21:47:50Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+318771959000,138498363,apply,2132205352,Deadlock,405,2026-12-02T23:00:41Z,en,"['English', 'handsome']",2026-12-03,10-20-54,Thursday
+321720948832,558501883,koalapuffslive,509658,Just Chatting,405,2026-12-03T01:22:18Z,en,"['English', '420', '420friendly', '710', 'koalapuffs', 'Fortnite', 'Ukrainian', 'gta', 'Fortnite', 'Christmas']",2026-12-03,10-20-54,Thursday
+318013515767,524635765,puhnoo,1264310518,Marvel Rivals,404,2026-12-03T00:15:32Z,en,"['tiktok', 'chill', 'drops', 'English', 'Competitive', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319464571879,71558231,qsnake,29595,Dota 2,403,2026-12-03T00:38:16Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321720530016,128189318,joeux9,1931693784,Pokémon Champions,401,2026-12-03T01:04:23Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318549548259,87507032,aksually,1867279146,Grand Theft Auto VI,401,2026-12-03T00:20:59Z,en,['English'],2026-12-03,10-20-54,Thursday
+319660392822,62079764,tommypervan,21779,League of Legends,399,2026-12-03T01:53:33Z,es,"['Español', 'Chile', 'Gaming', 'Actualidad', 'PuntaArenas', 'Tecnología', 'Ciencia', 'LeagueofLegends', 'lol', 'Formula1']",2026-12-03,10-20-54,Thursday
+322526337497,30080751,dyrus,367978322,"Warhammer 40,000: Dawn of War IV",399,2026-12-02T19:13:44Z,en,['English'],2026-12-03,10-20-54,Thursday
+322570987738,117083340,tpain,509672,IRL,396,2026-12-02T19:19:22Z,en,['English'],2026-12-03,10-20-54,Thursday
+321418547678,500922209,masterpancaketheater,417752,Talk Shows & Podcasts,396,2026-12-03T00:36:05Z,en,['English'],2026-12-03,10-20-54,Thursday
+322696231003,1526736450,247loltyler1,21779,League of Legends,395,2026-12-02T11:43:26Z,en,['English'],2026-12-03,10-20-54,Thursday
+320115692247,884338173,ferretsoftware,272263131,"Animals, Aquariums, and Zoos",395,2026-12-01T22:47:10Z,en,"['Ferret', 'Tube', 'Long', 'Wiggler', 'CatSnake', 'Noodle', 'Stinky', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319812948980,231014663,japabigodin,19619,Tibia,394,2026-12-03T03:01:35Z,pt,"['Português', 'Tibia', 'rubinot', 'TibiaAovivo', 'MonkTibia', 'rubinotaovivo', 'subathon']",2026-12-03,10-20-54,Thursday
+319586889189,136852283,etozhegulman,1026987837,Winx Club: Moonlight Quest,392,2026-12-02T21:57:42Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321722053600,124992464,mastermarkvgc,1931693784,Pokémon Champions,391,2026-12-03T02:10:59Z,en,"['English', 'VGC', 'Competitive', 'Pokémon', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316374976360,38640167,excessiveprofanity,367978322,"Warhammer 40,000: Dawn of War IV",391,2026-12-03T00:09:05Z,en,"['AUS', 'English', 'FirstPlaythrough', 'RTS', 'Strategy', 'Warhammer', 'Warhammer40k', 'DawnOfWar', 'AdMech', 'Campaign']",2026-12-03,10-20-54,Thursday
+320127570647,106594300,nenecreative,30921,Rocket League,390,2026-12-03T00:02:39Z,es,"['Español', 'rocketleague', 'supersonic', 'dropson', 'RLCS2026']",2026-12-03,10-20-54,Thursday
+318549973987,933893257,sanymaaa,33214,Fortnite,390,2026-12-03T02:21:24Z,en,"['nervous', 'but', 'bored', 'English']",2026-12-03,10-20-54,Thursday
+321487906268,81672274,fleshy,509658,Just Chatting,388,2026-12-03T02:20:32Z,en,"['English', 'fleshenjoyer', 'catgirl', 'youarestuckherenow', 'menace2society', 'art', 'Chatty', 'Freak', 'Vtuber', 'Latino']",2026-12-03,10-20-54,Thursday
+321717845472,479871159,quante,21779,League of Legends,387,2026-12-02T22:51:26Z,en,"['urgot', 'challenger', 'English']",2026-12-03,10-20-54,Thursday
+319464791015,409168192,bartolio77,1753787976,ROB RUN,387,2026-12-03T01:32:32Z,ru,"['gta5', 'gta5rp', 'Русский', 'Повтор']",2026-12-03,10-20-54,Thursday
+320129576023,155586958,taylien,509658,Just Chatting,387,2026-12-03T02:50:44Z,en,"['English', 'yapping', 'alien', 'girl', 'feet', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319582318437,254278150,rubia,18122,World of Warcraft,383,2026-12-02T17:07:23Z,de,"['Anime', 'german', 'English', 'Deutsch', 'dogs', 'Variety', 'Cozy', 'streamtogether', 'wowforever', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+316793702257,578201076,ky0n_kimi,515025,Overwatch,380,2026-12-03T01:32:01Z,ja,"['日本語', 'overwatch']",2026-12-03,10-20-54,Thursday
+321716110560,480046482,yesseniavo,456845141,Zenless Zone Zero,379,2026-12-02T21:01:58Z,en,"['English', 'Vtuber', 'Latina', 'NIKKEPartner', 'Women', 'WuWaCreator', 'HoyoCreator', 'EndfieldCreators', 'Hispanic', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322571863898,38368079,garek,32982,Grand Theft Auto V,379,2026-12-02T20:37:21Z,en,"['Anime', 'IBS', 'Vtuber', 'Cringe', 'English', 'bald', 'corn', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+320128281559,594387440,koragi_ch,1867279146,Grand Theft Auto VI,379,2026-12-03T01:08:06Z,en,"['English', 'Vtuber', 'CuteGirlsDoingCuteThings', 'EvilCharacters', 'PajamaSociety', 'FirstPlaythrough', 'NoSpoilers']",2026-12-03,10-20-54,Thursday
+321722140128,942331691,cartifan22_,515025,Overwatch,379,2026-12-03T02:15:03Z,en,"['English', 'FPS', 'Shooter', 'Multiplayer', 'overwatch', 'doomfist']",2026-12-03,10-20-54,Thursday
+316402232297,132566833,light_e7,510056,Epic Seven,379,2026-12-03T00:14:19Z,en,"['English', 'Gacha']",2026-12-03,10-20-54,Thursday
+321485989340,116377450,japaneseexport,1435206302,Slay the Spire II,378,2026-12-03T00:52:49Z,en,"['English', 'Roguelike']",2026-12-03,10-20-54,Thursday
+322527295705,31723226,cobaltstreak,18122,World of Warcraft,377,2026-12-02T20:57:50Z,en,"['English', 'isaac', 'Roguelike', 'Roguelite', 'Furry', 'Friendly', 'DungeonsandDragons', 'Chıll', 'mewgenics', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322699135835,65975539,walnutcast,32982,Grand Theft Auto V,376,2026-12-02T20:20:42Z,en,"['English', 'AuDHD', 'Skateboarding', 'Simulators', 'emo', 'poppunk']",2026-12-03,10-20-54,Thursday
+322696007899,476713133,aches_gaming,509658,Just Chatting,376,2026-12-02T10:26:14Z,en,"['egirl', 'cringe', 'English']",2026-12-03,10-20-54,Thursday
+317456475988,1120179872,dezl3bio,32399,Counter-Strike,375,2026-12-02T23:58:52Z,ru,"['CS2', 'Русский', 'English', 'Повтор', 'pubg']",2026-12-03,10-20-54,Thursday
+322574549850,861461450,daquintv,32399,Counter-Strike,375,2026-12-03T00:00:09Z,pl,"['English', 'CS2', 'gamer', 'Poland', 'polandtwitchstreamer', 'Polski']",2026-12-03,10-20-54,Thursday
+319460505959,27187962,herdyn,1867279146,Grand Theft Auto VI,375,2026-12-02T18:30:24Z,cs,['Čeština'],2026-12-03,10-20-54,Thursday
+321412548574,79151886,charmi,17540,Pokémon Battle Revolution,374,2026-12-02T16:04:12Z,en,"['pokemon', 'nintendo', 'English']",2026-12-03,10-20-54,Thursday
+320125186007,39898667,xiceman,32982,Grand Theft Auto V,373,2026-12-02T18:58:07Z,en,"['English', 'Roleplay', 'drama', 'Crınge', 'police', 'cop', 'NoPixel', 'NoPixelV']",2026-12-03,10-20-54,Thursday
+322524958425,207264502,daymr,1264310518,Marvel Rivals,369,2026-12-02T16:21:06Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322576277594,1225707801,larubiadelamesa8,89297,Danganronpa 2: Goodbye Despair,368,2026-12-03T01:37:08Z,es,"['danganronpa', 'Danganronpa2', 'GoodbyeDespair', 'NagitoKomaeda', 'gameplay', 'larubiadelamesa8', 'español', 'Español', 'Repetir']",2026-12-03,10-20-54,Thursday
+315748397423,683025183,renran_,498592,I'm Only Sleeping,368,2026-12-02T17:06:50Z,zh,"['中文', '追隨不用錢', '感謝追隨', '早安晚安機器人']",2026-12-03,10-20-54,Thursday
+322701526107,24534372,jimrsng,21779,League of Legends,367,2026-12-02T23:40:48Z,es,"['Español', 'divertido', 'comedia', 'irreverente', 'cringe', 'drops']",2026-12-03,10-20-54,Thursday
+322529210585,13326547,parasite,1478650472,Call of Duty: Modern Warfare 4,366,2026-12-02T23:29:19Z,en,"['English', 'pro', 'Ranked', 'fps', 'PvP']",2026-12-03,10-20-54,Thursday
+322575641946,11454896,crimsix,1478650472,Call of Duty: Modern Warfare 4,365,2026-12-03T01:02:40Z,en,"['Esports', 'crimsix', 'Pro', 'English']",2026-12-03,10-20-54,Thursday
+318547942883,513203568,tibsonm,1867279146,Grand Theft Auto VI,365,2026-12-02T21:37:31Z,es,"['España', 'Español', 'Argentina', 'Uruguay']",2026-12-03,10-20-54,Thursday
+316866566259,759214227,kyul365,509658,Just Chatting,364,2026-12-02T19:08:19Z,ko,"['한국어', 'Dance', 'koreangirl', 'English', '재방송', '드롭활성화됨']",2026-12-03,10-20-54,Thursday
+322574551130,1050547869,etroim,32399,Counter-Strike,364,2026-12-03T00:00:12Z,pl,['Polski'],2026-12-03,10-20-54,Thursday
+321418689630,187340502,minky,23020,ROBLOX,363,2026-12-03T00:43:37Z,en,"['English', 'gtavi']",2026-12-03,10-20-54,Thursday
+318012993783,61852275,starsmitten,2132205352,Deadlock,363,2026-12-02T22:13:22Z,en,['English'],2026-12-03,10-20-54,Thursday
+321479824988,101787976,anayan,461221,MARVEL Contest of Champions,362,2026-12-02T16:59:32Z,en,"['mcoc', 'mcocbgs', 'mcoclivestream', 'mcocbattlegrounds', 'ccp', 'english', 'partnered', 'hehim', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321718724448,29213580,thehamtv,2748,Magic: The Gathering,359,2026-12-02T23:41:32Z,en,['English'],2026-12-03,10-20-54,Thursday
+316793844337,97570759,suto,509658,Just Chatting,359,2026-12-03T02:26:36Z,en,"['English', 'Vtuber', 'VtuberEN', 'ADHD', 'gothgirl', 'artist', 'art', 'Anime', 'tattoo', 'LGBTQ']",2026-12-03,10-20-54,Thursday
+318012618103,46029485,disnof,367978322,"Warhammer 40,000: Dawn of War IV",359,2026-12-02T20:39:40Z,en,['English'],2026-12-03,10-20-54,Thursday
+321414823390,104632789,zemie,1867279146,Grand Theft Auto VI,359,2026-12-02T20:16:10Z,en,"['English', 'Fortnite', 'Tournament', 'Zemie', 'gta', 'gtavi']",2026-12-03,10-20-54,Thursday
+320127921111,558962394,meowylive,1669431183,DJs,358,2026-12-03T00:38:39Z,en,"['drumandbass', 'dnb', 'ravebae', 'DJ', 'English', 'PLUR', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321417593054,219296666,rhyzohm,509658,Just Chatting,356,2026-12-02T23:45:34Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318013122295,198669420,livvcote,516575,VALORANT,356,2026-12-02T22:45:39Z,en,"['English', 'valorant']",2026-12-03,10-20-54,Thursday
+319464904039,757043865,gracelyra,509658,Just Chatting,355,2026-12-03T02:05:05Z,en,"['English', 'girl', 'egirl', 'travel', 'irl', 'woman', 'travelirl', 'DropsEnabled', 'Bangkok', 'NewZealand']",2026-12-03,10-20-54,Thursday
+322572425690,146662083,dunlol,21779,League of Legends,355,2026-12-02T21:23:42Z,en,"['English', 'Viktor', 'Challenger', 'Syndra', 'midlaner', 'mid']",2026-12-03,10-20-54,Thursday
+319812040052,64294140,alecchiman,509658,Just Chatting,355,2026-12-03T01:41:05Z,es,"['Español', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+318542223204,938216791,k9kuro,498592,I'm Only Sleeping,355,2026-12-02T14:02:50Z,en,"['ADHD', 'Filipino', 'Furry', 'British', 'Vtuber', 'femboy', 'GayPup', 'emo', 'English', 'Brony']",2026-12-03,10-20-54,Thursday
+322531250521,28180821,onemanaleft,29307,Path of Exile,354,2026-12-03T01:20:50Z,en,['English'],2026-12-03,10-20-54,Thursday
+321484736732,1010488931,danktankxiv,24241,FINAL FANTASY XIV ONLINE,353,2026-12-02T23:50:52Z,en,"['PartyFinder', 'drk', 'English', 'SavageRaid', 'UltimateRaiding', 'tank', 'UNC', 'Marbles']",2026-12-03,10-20-54,Thursday
+317399566934,854057133,sebastianeey,867271906,No Asteroids,352,2026-12-02T21:53:19Z,de,"['LGBTQ', 'Deutsch']",2026-12-03,10-20-54,Thursday
+319796746100,43825240,ovelhera,509658,Just Chatting,349,2026-12-01T16:14:26Z,pt,"['Português', 'Brasil', 'English', 'gamer', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+318534194787,234041548,polita,1433665303,Two Point Museum,347,2026-12-01T14:59:36Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321404392926,44741426,streamerhouse,1867279146,Grand Theft Auto VI,345,2026-12-02T01:07:25Z,en,"['Marathon', 'AlwaysOn', 'Subathon', 'StreamerHouse', 'English', '24hr', '247Stream']",2026-12-03,10-20-54,Thursday
+319813008372,1071185089,nyhvt,509659,ASMR,344,2026-12-03T03:07:29Z,en,"['submissive', 'visualASMR', 'vtuber', 'anime', 'cozy', 'yapping', 'asmr', 'live', 'brat', 'English']",2026-12-03,10-20-54,Thursday
+318012977911,38614029,johnpal,771448419,AION 2,344,2026-12-02T22:08:48Z,en,"['English', 'MMO', 'ARPG', 'NewPlayerFriendly', 'DadGamer', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319588847973,412594411,malph3us,509658,Just Chatting,342,2026-12-03T02:51:05Z,de,"['Anime', 'Cozy', 'Chill', 'Community', 'Deutsch', 'chatting', 'morningstream', 'Plaudertasche', 'LurkerFriendly', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+322577119962,32140000,sypherpk,1867279146,Grand Theft Auto VI,342,2026-12-03T02:21:59Z,en,"['PvP', 'Multiplayer', 'English', 'battleroyale', 'Fortnite']",2026-12-03,10-20-54,Thursday
+322575708378,87668248,eyraheart,509659,ASMR,340,2026-12-03T01:06:11Z,en,"['ENVTuber', 'Anime', 'Cozy', 'chill', 'ASMR', 'Vtuber', 'Puppy', 'English', 'FirstPlaythrough']",2026-12-03,10-20-54,Thursday
+317453650388,547064977,archiedos,509658,Just Chatting,338,2026-12-02T16:04:45Z,ru,"['Русский', 'DropsВключены']",2026-12-03,10-20-54,Thursday
+319581377765,192234076,shaker,21779,League of Legends,337,2026-12-02T16:04:55Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+319748674037,1078201828,tubaraozn,29452,Virtual Casino,337,2026-12-03T02:13:22Z,pt,"['Português', 'cassino', 'slots', 'bet', 'aposta']",2026-12-03,10-20-54,Thursday
+321482645340,29363507,sloot,18122,World of Warcraft,337,2026-12-02T21:33:07Z,en,"['English', 'Bald', 'Variety', 'Funny', 'Egg', 'Cozy', 'Romanian', 'Canadian', 'chill', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320128586839,981272301,aureliatempris,367978322,"Warhammer 40,000: Dawn of War IV",336,2026-12-03T01:32:14Z,en,"['warhammer40k', 'Vtuber', 'custodian', 'warhammer', 'warhammer40000', 'English']",2026-12-03,10-20-54,Thursday
+320123771735,803818005,rourou156,26936,Music,336,2026-12-02T13:50:34Z,zh,"['中文', 'Vtuber', '雪豹', '豹言系主播', '唱歌', '觀看掉寶', '阿糖', '斜咖', '易受驚嚇', '會亂叫']",2026-12-03,10-20-54,Thursday
+319650012902,494082904,cricoccia3,123184772,EA Sports FC 27,335,2026-12-02T23:11:52Z,it,['Italiano'],2026-12-03,10-20-54,Thursday
+321421205854,1220903593,nyxclawvt,1441208453,Once Human,334,2026-12-03T02:52:33Z,en,"['Vtuber', 'NarakaBladePoint', 'NarakaPartner', 'oncehuman', 'English', 'DemonVTuber', 'oncehumanpartner', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317399566806,849075931,dmooupe,1892320206,Am I Nima,334,2026-12-02T21:53:19Z,fr,"['LGBTQ', 'Français']",2026-12-03,10-20-54,Thursday
+319659958774,927322143,deexterc2,32399,Counter-Strike,333,2026-12-03T01:16:49Z,pt,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+316859802099,1066806174,neipuduck,272263131,"Animals, Aquariums, and Zoos",333,2026-12-01T09:00:51Z,zh,"['Animals', 'Taiwan', '薑母鴨', '中文', '台灣', 'ducks', 'ASMR', '吃播', 'IRL', '启用掉宝']",2026-12-03,10-20-54,Thursday
+321420047070,10217631,patty,27284,Retro,333,2026-12-03T01:51:33Z,en,"['Bald', 'Masculine', 'GigaChad', 'Nobackseating', 'English', 'NoHints', 'NoHelp', 'NoHelpUnlessAsked', 'MONKEY']",2026-12-03,10-20-54,Thursday
+321720308320,6659366,worldofio,509577,Dungeons & Dragons,332,2026-12-03T00:56:21Z,en,"['DnD', 'TTRPG', 'Roleplay', 'GameDesign', 'English']",2026-12-03,10-20-54,Thursday
+322528693465,93447596,dongy,512710,Call of Duty: Warzone,332,2026-12-02T22:54:04Z,en,"['English', 'falcons', '1440p', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319649166822,60513811,spartiatix,1867279146,Grand Theft Auto VI,331,2026-12-02T21:43:07Z,pl,['Polski'],2026-12-03,10-20-54,Thursday
+321482429148,137077628,marcdeezyy,1264310518,Marvel Rivals,331,2026-12-02T21:15:49Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321487922652,114579205,hamy,516575,VALORANT,331,2026-12-03T02:21:29Z,en,"['English', 'Hamy', 'Stallion']",2026-12-03,10-20-54,Thursday
+319660804726,1080440611,vipslotsofc,29452,Virtual Casino,328,2026-12-03T02:29:05Z,pt,"['English', 'Portoguês', 'Brasil', 'cassino', 'Português']",2026-12-03,10-20-54,Thursday
+321418496606,881094525,anniie_tv,21779,League of Legends,327,2026-12-03T00:33:34Z,es,"['Español', 'Akali', 'gamergirl', 'annie', 'Colombia']",2026-12-03,10-20-54,Thursday
+321488413788,644350472,nimoraaa,2066107586,Escape the Backrooms,326,2026-12-03T02:45:31Z,en,['English'],2026-12-03,10-20-54,Thursday
+321720278880,60537669,o_p_hacker,27546,World of Tanks,326,2026-12-03T00:55:19Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322530414169,137501794,jesscapricorn,1867279146,Grand Theft Auto VI,325,2026-12-03T00:37:53Z,en,"['Charity', 'English', 'Science', 'Wildlife', 'Educational', 'HotGirlWithBinoculars', 'gaming', 'ClosedCaptions']",2026-12-03,10-20-54,Thursday
+322527919449,606662293,oozie,460630,Rainbow Six Siege,324,2026-12-02T21:54:31Z,en,"['English', 'oozieisasigmagooner', 'ooziie', 'oozie', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316374902760,23526154,x5_pig,367978322,"Warhammer 40,000: Dawn of War IV",324,2026-12-02T23:30:20Z,en,"['English', 'Esports', 'RTS']",2026-12-03,10-20-54,Thursday
+319651246950,1168902352,blackmatrixishere,1867279146,Grand Theft Auto VI,322,2026-12-03T03:10:20Z,en,"['subathon', 'gta6', 'English']",2026-12-03,10-20-54,Thursday
+322703673819,177695120,bharp,1753787976,ROB RUN,322,2026-12-03T01:46:31Z,en,"['Gaming', 'English', 'battleroyale', 'BHarp', 'Competitive', 'Community', 'Outdoors', 'arcraiders']",2026-12-03,10-20-54,Thursday
+318537765347,80629581,deemonrider,329951934,Pokémon Community Game,322,2026-12-01T20:27:31Z,en,"['Chatting', 'English']",2026-12-03,10-20-54,Thursday
+321419860702,228169565,velvet_7,509658,Just Chatting,321,2026-12-03T01:41:22Z,en,"['English', 'korean', 'Dance', 'irl', 'Girl', 'Japanese', 'cooking', 'DropsEnabled', '日本語', 'TwitchCon']",2026-12-03,10-20-54,Thursday
+317393091158,9528182,chilledchaos,499973,Always On,321,2026-12-01T23:12:00Z,en,"['English', 'ItalianSafeSpace', 'ChilledChaos', 'LyingEncouraged', 'seventeencarat', 'AmongUs', 'Multiplayer', 'aioptedout']",2026-12-03,10-20-54,Thursday
+321722063072,207519688,ravtheavatar,18122,World of Warcraft,320,2026-12-03T02:11:27Z,en,"['English', 'Hardcore', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319747285877,190427123,tekagaming_,498566,Slots,320,2026-12-03T00:21:27Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+319812811636,1478694617,ninjaslot_,29452,Virtual Casino,320,2026-12-03T02:48:45Z,pt,"['Português', 'English', 'Apostas', 'cassino']",2026-12-03,10-20-54,Thursday
+322573887194,112286787,nohitjerome,18122,World of Warcraft,319,2026-12-02T23:16:41Z,en,"['pvp', 'pve', 'English', 'seasonofdiscovery', 'hardcore', 'MistsofPandaria', 'MMORPG', 'roleplaying', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319646345318,1548779531,kubabonustv,498566,Slots,319,2026-12-02T18:33:22Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+319458779623,1252947491,badgetracker,448390627,The Witcher 3: Wild Hunt Remastered,318,2026-12-02T16:43:04Z,ru,"['Русский', 'English', 'Благотворительность', 'DropsВключены']",2026-12-03,10-20-54,Thursday
+322574316378,191106071,pastelsadgirl,18122,World of Warcraft,318,2026-12-02T23:46:20Z,en,"['English', 'Cozy', 'new', 'noobplayer', 'girl', 'Forever', 'chattingwithviewers', 'wowforever', 'wow', 'PvP']",2026-12-03,10-20-54,Thursday
+318013720951,790957282,rynxryn,1514404776,Potato Please,317,2026-12-03T01:00:12Z,en,"['Vtuber', 'Woman', 'indie', 'Horror', 'Anime', 'Chatty', 'Gremlin', 'Baldmustachemanlicksyou', 'English', 'farts']",2026-12-03,10-20-54,Thursday
+319809921268,157809310,douglassola,509658,Just Chatting,316,2026-12-02T23:26:54Z,pt,"['Português', 'Douglassola', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+318014094327,662899088,xwlumpy,516575,VALORANT,316,2026-12-03T02:09:03Z,es,['Español'],2026-12-03,10-20-54,Thursday
+320127124439,65151421,lyra,1934479857,Queen's Domain,316,2026-12-02T23:14:40Z,en,"['English', 'Vtuber']",2026-12-03,10-20-54,Thursday
+322528724697,41467289,quantum,18122,World of Warcraft,316,2026-12-02T22:56:00Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321485862748,610743760,therealbigwinnn,509672,IRL,316,2026-12-03T00:46:12Z,en,"['English', 'IShowSpeed', 'ishowspeedclips', 'kai', 'bigwinnn', 'jynxzi', 'ADHD', 'therealbigwinnn', 'funny']",2026-12-03,10-20-54,Thursday
+321723196256,597184343,meat,509658,Just Chatting,316,2026-12-03T03:04:53Z,en,"['Vtuber', 'Green', 'silly', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320128266839,54616536,snowbikemike,1934479857,Queen's Domain,316,2026-12-03T01:06:57Z,en,['English'],2026-12-03,10-20-54,Thursday
+319812690292,249369704,uuurban,498566,Slots,316,2026-12-03T02:36:59Z,es,['Español'],2026-12-03,10-20-54,Thursday
+319748572789,678673346,foxxlee,19619,Tibia,315,2026-12-03T02:05:11Z,pt,"['Português', 'Tibia', 'RUBINIOT', 'RubinOTOmelhorOT']",2026-12-03,10-20-54,Thursday
+322572816218,30713503,hinabobina,2132205352,Deadlock,315,2026-12-02T21:58:14Z,en,"['Vtuber', 'Educational', 'Woman', 'Funny', 'psychological', 'English', 'silly', 'clown', 'clowngirl']",2026-12-03,10-20-54,Thursday
+316266606289,28635965,bersgamer,1264310518,Marvel Rivals,314,2026-12-02T08:09:19Z,es,"['Español', 'deadbbydaylight', 'marvelrivals', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+320127579607,30258310,mitchriz,512953,ELDEN RING,314,2026-12-03T00:03:38Z,en,"['Speedrun', 'Educational', 'AnyPercent', 'GIGACHAD', 'English', 'worldrecord']",2026-12-03,10-20-54,Thursday
+322700126811,30080840,tsm_theoddone,972169128,DRAGON QUEST MONSTERS: The Withered World,309,2026-12-02T22:00:32Z,en,['English'],2026-12-03,10-20-54,Thursday
+319660056438,590475851,indetectou,32399,Counter-Strike,309,2026-12-03T01:24:18Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+322573853786,621855356,isaa,2132205352,Deadlock,309,2026-12-02T23:14:29Z,en,"['English', 'Vtuber', 'music', 'Singing', 'throatcoat', 'LobotomizedGenius', 'megaasia', 'Unmedicated', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322577638362,802946044,heyyvance,66082,Games + Demos,309,2026-12-03T02:50:04Z,en,"['gaming', 'horrorgames', 'funny', 'loud', 'english', 'justchatting', 'reactions', 'storytimes', 'English']",2026-12-03,10-20-54,Thursday
+319747207669,146758860,belenyaa,509658,Just Chatting,309,2026-12-03T00:15:03Z,es,"['Español', 'Chile', 'Anime', 'Cosplay', 'cosplayer', 'English', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+321488883164,84473294,jacksfilms,509658,Just Chatting,308,2026-12-03T03:09:01Z,en,"['jacksfilms', 'English', 'bingo', 'jjjacksfilms', 'reactbot', 'fajitas', 'sizzler', 'darkwoke', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322573658202,67510492,okieamara,512710,Call of Duty: Warzone,308,2026-12-02T23:01:22Z,en,"['English', 'ADHD', 'LOUD', 'GamerGirl', 'COD', 'Warzone', 'DropsEnabled', 'mw4']",2026-12-03,10-20-54,Thursday
+321719357664,189694540,amir19k,1867279146,Grand Theft Auto VI,308,2026-12-03T00:11:42Z,es,['Español'],2026-12-03,10-20-54,Thursday
+321479644892,26374918,ej_sa,1867279146,Grand Theft Auto VI,308,2026-12-02T16:36:48Z,en,['English'],2026-12-03,10-20-54,Thursday
+319805512820,169131601,guaxilol1,27471,Minecraft,308,2026-12-02T14:17:53Z,pt,"['Português', 'vlad', 'vladimir', 'Challenger', 'chall']",2026-12-03,10-20-54,Thursday
+322576533082,45188531,welderb,10775,S.T.A.L.K.E.R.: Shadow of Chernobyl,308,2026-12-03T01:52:23Z,ru,"['stalker', 'сталкер', 'Русский']",2026-12-03,10-20-54,Thursday
+322701151323,542022626,cesarbakertft,513143,Teamfight Tactics,308,2026-12-02T23:15:38Z,es,"['baker', 'cesarbaker', 'bakertft', 'cesarbakertft', 'tftbaker', 'Español']",2026-12-03,10-20-54,Thursday
+321420488926,422726423,yaboyroshi,1867279146,Grand Theft Auto VI,307,2026-12-03T02:12:36Z,en,"['English', 'NoBackseating']",2026-12-03,10-20-54,Thursday
+321416057182,255727514,th3beardedbaron,100748035,OUTBRK,307,2026-12-02T22:01:17Z,en,['English'],2026-12-03,10-20-54,Thursday
+319650900070,56907042,adamcrook,65632,DayZ,307,2026-12-03T01:44:34Z,en,"['English', 'DayZ', 'survival']",2026-12-03,10-20-54,Thursday
+320127494359,118747899,kourra,27471,Minecraft,307,2026-12-02T23:56:16Z,en,"['Vtuber', 'Japanese', 'English', '日本語', 'Tomboy', 'LGTBQFriendly', 'DeadWeight', 'smallVtuber']",2026-12-03,10-20-54,Thursday
+322703641947,467384383,decipherr,32982,Grand Theft Auto V,306,2026-12-03T01:44:36Z,en,"['English', 'GTARP', 'Roleplay', 'family', 'Laugh']",2026-12-03,10-20-54,Thursday
+322524894297,27235948,adamvseverything,1913410799,Total War: WARHAMMER III,305,2026-12-02T16:11:06Z,en,"['Chill', 'English', 'Challenge', 'Hardcore', 'GoodVibes', 'RimWorld', 'NoBackseating', 'Guides', 'warhammer', 'NoSpoilers']",2026-12-03,10-20-54,Thursday
+320126499287,1242487781,rdcwaitingroom_,499973,Always On,305,2026-12-02T22:00:30Z,en,['English'],2026-12-03,10-20-54,Thursday
+322575593562,121738877,chelzorthedestroyer,509658,Just Chatting,304,2026-12-03T01:00:23Z,en,"['English', 'Vtuber', 'watchalong', 'Gremlin', 'catgirl', 'Salty', 'weeb', 'Southern', '18pluschannel', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322702012123,188543658,ilumpe,1753787976,ROB RUN,304,2026-12-03T00:11:38Z,en,"['English', 'callofduty', 'warzone', 'rebirth', 'ProximityChat', 'cod', 'callofduty']",2026-12-03,10-20-54,Thursday
+322530813913,32209058,arcticgrid,2067181260,The Legend of Zelda: Ocarina of Time,302,2026-12-03T00:59:12Z,en,"['IAmSecond', 'FamilyFriendly', 'chillstream', 'Interactive', 'BeginnerFriendly', 'MarioParty', 'LegendofZeldaOoT', 'LegendofZeldaOoTRemake', 'LegendOfZelda', 'CrashBandicoot4']",2026-12-03,10-20-54,Thursday
+320126224087,105141092,skullvolver,1934479857,Queen's Domain,302,2026-12-02T21:24:09Z,en,"['18plus', 'variety', 'skeleton', 'English', 'artist']",2026-12-03,10-20-54,Thursday
+318547459812,161168700,zongoled0z0,1753787976,ROB RUN,301,2026-12-02T22:17:36Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+322532505433,44158279,karq,515025,Overwatch,301,2026-12-03T02:23:25Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319812397684,1078191500,zmadreofc,29452,Virtual Casino,301,2026-12-03T02:10:51Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+318486691426,756386103,khalid_erk,32982,Grand Theft Auto V,299,2026-12-02T19:04:48Z,fr,"['Français', 'narutorp', 'gmod', 'GTARP', 'fivem', 'Roleplay', 'FlashbackWL', 'tiktok', 'flashback']",2026-12-03,10-20-54,Thursday
+319746304885,83999834,mattgael,1735523241,Resident Evil 4,298,2026-12-02T23:04:50Z,es,"['kamanache', 'Basement', 'residentevil', 'Argentina', 'mate', 'GIGACHAD', 'wr', 'manteca', 'Speedrun', 'Cebolla']",2026-12-03,10-20-54,Thursday
+321719568608,132968488,saucekill,509658,Just Chatting,298,2026-12-03T00:22:05Z,en,"['KK', 'KODE', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322530319705,143173994,snamwiches,1614555304,Call of Duty: Modern Warfare,298,2026-12-03T00:32:30Z,en,"['Whimsy', 'Joy', 'Happiness', 'Smiles', 'Rainbows', 'Masochism', 'achievementhunting', 'challengerun', 'English']",2026-12-03,10-20-54,Thursday
+322532187609,25467580,b4nny,16676,Team Fortress 2,298,2026-12-03T02:07:57Z,en,['English'],2026-12-03,10-20-54,Thursday
+319464276071,487318498,vadeal,21779,League of Legends,298,2026-12-02T23:42:15Z,de,"['Deutsch', 'Fokus']",2026-12-03,10-20-54,Thursday
+321486812508,51668641,brothajeremy,1867279146,Grand Theft Auto VI,296,2026-12-03T01:28:52Z,en,"['English', 'justcchatting', 'Chıll', 'gamingandvibing', 'Relatable']",2026-12-03,10-20-54,Thursday
+320128285655,521338199,raregangster,509658,Just Chatting,296,2026-12-03T01:08:31Z,en,"['English', 'Pansexual', 'LGBTQIAPlus', 'Chatty', 'Woman', 'ChallengeRuns', 'NoGenAI', 'FirstPlaythrough', 'BaldFriendly', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318013697399,174773659,wangs,1867279146,Grand Theft Auto VI,294,2026-12-03T00:55:10Z,en,"['English', 'twinkmaxxing', 'looksmaxxing', 'fartmaxxing', 'chudmaxxing', 'wanginators']",2026-12-03,10-20-54,Thursday
+320126171095,77909097,phoenixaa,513143,Teamfight Tactics,294,2026-12-02T21:17:25Z,en,['English'],2026-12-03,10-20-54,Thursday
+319746463989,1557922124,ragnarookfps,29452,Virtual Casino,294,2026-12-02T23:17:53Z,pt,"['cassino', 'coopération', 'Português']",2026-12-03,10-20-54,Thursday
+318771991896,32409994,bikeman,1867279146,Grand Theft Auto VI,293,2026-12-02T23:04:41Z,en,"['ADHD', 'Humor', 'noSPOILERS', 'English']",2026-12-03,10-20-54,Thursday
+322572784602,409259668,douteuxtv1,509658,Just Chatting,293,2026-12-02T21:55:59Z,fr,"['critique', 'Français', 'Québec', 'conspirationnisme', 'humour', 'bilingue', 'canada', 'jeuxvidéo', 'DropsActivés']",2026-12-03,10-20-54,Thursday
+321722647776,76055616,callmecarsonlive,1153282184,just volleyball,292,2026-12-03T02:38:41Z,en,"['English', 'Variety', 'SMP', 'smponline', 'soggy', 'VTuber', 'Interactive', 'Garry', 'NoBackseating']",2026-12-03,10-20-54,Thursday
+322531197017,51067833,kirkcast,1264310518,Marvel Rivals,290,2026-12-03T01:17:48Z,en,"['English', 'Comedy', 'ADHD', 'funny', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317450673492,1359339241,pinkmancronus,502829,R2 Online: Reign of Revolution,290,2026-12-02T09:11:08Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+319444230631,910032137,eternityforcetv,448390627,The Witcher 3: Wild Hunt Remastered,289,2026-12-01T13:53:51Z,en,"['drops', 'English', 'Badge', 'DropsEnabled', 'thewitcher3remastered', 'witcher3']",2026-12-03,10-20-54,Thursday
+321487148124,91956764,godfreddy,509658,Just Chatting,288,2026-12-03T01:44:45Z,es,"['gamer', 'humor', 'chill', 'Español', 'memes', 'equisde', 'reacciones', 'reaccion', 'godfreddy', 'chateando']",2026-12-03,10-20-54,Thursday
+318013617399,58529158,katie,367978322,"Warhammer 40,000: Dawn of War IV",288,2026-12-03T00:38:25Z,en,"['Vtuber', 'chill', 'gaming', 'ADHD', 'Anime', 'funny', 'English', 'yuri', 'cat', '3dtuber']",2026-12-03,10-20-54,Thursday
+320126768727,256788013,cloudyatnight,511224,Apex Legends,288,2026-12-02T22:33:39Z,en,"['chill', 'ash', 'cloudy', 'English', 'vibe']",2026-12-03,10-20-54,Thursday
+316793938033,1614489719,ozakisenrigun,509658,Just Chatting,288,2026-12-03T03:04:52Z,ja,"['日本語', '雑談', 'outlier', '雑談歓迎', 'M1', 'お笑い', 'お笑い', 'Drops有効']",2026-12-03,10-20-54,Thursday
+318542694372,1368257971,badgecollectors,506246,Fallout 76,287,2026-12-02T15:01:44Z,en,"['English', 'Badges', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319463465703,434734417,allecakes,509658,Just Chatting,287,2026-12-02T22:00:01Z,en,"['English', 'spanish', 'Canadian', 'thewitcher3', 'FirstlPlaythrough', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322701760347,92653727,x33n,1820839024,MECCHA CHAMELEON,286,2026-12-02T23:56:21Z,en,"['English', 'Modded', 'LGBTQIAPlus', 'microscape', 'Enshrouded', 'Keymailer']",2026-12-03,10-20-54,Thursday
+322527563609,171901787,vrexia,489776,Fallout 4,285,2026-12-02T21:22:18Z,en,"['LaraCroft', 'BOOBA', 'Succubus', 'Permadeath', '100Percent', 'Glitchless', 'NoHit', 'Damageless', 'WRAttempts', 'KimTheEnchanter']",2026-12-03,10-20-54,Thursday
+317362990037,494002720,jackpotmark,498566,Slots,285,2026-12-03T02:38:27Z,en,"['English', 'slots', 'slotscasino', 'SLOTSSTREAM', 'slotstreaming', 'Germany', 'Rerun']",2026-12-03,10-20-54,Thursday
+319812444660,737646445,junliee,509658,Just Chatting,284,2026-12-03T02:15:16Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319456492775,161580815,zg__,506246,Fallout 76,284,2026-12-02T13:21:51Z,en,"['English', 'drops', 'badge', 'Pearl', 'Gallica', 'TheDarkAges', 'Fallout76WorldPets', 'DropsEnabled', 'Charity']",2026-12-03,10-20-54,Thursday
+319464952295,1328184550,chloeparkerrrrr,509658,Just Chatting,283,2026-12-03T02:19:24Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318474812514,104114361,remi_id,498592,I'm Only Sleeping,283,2026-12-01T14:01:06Z,fr,"['Français', 'wot', 'fr', 'fun', 'subathon', 'Giveaways']",2026-12-03,10-20-54,Thursday
+322576638810,472144973,s1nd1t,491487,Dead by Daylight,283,2026-12-03T01:57:43Z,en,"['dbdgamer', 'dbdsurvivor', 'DBDStreamer', 'dbd', 'dbddeadbydaylgiht', 'dbdstream', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317400179030,1608073237,shadowkek_wg_8458036,1496435078,Casino Simulator 2024,282,2026-12-03T02:37:56Z,ru,"['ЭВЕЛОН', 'КОСЫТЧ', 'ШАДОУКЕК', 'СКИЛЗ', 'СМЕШНОЙ', 'КАЗИНО', 'СТРИМ', 'Evelone192', 'Mellstroy', 'Мелстрой']",2026-12-03,10-20-54,Thursday
+319812295412,45581909,arkane,1068460043,DON'T LOOK AT GRANDMA,282,2026-12-03T02:01:54Z,pt,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+321719417184,70941755,pizzahs,138585,Hearthstone,281,2026-12-03T00:14:39Z,en,"['English', 'hearthstone']",2026-12-03,10-20-54,Thursday
+315736485742,1486919838,cri_8sfc5h10,29452,Virtual Casino,280,2026-12-02T12:38:45Z,es,['Español'],2026-12-03,10-20-54,Thursday
+317456809044,1613276142,maxon_live_3373083,29595,Dota 2,280,2026-12-03T03:08:38Z,ru,"['casinostream', 'English', 'Русский', 'казинострим', 'казино', 'заносы', 'casino', 'максон', 'maxon']",2026-12-03,10-20-54,Thursday
+318773101272,666507335,mintcastella,509658,Just Chatting,280,2026-12-03T01:45:49Z,en,"['English', 'Vtuber', 'dog', 'broad', 'wan', 'wan', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320127782359,208634408,emeelzia,18122,World of Warcraft,280,2026-12-03T00:25:15Z,en,"['Cozy', 'Casual', 'WoW', 'English', 'girl', 'drops', 'Forever', 'DropsEnabled', 'RP', 'gta']",2026-12-03,10-20-54,Thursday
+322574096090,660555943,jayunmatched,1867279146,Grand Theft Auto VI,279,2026-12-02T23:31:22Z,en,"['justchatting', 'd10', 'GTA6', 'GTA', 'English']",2026-12-03,10-20-54,Thursday
+319813051892,188388200,rodrixxpk,498566,Slots,279,2026-12-03T03:11:34Z,es,"['Español', 'English', 'Português', 'slots', 'casino', 'slotscasino', 'virtualcasino', 'crypto', 'slots']",2026-12-03,10-20-54,Thursday
+321720243168,1173965512,jaadezz,417528,Albion Online,279,2026-12-03T00:53:41Z,es,"['Español', 'Argentina', 'Peru', 'Mexico', 'youtube', 'Colombia', 'latinoamerica', 'twichgaming', 'AlbionOnlineEspañol', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+321484151772,147724445,swol,1867279146,Grand Theft Auto VI,279,2026-12-02T23:17:05Z,en,"['superswoldier', 'swol', 'english', 'English', 'Horror', 'horrorgames']",2026-12-03,10-20-54,Thursday
+318490511074,26194641,zonesama,509658,Just Chatting,279,2026-12-03T02:30:50Z,en,"['robot', 'vtuber', 'vampire', 'animation', 'watchalong', 'English', 'Illustration', 'booba', 'feet', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319630432870,488187640,juicerewards,448390627,The Witcher 3: Wild Hunt Remastered,279,2026-12-01T13:05:50Z,en,"['drops', 'DropsEnabled', 'Badge', 'Badges', 'BadgeHunters', 'badgedrops', 'English', 'witcher3']",2026-12-03,10-20-54,Thursday
+318013726711,37644866,covent,1867279146,Grand Theft Auto VI,279,2026-12-03T01:01:19Z,en,"['ADHD', 'PNW', 'English', 'gta']",2026-12-03,10-20-54,Thursday
+317362844885,1607795436,a6467050,1496435078,Casino Simulator 2024,277,2026-12-03T01:30:23Z,ru,"['слоты', 'казино', 'пузаныч', 'puzan', 'заносынедели', 'казинострим', 'казиноонлайн', 'slots', 'English', 'Русский']",2026-12-03,10-20-54,Thursday
+319805908980,130012553,mandyl,516575,VALORANT,277,2026-12-02T15:39:22Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+320129149015,1518077,goldglove,1867279146,Grand Theft Auto VI,277,2026-12-03T02:17:10Z,en,"['GoldGlove', 'English', 'PortlandTrailBlazers', 'SeattleMariners', 'DadsOfTwitch', 'ADHD']",2026-12-03,10-20-54,Thursday
+322698761307,411114587,hales,771448419,AION 2,276,2026-12-02T19:31:48Z,en,"['English', 'feet', 'LGBTQFriendly', 'VeteranFriendly', 'Woman', 'yapping', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317361514325,880280523,b1ezzed,32399,Counter-Strike,276,2026-12-02T20:17:53Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+320127559383,208239719,nicknayersina,509658,Just Chatting,275,2026-12-03T00:01:33Z,en,"['English', 'nicknayersina', 'justchatting', 'gta6', 'gta', 'grandtheftauto', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322530534489,238154450,glory__2020,114524791,Shadowverse: Worlds Beyond,275,2026-12-03T00:44:48Z,ja,"['日本語', 'Youtube同時配信']",2026-12-03,10-20-54,Thursday
+322532794585,100408103,zchum,1867279146,Grand Theft Auto VI,275,2026-12-03T02:37:22Z,en,['English'],2026-12-03,10-20-54,Thursday
+317400170070,1612839857,casino_buster_3183897,1867279146,Grand Theft Auto VI,275,2026-12-03T02:33:21Z,ru,"['buster', 'бустер', 'заносынедели', 'занос', 'слоты', 'slots', 'казино', 'Русский', 'стрим', '1win']",2026-12-03,10-20-54,Thursday
+319659499638,136975562,ouluh,771448419,AION 2,274,2026-12-03T00:41:08Z,pt,"['Português', 'MMO', 'MMORPG', 'FPS', 'AION2', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+322700248283,146201683,melanji,516575,VALORANT,274,2026-12-02T22:10:32Z,en,"['English', 'watchparty', 'analysis', 'whimsy', 'yapping', 'bleh']",2026-12-03,10-20-54,Thursday
+322577255386,31506856,skinnedteen,509658,Just Chatting,274,2026-12-03T02:29:11Z,en,"['Horror', '90sVIBES', 'TwitchOG', 'CozyChaos', 'Yapper', 'English', 'Vtuber', 'pngtuber', 'optedoutofai', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321720734176,8970565,authorblues,27284,Retro,274,2026-12-03T01:13:05Z,en,"['English', 'RetroAchievements', 'Speedrun', 'speedrunning', 'TransRights', 'NoAI']",2026-12-03,10-20-54,Thursday
+319745812085,512168889,rhaychuu,509658,Just Chatting,271,2026-12-02T22:22:29Z,pt,"['Português', 'Anime', 'Brasil', 'react', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+315749028463,1479334467,weshnjwaa,509658,Just Chatting,271,2026-12-02T22:27:12Z,zh,"['衛生紙牌主播', '唱歌', 'Singing', '中文', 'うた枠', '启用掉宝']",2026-12-03,10-20-54,Thursday
+317454658644,604779669,weeeny_,32399,Counter-Strike,271,2026-12-02T18:00:25Z,ru,"['Русский', 'PGC2026']",2026-12-03,10-20-54,Thursday
+322702621915,125217175,speedgaming4,7595,Super Metroid,271,2026-12-03T00:50:10Z,en,"['Competitive', 'Speedrun', 'Commentary', 'Tournament', 'Randomizer', 'Racing']",2026-12-03,10-20-54,Thursday
+319748319349,1078193716,sindromefps,29452,Virtual Casino,271,2026-12-03T01:43:51Z,pt,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+318483428450,625931244,mawkzy_,30921,Rocket League,270,2026-12-02T13:14:45Z,fr,"['Dropsactivés', 'Français']",2026-12-03,10-20-54,Thursday
+317400233558,1613118705,coscu_casino_9244786,1867279146,Grand Theft Auto VI,270,2026-12-03T03:11:30Z,ru,"['Spanish', 'Gambling', 'Argentina', 'Casino', 'Slot', 'Slots', 'Coscu', 'Русский']",2026-12-03,10-20-54,Thursday
+317400167510,1608972525,frg_kazik_8054511,33214,Fortnite,270,2026-12-03T02:31:22Z,ru,"['слоты', 'лудоман', 'казино', 'casino', 'заносы', 'эвелон', 'evelon', 'евелон', 'English', 'Русский']",2026-12-03,10-20-54,Thursday
+321415897822,142915097,auroralgames,2014795392,Infinity Nikki,269,2026-12-02T21:50:26Z,en,"['GFUEL', 'Friendly', 'LurkerFriendly', 'DropsEnabled', 'Chill', 'Snacks', 'English', 'Sponsored', 'Ad', 'NewPlayer']",2026-12-03,10-20-54,Thursday
+317456809940,1608037098,arthas_casino2714363,32399,Counter-Strike,269,2026-12-03T03:09:52Z,ru,"['Русский', 'Папич', 'arthas', 'evilarthas', 'ludik', 'артас', 'papich', 'casino', 'казино', 'лудик']",2026-12-03,10-20-54,Thursday
+320115129047,105623158,mst3k,499973,Always On,268,2026-12-01T21:41:57Z,en,"['MST3K', 'Movies', 'Movie', 'TV', 'Retro', 'AlwaysOn', 'Television', 'Comedy', 'Film', 'films']",2026-12-03,10-20-54,Thursday
+319809003764,188773692,loraxsp,509658,Just Chatting,268,2026-12-02T22:21:31Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319646107238,602954964,ilfubbe,1867279146,Grand Theft Auto VI,268,2026-12-02T18:18:57Z,it,['Italiano'],2026-12-03,10-20-54,Thursday
+316805082098,1326384213,aelis_chamamatti,509658,Just Chatting,268,2026-12-03T03:00:00Z,zh,"['中文', 'Vtuber', '我愛圖奇', '已讀亂回', '胃痛超人', '启用掉宝']",2026-12-03,10-20-54,Thursday
+322701405019,888028481,niru,19976,MapleStory,268,2026-12-02T23:32:13Z,en,"['English', 'slow', 'baddie', 'bald', 'specialneeds', '2486說你是羅傑', 'lowIQ']",2026-12-03,10-20-54,Thursday
+318546007395,1458056593,badgedir,509658,Just Chatting,268,2026-12-02T19:17:26Z,en,"['English', 'DropsEnabled', 'Badges', 'Database', 'FreeBadges', 'Charity']",2026-12-03,10-20-54,Thursday
+318548181348,170606644,audlonlx,459931,Old School RuneScape,267,2026-12-03T00:12:51Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321416960478,747246138,verasimila,2067181260,The Legend of Zelda: Ocarina of Time,267,2026-12-02T23:06:30Z,en,"['Vtuber', 'ADHD', 'Weed', 'Tomboy', 'Verisimilitude', 'Seisorta', 'Chatty', 'VtuberEN', 'English', 'Educational']",2026-12-03,10-20-54,Thursday
+317400230486,1610746542,1767143,509672,IRL,266,2026-12-03T03:10:30Z,ru,"['Casino', 'Русский', 'Slots', 'казино', 'ставки', 'слоты', 'спины', 'RAZER', 'заносы']",2026-12-03,10-20-54,Thursday
+319632605670,92655587,rescue,495202,Fire Emblem: Three Houses,266,2026-12-01T16:26:32Z,en,"['English', 'Comfy']",2026-12-03,10-20-54,Thursday
+318773341784,9679595,grimmmz,2132205352,Deadlock,266,2026-12-03T02:15:27Z,en,"['English', 'rpg', 'fps', 'comedy', 'variety', 'comedy', 'Horror']",2026-12-03,10-20-54,Thursday
+319748469621,1078199761,brackezxd,29452,Virtual Casino,266,2026-12-03T01:56:14Z,pt,"['PortuguêsBR', 'Português']",2026-12-03,10-20-54,Thursday
+322575687258,852340793,debussyasmr,509659,ASMR,266,2026-12-03T01:05:01Z,en,"['femboy', 'Scuffedstreamer', 'English', 'Vtuber', 'DebussyASMR', 'nerd', 'ASMR']",2026-12-03,10-20-54,Thursday
+322530833369,25536611,brian_f,1867279146,Grand Theft Auto VI,265,2026-12-03T01:00:01Z,en,"['English', 'FightingGameCommunity', 'fightinggames', 'streetfighter']",2026-12-03,10-20-54,Thursday
+319748153845,95147903,goatzincs,29452,Virtual Casino,265,2026-12-03T01:30:42Z,pt,"['CS2', 'Brasil', 'Alemanha', 'frança', 'Colombia', 'Português']",2026-12-03,10-20-54,Thursday
+321482718172,259426703,shiftytv,512710,Call of Duty: Warzone,265,2026-12-02T21:39:11Z,en,"['solo', 'sniping', 'english', 'hispanic', 'LFT', 'controller', 'adhd', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+316793896049,1008687237,masato_wtnb,509658,Just Chatting,265,2026-12-03T02:48:30Z,ja,"['日本語', '雑談', 'ゲーム雑談', '1440p60fps', 'ネタバレ注意', 'ネタバレ禁止', 'Drops有効']",2026-12-03,10-20-54,Thursday
+317398730454,63758697,lokenplays,1987896617,Dune: Awakening,264,2026-12-02T19:13:46Z,en,"['Chilled', 'Humor', 'QuestionsWelcome', 'English', 'LurkerFriendly', 'NewPlayersWelcome']",2026-12-03,10-20-54,Thursday
+318013456247,28339716,rualstorge,394568,RimWorld,264,2026-12-03T00:02:45Z,en,"['English', 'ClosedCaptions', 'wholesome', 'AntiMinMaxing', 'antirealism', 'Neurodivergent', 'NoBackseatingUnlessAsked', 'OptedOutofGenAI', 'NoGenAI']",2026-12-03,10-20-54,Thursday
+321482349276,225634436,thechichallenge,1867279146,Grand Theft Auto VI,264,2026-12-02T21:09:35Z,en,"['gtavi', 'gtavı', 'GTAViewers', 'GTAVILive', 'GTAVIGamePlay', 'thechichallenge', 'fyp', 'fypシ', 'fyptwitch', 'fypviral']",2026-12-03,10-20-54,Thursday
+318548836707,763632026,assodiroma_official,518203,Sports,264,2026-12-02T22:57:49Z,it,"['Italiano', 'DropAbilitati']",2026-12-03,10-20-54,Thursday
+322573495386,157100339,jupieverse,982017546,Palia,264,2026-12-02T22:51:03Z,en,"['Bisexual', 'Latina', 'English', 'ClosedCaptions', 'Woman', 'LurkerFriendly', 'SoothingVoice', 'Cozy', 'Palia']",2026-12-03,10-20-54,Thursday
+322575795034,587584543,godjamot,2083,RuneScape,264,2026-12-03T01:10:45Z,en,"['English', '420FriendlyStream', 'RS3', 'runescape', 'Pokémon', 'pokemongamingcommunity', 'stoner', 'NintendoSwitch', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322532073689,1340907742,coach_h1,509658,Just Chatting,264,2026-12-03T02:02:49Z,en,"['English', 'TDP', 'TheDecoyProject', 'predcatching', 'OnlineSafety', 'DropsEnabled', 'lawenforcement', 'safety', 'predator']",2026-12-03,10-20-54,Thursday
+317363010901,1613380577,vitus_casino_400107,27471,Minecraft,263,2026-12-03T02:49:11Z,ru,"['казино', 'стрим', 'казинострим', 'стримказино', 'Зубареффф', 'эвелон', 'English', 'Русский', 'мелстрой', 'бустер']",2026-12-03,10-20-54,Thursday
+322574060122,210915729,mxddy,1264310518,Marvel Rivals,263,2026-12-02T23:28:59Z,en,"['English', 'gorl', 'idkwhatimdoing', 'yapping', 'askaboutmydog', 'egoschat', 'SafeSpace', 'DogCam', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320127194327,110068325,midnababy,1867279146,Grand Theft Auto VI,262,2026-12-02T23:23:33Z,en,"['English', 'Comfy', 'Interactive', 'ParryQueen']",2026-12-03,10-20-54,Thursday
+319640558182,533715367,retrolongplay,27284,Retro,262,2026-12-02T09:10:07Z,en,"['Retro', 'Games', 'TV', 'TAS', 'Speedrun', 'Speedrunning', 'Longplay', 'Marathon', 'English', 'Playthrough']",2026-12-03,10-20-54,Thursday
+320126229079,1484041119,boxy,499634,Crypto,262,2026-12-02T21:24:54Z,en,"['English', 'crypto']",2026-12-03,10-20-54,Thursday
+319464503143,1020972504,hyperi1cs2,32399,Counter-Strike,261,2026-12-03T00:21:57Z,en,['English'],2026-12-03,10-20-54,Thursday
+321484732764,81830016,snowyfluff,499003,VRChat,261,2026-12-02T23:50:39Z,en,"['Furry', 'Bisexual', 'LGBT', 'Vtuber', 'vrchat', 'Gay', 'Interactive', '18OVER', 'Educational', 'Furries']",2026-12-03,10-20-54,Thursday
+315772413040,26766376,q158688920,509658,Just Chatting,261,2026-12-03T02:16:43Z,zh,"['中文', 'gamer', 'pokemon', 'Pokémon', '启用掉宝']",2026-12-03,10-20-54,Thursday
+322530110041,134559618,papapoob,1867279146,Grand Theft Auto VI,261,2026-12-03T00:21:05Z,en,"['poob', 'papapoob', 'fink', 'finkter', 'English', 'dogter', 'indianapolisjones']",2026-12-03,10-20-54,Thursday
+318772231768,118376649,raeibon,513143,Teamfight Tactics,260,2026-12-02T23:42:30Z,en,['English'],2026-12-03,10-20-54,Thursday
+318014178423,81413527,vegas,2132205352,Deadlock,260,2026-12-03T02:25:39Z,en,"['English', 'silly', 'peak', 'femboy', 'Eternus']",2026-12-03,10-20-54,Thursday
+316425859050,617224090,zorgo_hs,138585,Hearthstone,259,2026-12-03T01:27:11Z,en,"['Battlegrounds', 'Autobattler', 'English']",2026-12-03,10-20-54,Thursday
+322575052890,515513353,itsstephlee,1867279146,Grand Theft Auto VI,259,2026-12-03T00:30:10Z,en,['English'],2026-12-03,10-20-54,Thursday
+321483287260,53927878,destroy,512710,Call of Duty: Warzone,259,2026-12-02T22:22:51Z,en,"['English', 'ADHD', 'hype', 'vibestream', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322701956571,134522528,feelssunnyman,1867279146,Grand Theft Auto VI,258,2026-12-03T00:08:03Z,en,"['English', 'kai', 'kaicenat', 'ishowspeed', 'speed', 'amp', 'jynxzi', 'caseoh', 'ron', 'stableronaldo']",2026-12-03,10-20-54,Thursday
+322568057562,452453065,texasich,459931,Old School RuneScape,258,2026-12-02T09:35:12Z,en,"['English', 'GameReviews', 'FirstLook', 'GameRecommendations', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319807741556,132483534,fk_knight,602040818,NBA 2K27,257,2026-12-02T20:17:25Z,en,"['Português', 'English']",2026-12-03,10-20-54,Thursday
+321417891422,1195600627,wollenburger,30921,Rocket League,257,2026-12-03T00:01:34Z,en,"['English', 'Rocketeleague']",2026-12-03,10-20-54,Thursday
+320124223447,1418939132,missmikkaa247,499973,Always On,257,2026-12-02T15:49:05Z,en,"['Rerun', 'AlwaysOn', 'English']",2026-12-03,10-20-54,Thursday
+319655032566,110225525,fixlol1,21779,League of Legends,256,2026-12-02T17:32:36Z,es,"['Español', 'leagueoflegends', 'ADC', 'Challenger', 'proplayer', '9zTeam']",2026-12-03,10-20-54,Thursday
+319812628724,1174366181,elpatoncha,498566,Slots,256,2026-12-03T02:31:36Z,en,['English'],2026-12-03,10-20-54,Thursday
+322575086682,31771971,yinliner,2132205352,Deadlock,256,2026-12-03T00:31:52Z,en,['English'],2026-12-03,10-20-54,Thursday
+319747456501,1472934467,love_win777,29452,Virtual Casino,255,2026-12-03T00:34:50Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+320129167703,714967809,welchelas,509658,Just Chatting,255,2026-12-03T02:18:42Z,es,"['mexico', 'Latinoamérica', 'Español', 'twıtch', 'justchatting', 'Autismo', 'forninte', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+318013410807,39763722,star0chris,512953,ELDEN RING,255,2026-12-02T23:53:29Z,en,"['Speedrun', 'Challenge', 'TheseTagsAreUseless', 'Educational', 'AdsAreCringe', 'RosesAreRed', 'ChatIsHardToManage', 'ForgetWhatYouJustRead', 'IHaveBrainDamage', 'English']",2026-12-03,10-20-54,Thursday
+317363053525,1608703730,3161158,123184772,EA Sports FC 27,254,2026-12-03T03:07:50Z,ru,"['Casino', 'Русский', 'English', 'casinosimulator', 'казино', 'virtualcasino', 'рулетка', 'слоты', 'спины', 'OLYMPUS']",2026-12-03,10-20-54,Thursday
+319812898036,189123540,2xferizi,32399,Counter-Strike,254,2026-12-03T02:56:41Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+319747209589,102610592,vitokng,32399,Counter-Strike,253,2026-12-03T00:15:13Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+321420418014,479451363,aeriytheneko,499003,VRChat,253,2026-12-03T02:08:53Z,en,"['asmr', 'anime', 'dance', 'art', 'English']",2026-12-03,10-20-54,Thursday
+319581461221,1604055224,kayrah_247,21779,League of Legends,253,2026-12-02T16:11:02Z,fr,"['Rerun', 'VOD', 'rediffusion', 'leagueoflegends', 'psychologie', 'Français']",2026-12-03,10-20-54,Thursday
+321719560672,116675659,anothermatt_,75115,Mewgenics,253,2026-12-03T00:21:40Z,en,"['English', 'matt', 'mewgenics', 'isaac', 'buck', 'bumble', 'Pikmin']",2026-12-03,10-20-54,Thursday
+321723060960,44338537,burkeblack,367978322,"Warhammer 40,000: Dawn of War IV",253,2026-12-03T02:58:30Z,en,"['English', 'Pirate', 'PG16', 'NoPolitics', 'NoStorySpoilers', 'BackSeatingAllowed']",2026-12-03,10-20-54,Thursday
+315770189808,1486920318,cri_vmmkrcu6,498566,Slots,253,2026-12-02T09:19:10Z,es,['Español'],2026-12-03,10-20-54,Thursday
+322573466202,132739183,mukluk,12924,Warcraft III,253,2026-12-02T22:48:55Z,en,"['English', 'AMA']",2026-12-03,10-20-54,Thursday
+319637789414,682075518,theuniteddjs,1669431183,DJs,252,2026-12-01T22:42:34Z,de,"['Deutsch', 'music', 'DJ', 'Techno', 'Trance', 'trend', 'DJANE', 'Events', 'viral', 'vinyl']",2026-12-03,10-20-54,Thursday
+322574726874,558806680,elultimocirculo,1867279146,Grand Theft Auto VI,252,2026-12-03T00:10:06Z,es,"['Español', 'Fortnite', 'warzone', 'pubg', 'chicagamer', 'Ranked', 'rankedrivals', 'Battlefield6']",2026-12-03,10-20-54,Thursday
+322701433819,243290777,kendralyssa,26936,Music,252,2026-12-02T23:34:28Z,en,"['Canadian', 'English', 'Musician', 'LGBTQIAPlus', 'Singing', 'looping', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318772369752,133725096,fruitberries,27471,Minecraft,252,2026-12-03T00:03:05Z,en,['English'],2026-12-03,10-20-54,Thursday
+318012945143,79294007,mira,509658,Just Chatting,252,2026-12-02T22:01:20Z,en,"['English', 'Iceland', 'Japan', 'Sweden', 'Norway', 'Scandinavia', 'USA', 'Canada', 'America', 'Netherlands']",2026-12-03,10-20-54,Thursday
+317361692757,83458162,sanekingg,29595,Dota 2,251,2026-12-02T20:48:48Z,ru,"['Русский', 'Английский']",2026-12-03,10-20-54,Thursday
+319656921462,918622439,esponjaperdida,27471,Minecraft,251,2026-12-02T21:18:44Z,pt,"['Português', 'minecraft', 'Reposição']",2026-12-03,10-20-54,Thursday
+321419570270,1027750470,staydownkayy,509658,Just Chatting,251,2026-12-03T01:27:03Z,en,"['English', 'USA', 'CLOVERBOYZ', 'kaicenat', 'Reggie', 'jaycincoo', 'tylil', 'StreamerAwards', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321487861468,1384632634,tylenolfits,511701,Ready or Not,250,2026-12-03T02:18:36Z,en,"['WINNER', 'rage', 'funny', 'gaming', 'fun', 'chill', 'RoadToPartner', 'trending', 'stream', 'talk']",2026-12-03,10-20-54,Thursday
+322529608409,489298439,cinemarxism,509658,Just Chatting,250,2026-12-02T23:54:04Z,en,"['English', 'KansasCity', 'dsa', 'news', 'CertfiedYapper', 'tenantunion', 'TransRights', 'AMA', 'movies', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319658990838,188210046,saegusinha,19619,Tibia,249,2026-12-03T00:05:32Z,pt,"['Português', 'inglês', 'PKA', 'PokemonAlliance']",2026-12-03,10-20-54,Thursday
+318013722743,891197166,torioriane,509658,Just Chatting,248,2026-12-03T01:00:35Z,en,"['English', 'vtuber', 'brat', 'adhd', 'mold', 'girlfailure', 'Yapper', 'alpha', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321717413344,22816432,xwater,1057274213,Gaggl,248,2026-12-02T22:23:33Z,en,"['English', 'gangussy', 'roguemon', 'wetblankets', 'plinko', 'hairymilk', 'thisisthelongestatagcanbe', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320124979159,400999129,clout,27471,Minecraft,248,2026-12-02T18:21:51Z,en,"['English', 'GamerCasual', 'melly']",2026-12-03,10-20-54,Thursday
+318548353380,187723793,donilool,21779,League of Legends,247,2026-12-03T00:55:49Z,es,"['Español', 'leagueoflegends']",2026-12-03,10-20-54,Thursday
+321483225564,502910480,skratchbastid,1669431183,DJs,247,2026-12-02T22:18:36Z,en,"['DropsEnabled', 'English']",2026-12-03,10-20-54,Thursday
+316375027176,525258443,yozora,1867279146,Grand Theft Auto VI,247,2026-12-03T00:34:17Z,en,"['NewZealand', 'Woman', 'English', 'DeckConstruction', 'hag', 'Furry', 'Vtuber', 'unblockableCuteness', 'ＥＮＧＬＩＳＨ']",2026-12-03,10-20-54,Thursday
+317398935638,102195036,yurapivo,29595,Dota 2,247,2026-12-02T19:42:34Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+322574278234,109609449,lake,459931,Old School RuneScape,247,2026-12-02T23:43:44Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321416844510,63585181,bookofken,1867279146,Grand Theft Auto VI,246,2026-12-02T23:00:00Z,en,"['English', 'dailystream', 'BookOfKen', 'couple', 'horrorgames', 'variety', 'roleplay']",2026-12-03,10-20-54,Thursday
+316653457259,73254415,maelstorm,29595,Dota 2,246,2026-12-02T21:57:16Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+322577404250,612577773,hansumfella,509658,Just Chatting,246,2026-12-03T02:36:57Z,en,['English'],2026-12-03,10-20-54,Thursday
+319812666612,30458295,frttt,509658,Just Chatting,246,2026-12-03T02:34:56Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+317456809812,1613627428,egor_krid_971012,18122,World of Warcraft,245,2026-12-03T03:09:46Z,ru,"['крид', 'егоркрид', 'kreed', 'casino', 'казино', 'казинострим', 'стримказино', '1win', 'English', 'Русский']",2026-12-03,10-20-54,Thursday
+322687667803,47606906,mews,509658,Just Chatting,245,2026-12-01T23:05:31Z,en,"['English', 'COZY', 'anime', 'dallas', 'viet', 'dance', 'viewergames', 'Furry', 'feet', 'ValorantPartner']",2026-12-03,10-20-54,Thursday
+322576995674,45414602,gyre,27284,Retro,244,2026-12-03T02:15:54Z,en,"['Retro', 'Speedrun', 'Challenge', 'Chill', 'English']",2026-12-03,10-20-54,Thursday
+316374958056,73153515,myelingames,407314011,Marathon,243,2026-12-03T00:00:38Z,en,"['English', 'Australian']",2026-12-03,10-20-54,Thursday
+322699274331,137517206,kaemii,516575,VALORANT,243,2026-12-02T20:39:04Z,en,['English'],2026-12-03,10-20-54,Thursday
+319812795380,89380225,mgr11k,29452,Virtual Casino,242,2026-12-03T02:47:14Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+316804770546,414925309,epic__ow,515025,Overwatch,241,2026-12-03T00:55:54Z,ja,"['ow', 'Japanese', 'Korean', 'English', '日本語']",2026-12-03,10-20-54,Thursday
+315737745518,17858826,albislol,18122,World of Warcraft,240,2026-12-02T21:41:44Z,zh,"['中文', '启用掉宝']",2026-12-03,10-20-54,Thursday
+321478864348,102478827,simplyvizniz,29307,Path of Exile,240,2026-12-02T14:56:37Z,en,['English'],2026-12-03,10-20-54,Thursday
+321481791068,805196060,abbasoov,509672,IRL,240,2026-12-02T20:23:37Z,ru,"['Русский', 'аббас', 'аббасов', 'абас']",2026-12-03,10-20-54,Thursday
+321418981598,131176139,jazzyguns,1867279146,Grand Theft Auto VI,239,2026-12-03T00:58:47Z,en,"['BlackCreators', 'gaming', 'funny', 'english', 'gameplay', 'justchatting', 'English', 'Comedy', 'AfricanAmerican', 'GrandTheftAutoVI']",2026-12-03,10-20-54,Thursday
+322571329242,1028982832,booka,32982,Grand Theft Auto V,239,2026-12-02T19:50:40Z,en,['English'],2026-12-03,10-20-54,Thursday
+320128076375,21733581,will_shand,66082,Games + Demos,239,2026-12-03T00:53:40Z,en,"['horror', 'nobackseating', 'backseatingallowed', 'chill', 'scary', 'FirstPlaythrough', 'Rabbit', 'nudebusdriver', 'NoGenAI', 'ASMR']",2026-12-03,10-20-54,Thursday
+321486311388,883773038,unnamed471,1867279146,Grand Theft Auto VI,239,2026-12-03T01:05:41Z,en,"['Furry', 'Vtuber', 'English', 'Yapper', 'cringe', 'ENVtuber', 'Gay', 'Bimbofication', 'enby', 'Nonbinary']",2026-12-03,10-20-54,Thursday
+321417273310,1345792645,factualbeast,1867279146,Grand Theft Auto VI,238,2026-12-02T23:26:33Z,en,"['English', 'Rocketleaguegameplay', 'rocketleaguelivestream', 'rocketleagielive', 'rocketleaguelevel']",2026-12-03,10-20-54,Thursday
+316402478057,1193339909,cerseasoulstorm,512033,GODDESS OF VICTORY: NIKKE,238,2026-12-03T01:55:55Z,en,"['Australian', 'English', 'chromaSHIFT']",2026-12-03,10-20-54,Thursday
+317400214614,184634287,terablade,1867279146,Grand Theft Auto VI,237,2026-12-03T03:01:53Z,ru,"['Русский', 'highskill', 'Аниме', 'horrorgames', 'Anime', 'кино', 'Speedrunner', 'gta', 'English']",2026-12-03,10-20-54,Thursday
+316804868466,706933752,michaaam,509658,Just Chatting,237,2026-12-03T01:34:06Z,ja,"['女性', 'woman', 'Asian', 'Travel', 'Japanese', '日本語', 'English', '中文', 'Japan', 'IRL']",2026-12-03,10-20-54,Thursday
+319657407478,128544632,ookina,513143,Teamfight Tactics,236,2026-12-02T22:07:49Z,pt,"['Português', 'jungle', 'TFT', 'Ranked', 'idle', 'IdleGame', 'lol', 'leagueoflegeneds', 'league']",2026-12-03,10-20-54,Thursday
+322700146779,198409898,mikjeane,18122,World of Warcraft,236,2026-12-02T22:02:12Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321486874076,108010539,getgianni,1247020736,Assembly Run,236,2026-12-03T01:31:19Z,en,"['Retro', 'FPS', 'Arena', 'Shooter', 'Gianni', 'ULTRAKILL', 'VoiceActing', 'English', 'Mature']",2026-12-03,10-20-54,Thursday
+322577458522,98762277,arlender21,509658,Just Chatting,236,2026-12-03T02:39:48Z,es,"['Humor', 'Indie', 'Casual', 'Gameplay', 'UntitledGooseGame', 'Ganso', 'Caos', 'español', 'latam', 'Arlender21']",2026-12-03,10-20-54,Thursday
+322525495385,554712890,sang,511224,Apex Legends,235,2026-12-02T17:39:04Z,en,"['English', 'apex', 'Sang', 'SangAPEX', 'MnK', 'MouseANDKeyboard', 'ballistic', 'apexpredator', 'top500', 'movement']",2026-12-03,10-20-54,Thursday
+315748098159,907334098,serimm11,509658,Just Chatting,235,2026-12-02T14:52:40Z,ko,"['US', '한국어']",2026-12-03,10-20-54,Thursday
+322574961242,805571965,psypho,460630,Rainbow Six Siege,235,2026-12-03T00:24:58Z,en,"['English', 'IRL', 'Female', 'Filipino', 'ADHD', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322704994139,51549758,loganolio,509658,Just Chatting,235,2026-12-03T02:48:07Z,en,"['Educational', 'LGBTQIAPlus', 'English', 'Fatherless', 'FormerKohlsEmployee', 'Chopped', 'UselessBisexual', 'momsloveme', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321418983518,189970662,qaymichael,32982,Grand Theft Auto V,234,2026-12-03T00:58:53Z,en,"['English', 'LGBT', 'Gay', 'LGBTQ']",2026-12-03,10-20-54,Thursday
+321417699934,276337840,greekwario,18122,World of Warcraft,234,2026-12-02T23:51:59Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322704705115,1539541465,garherdsol,499634,Crypto,233,2026-12-03T02:33:28Z,en,['English'],2026-12-03,10-20-54,Thursday
+318773026136,59839021,whisqey,509658,Just Chatting,233,2026-12-03T01:35:58Z,en,"['English', 'LGBTQ', 'smallpp', 'MediumUgly', 'wisdom', 'kidneystones', 'Latina', 'bigballs', 'Bulgarian', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321419794526,672848712,ellienoire,511391,Hollow Knight: Silksong,233,2026-12-03T01:37:58Z,en,"['English', 'mommy', 'AIOptedOut', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321419254750,1021045515,kevinjuarezarr,27471,Minecraft,233,2026-12-03T01:10:34Z,es,"['Español', 'roblox', 'charlando', 'CDMX', 'Mexico']",2026-12-03,10-20-54,Thursday
+318772002392,1310417793,kaylieuh,32982,Grand Theft Auto V,233,2026-12-02T23:06:24Z,en,"['English', 'UnitedStates', 'Cool', 'Nonchalant', 'LGBTQFriendly', 'ReadsChat', 'girl', 'humble']",2026-12-03,10-20-54,Thursday
+316804762098,271076009,meltstera,511224,Apex Legends,233,2026-12-03T00:51:47Z,ja,"['日本語', 'VALORONAT', '雑談', 'fps', 'ApexLegdends']",2026-12-03,10-20-54,Thursday
+319462733671,211773644,edzzcs,32399,Counter-Strike,232,2026-12-02T20:59:11Z,en,"['albania', 'English', 'Shqip', 'Albania', 'bne', 'juanflatroo']",2026-12-03,10-20-54,Thursday
+319660618742,165532546,refusedcs,32399,Counter-Strike,232,2026-12-03T02:12:26Z,es,['Español'],2026-12-03,10-20-54,Thursday
+319812932596,270403731,bvautti,498566,Slots,232,2026-12-03T03:00:02Z,es,['Español'],2026-12-03,10-20-54,Thursday
+318772885848,74781515,theawesomesauce,20941,Wizard101,232,2026-12-03T01:16:51Z,en,['English'],2026-12-03,10-20-54,Thursday
+319656650230,227240947,camiyuk,516575,VALORANT,232,2026-12-02T20:49:22Z,pt,"['valorant', 'mulher', 'gamer', 'girl', 'gamergirl', 'melhordomundo', 'aspas', 'radiante', 'Português', 'subathon']",2026-12-03,10-20-54,Thursday
+319658812918,98738591,ruaniz1k4,509658,Just Chatting,232,2026-12-02T23:54:11Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+318543327075,487510275,lofigirl,26936,Music,231,2026-12-02T15:06:14Z,en,"['study', 'chill', 'music', 'playlist', 'radio', 'relax', 'beats', 'lofi', 'lofigirl', 'sleep']",2026-12-03,10-20-54,Thursday
+318547725924,28740713,condejorge,496735,Barotrauma,231,2026-12-02T22:51:58Z,es,['Español'],2026-12-03,10-20-54,Thursday
+318548223716,94979292,gobosteur,513143,Teamfight Tactics,231,2026-12-03T00:21:33Z,fr,['Français'],2026-12-03,10-20-54,Thursday
+322528100953,87312874,yeroldad,27284,Retro,231,2026-12-02T22:08:48Z,en,"['60s', '70s', '80s', '90s', 'GameShow', 'Retro', 'English', 'beer', 'MST', 'CEOofTwitch']",2026-12-03,10-20-54,Thursday
+319749173493,1350389465,tavaresrenan_,29452,Virtual Casino,231,2026-12-03T03:04:44Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+322527565657,799143178,furball_farm,509658,Just Chatting,230,2026-12-02T21:22:30Z,en,"['DropsEnabled', 'English', 'cat', 'sanctuary', 'animal', 'furball', 'Charity', 'fundraiser', 'TogetherForGood', 'SEASONOFGIVE']",2026-12-03,10-20-54,Thursday
+317387148758,1425048522,seonyumi,116747788,"Pools, Hot Tubs, and Beaches",230,2026-12-01T04:58:51Z,en,['English'],2026-12-03,10-20-54,Thursday
+321719125856,96347469,hannahhyrule,66082,Games + Demos,230,2026-12-03T00:00:57Z,en,"['English', 'Vtuber', 'VoiceActing', 'Captain', 'WOMANWOAHHBEWBA', 'ADHD', 'yearner', 'VirgoLibra', 'dom']",2026-12-03,10-20-54,Thursday
+316793918065,836316487,curihara0807,511224,Apex Legends,230,2026-12-03T02:57:48Z,ja,"['apex', 'ばけもん', '日本語', 'Engisih']",2026-12-03,10-20-54,Thursday
+322530856537,42648583,max_rainttv,491487,Dead by Daylight,229,2026-12-03T01:00:42Z,en,"['deadbydaylight', 'openlobby', 'mentalheath', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319660108534,608593738,arururosario,27284,Retro,229,2026-12-03T01:28:33Z,en,"['Anime', 'Vtuber', 'BASED', 'CUNY', 'imouto', 'English', 'autism', 'waifu', 'cuny']",2026-12-03,10-20-54,Thursday
+319587855077,570983720,sandyjackson,498592,I'm Only Sleeping,229,2026-12-02T23:53:32Z,de,"['german', 'music', 'cozy', 'subathon', 'gaming', 'lgbtq', 'summer', 'singing', 'sports', 'gamescom']",2026-12-03,10-20-54,Thursday
+322701255259,42415346,garukubluemoon,723826053,Subnautica 2,229,2026-12-02T23:22:31Z,en,"['Vtuber', 'HellHound', 'STINKY', 'Interactive', 'WholesomelyUnhinged', 'AAAAAAAAAAAAA', 'Horror', 'Furry', 'English', 'ChaosEnergy']",2026-12-03,10-20-54,Thursday
+319586556517,823433067,deejaybariskay,138585,Hearthstone,228,2026-12-02T21:27:25Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+318549695075,58909887,adamcouser,1867279146,Grand Theft Auto VI,228,2026-12-03T00:54:12Z,en,"['English', 'NorthernIreland', 'Horror', 'irish', 'BlindPlaythrough', 'MarblesonStream', 'Belfast', 'funny', 'Partnered']",2026-12-03,10-20-54,Thursday
+321718752480,61745024,quailcomposite,1510789205,Planet Zoo 2,228,2026-12-02T23:43:04Z,en,['English'],2026-12-03,10-20-54,Thursday
+318548856419,68824235,terrecassee,491487,Dead by Daylight,228,2026-12-02T23:00:04Z,fr,"['Chill', 'DBD', 'Fr', 'BlagueNulle', 'drop', 'dbdcreator', 'Français', 'DropsActivés']",2026-12-03,10-20-54,Thursday
+320128966615,835098922,mementosmori,499003,VRChat,228,2026-12-03T02:02:16Z,en,['English'],2026-12-03,10-20-54,Thursday
+322703141723,158144220,elkirols,27471,Minecraft,228,2026-12-03T01:16:42Z,es,"['elkirols', 'ElKiroLS', 'Mèxico', 'Español', 'minecraft', 'survival']",2026-12-03,10-20-54,Thursday
+319656805238,64390837,zeusghostz,771448419,AION 2,228,2026-12-02T21:05:35Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+321482798684,451597200,daquanwiltshire,509658,Just Chatting,227,2026-12-02T21:45:39Z,en,"['BlackStreamer', 'DSG', 'English', 'fng', 'YRG', 'Kaimafia', 'DEO', 'egirl', 'LGBTQFriendly', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322577075290,1056472714,jaymommy0,509658,Just Chatting,226,2026-12-03T02:19:38Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319809120116,196104241,feliperas,417528,Albion Online,226,2026-12-02T22:30:35Z,pt,"['albion', 'cursed', 'albiononline', 'Português', 'comedia', 'gta6', 'dropson', 'drops', 'Drop', 'MMORPG']",2026-12-03,10-20-54,Thursday
+320128233815,67650991,realkraftyy,1867279146,Grand Theft Auto VI,226,2026-12-03T01:04:24Z,en,"['English', 'ExtractionShooter', 'MEN']",2026-12-03,10-20-54,Thursday
+316375247080,195047234,dragneel_fh,29595,Dota 2,226,2026-12-03T02:13:56Z,ru,"['Русский', 'dota', 'dota2', 'дота']",2026-12-03,10-20-54,Thursday
+322704497371,175504262,rectrixx,1021622343,The Spell Brigade,225,2026-12-03T02:23:44Z,en,['English'],2026-12-03,10-20-54,Thursday
+319657180662,106690387,ness,18122,World of Warcraft,225,2026-12-02T21:46:47Z,pt,"['Português', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+322577049562,462208622,elsrsanto,509658,Just Chatting,225,2026-12-03T02:18:12Z,es,"['Español', 'elsrsanto', 'elciber', 'podcast', 'comedía', 'Comedy', 'comunidad', 'justcchatting', 'México', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+319748362997,42530216,el_st4rk,29452,Virtual Casino,224,2026-12-03T01:47:19Z,pt,"['cassino', 'slot', 'aovivo', 'brasil', 'Português']",2026-12-03,10-20-54,Thursday
+320129461079,89007125,meiya,18122,World of Warcraft,224,2026-12-03T02:42:04Z,en,"['English', 'NoSpoilers', 'Vtuber', 'fomx', 'insane', 'PsychologicalHorror', 'vampiresallowed', 'NoRedditors', 'NoMayoNoMustard', 'mentallycracked']",2026-12-03,10-20-54,Thursday
+319463788391,480415475,effect,511224,Apex Legends,224,2026-12-02T22:34:17Z,en,"['русский', 'egirl', 'uwu', 'clown', 'pro', 'anime', 'English']",2026-12-03,10-20-54,Thursday
+319744873205,97333488,africaalbion,417528,Albion Online,223,2026-12-02T20:45:26Z,pt,"['Português', 'English', 'drops', 'PvP', 'zvz', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+319809088372,103956988,naitte7,32399,Counter-Strike,223,2026-12-02T22:28:06Z,pt,"['English', 'Português']",2026-12-03,10-20-54,Thursday
+319657408758,124667314,esquadraomav,1867279146,Grand Theft Auto VI,223,2026-12-02T22:07:57Z,pt,"['campanha', 'hard', 'RTX', 'RTX4080', 'raytracing', 'HardestDifficulty', 'Português']",2026-12-03,10-20-54,Thursday
+319748931061,121135512,hfndota,29595,Dota 2,223,2026-12-03T02:38:31Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+319630135654,56148610,aethelthryth,509658,Just Chatting,223,2026-12-01T12:27:10Z,bg,"['Български', 'СРазрешениDrops']",2026-12-03,10-20-54,Thursday
+322574601178,28344564,agbin3r,1867279146,Grand Theft Auto VI,223,2026-12-03T00:02:39Z,es,['Español'],2026-12-03,10-20-54,Thursday
+322561403354,123424342,chilledcat_music,26936,Music,223,2026-12-02T01:01:20Z,en,"['chill', 'Relax', 'Radio', 'Loーfi', 'LofiMusicChill', 'lofimusic', 'study', 'playlist', 'lofihiphop', 'Australia']",2026-12-03,10-20-54,Thursday
+322575841498,69730130,charli,32982,Grand Theft Auto V,222,2026-12-03T01:13:18Z,en,"['English', 'Roleplay', 'VoiceActing', 'tarot', 'NoPixel', 'clowncil']",2026-12-03,10-20-54,Thursday
+321415718878,498077666,luciyasa,1264310518,Marvel Rivals,222,2026-12-02T21:35:54Z,en,"['tiktok', 'supportmain', 'marvelrivals', 'invisiblewoman', 'drops', 'luciyasa', 'womeninstem', 'english', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+318773747544,46708418,btmc,21465,osu!,221,2026-12-03T03:06:48Z,en,['English'],2026-12-03,10-20-54,Thursday
+319660500726,611698006,gallego83,33214,Fortnite,221,2026-12-03T02:02:08Z,es,['Español'],2026-12-03,10-20-54,Thursday
+316805042674,129633191,iam_xq,516575,VALORANT,221,2026-12-03T02:44:18Z,ja,['日本語'],2026-12-03,10-20-54,Thursday
+319660904438,216809120,fiireh,498566,Slots,221,2026-12-03T02:37:44Z,es,['Español'],2026-12-03,10-20-54,Thursday
+322701732443,520431028,nater4l,509658,Just Chatting,221,2026-12-02T23:54:42Z,en,"['English', 'nater4L', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322699932763,96726940,candyquartz,492035,Resident Evil,221,2026-12-02T21:43:39Z,en,"['ADHD', 'Horror', 'Cozy', 'English', 'spooky', 'silenthill', 'yapper']",2026-12-03,10-20-54,Thursday
+318542992484,477131976,9miller_thereal1,1867279146,Grand Theft Auto VI,221,2026-12-02T15:36:49Z,pt,"['Português', 'grandtheftauto', 'gtavi', 'HipHop', 'gaming', 'reddeadredemption2', 'rockstargames', 'gta6', 'GrandTheftAutoVI']",2026-12-03,10-20-54,Thursday
+321419781982,73291504,extraseedless,509659,ASMR,221,2026-12-03T01:37:27Z,en,"['comfy', 'relaxing', 'chill', 'asmrtist', 'classicasmr', 'asmr', 'English']",2026-12-03,10-20-54,Thursday
+319464833383,246624681,misolo3,498592,I'm Only Sleeping,221,2026-12-03T01:45:08Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+321488723932,144132274,chuckmoulton,743,Chess,221,2026-12-03T03:01:07Z,en,"['English', 'bughouse']",2026-12-03,10-20-54,Thursday
+318773403480,635679643,silverrruns,27471,Minecraft,221,2026-12-03T02:23:43Z,en,"['Speedrun', 'English']",2026-12-03,10-20-54,Thursday
+322702855131,137182419,kitsune_eve,509658,Just Chatting,220,2026-12-03T01:01:40Z,en,"['English', 'Canadian', 'Vtuber', 'LGBTQIA', 'Dyslexia', 'Chatty', 'girlfailure', 'brat', 'foxgirl', 'notdiagnosedbutprettysure']",2026-12-03,10-20-54,Thursday
+320127125079,473739345,gryffinn,21779,League of Legends,220,2026-12-02T23:14:48Z,en,"['English', 'CHALLENGER', 'jungler', 'leagueoflegends', 'Rank1', 'LCS']",2026-12-03,10-20-54,Thursday
+320128795223,21270244,snip3down,511224,Apex Legends,220,2026-12-03T01:49:23Z,en,"['English', 'apex']",2026-12-03,10-20-54,Thursday
+321414610910,23559981,djayyams,24241,FINAL FANTASY XIV ONLINE,220,2026-12-02T19:56:04Z,en,"['GTA6', 'ViceCity', 'Chapter3', 'PsychoRun', 'SecondPlaythrough', 'CriminalProfile', 'DarkEnding', 'SeasonOfGive', 'Chaos', 'StoryMode']",2026-12-03,10-20-54,Thursday
+321475804124,482185130,aquaivy_asmr,509659,ASMR,220,2026-12-02T06:06:57Z,en,"['English', 'findom', 'goddess', 'asmr', 'earlicking', 'paypig', 'walletdrain', 'mommy', 'egirl', 'Milkmas']",2026-12-03,10-20-54,Thursday
+319463109479,267202503,nebelspalterr,1867279146,Grand Theft Auto VI,220,2026-12-02T21:30:27Z,de,"['Deutsch', 'Anime', 'Cozy', 'latenight', 'rage', 'SafeSpace', 'Variety', 'funny', 'nachtaktiv', 'Community']",2026-12-03,10-20-54,Thursday
+322704610011,91137296,tobiasfate,21779,League of Legends,220,2026-12-03T02:29:13Z,en,"['English', 'Gangplank', 'TwistedFate', 'Graves', 'Bilgewater', 'Variety']",2026-12-03,10-20-54,Thursday
+319798042740,438686523,trollzinha,386821,Black Desert,219,2026-12-01T19:31:48Z,pt,"['Português', 'DropsAtivados', 'English', 'Español', 'Русский', 'VtuberBR', 'ภาษาไทย', '日本語', 'Vtuber', '中文']",2026-12-03,10-20-54,Thursday
+322529908697,178183255,maddynf,33214,Fortnite,219,2026-12-03T00:09:09Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322570984794,182867055,hollywoodbob,18122,World of Warcraft,218,2026-12-02T19:18:57Z,en,"['English', 'UnPro', 'RockHard', 'FPS', 'BestStreamSniperAccuser', 'BotPounder', 'VoiceActing', 'Funny', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322572144986,638492146,basilwoof,509660,Art,217,2026-12-02T21:00:22Z,en,"['Vtuber', 'Art', 'Anime', 'Oaf', 'Himbo', 'Dog', 'NoGenerativeAI', 'English', 'Stooge', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322574559450,158905158,shartcandy,2132205352,Deadlock,217,2026-12-03T00:00:33Z,en,"['English', 'borderline', 'gay', 'LGBTQ', 'arianagrande', 'sloancameron', 'venturecosplay', 'wadna', 'nosabo', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319807241204,113969037,dcosta,509658,Just Chatting,217,2026-12-02T19:06:20Z,pt,"['Português', 'English', 'Gtav', 'Grota', 'Pavuna', 'Travessia', 'Dcosta', 'gta6', 'gta6gameplay', 'GTA']",2026-12-03,10-20-54,Thursday
+319580646757,1533239625,spear_shot247,499973,Always On,217,2026-12-02T15:07:20Z,en,"['Rerun', 'VOD']",2026-12-03,10-20-54,Thursday
+321419381726,457745143,queen_pwnzalot,71375,Star Citizen,217,2026-12-03T01:17:09Z,en,['English'],2026-12-03,10-20-54,Thursday
+319741799413,233392163,hyoogplays,19619,Tibia,217,2026-12-02T12:46:56Z,pt,"['Português', 'pokexgames', 'pokemon', 'poketibia']",2026-12-03,10-20-54,Thursday
+322701436891,182720053,cbear3,464339927,ARC Raiders,217,2026-12-02T23:34:41Z,en,"['English', 'funny', 'Competitive', 'chill']",2026-12-03,10-20-54,Thursday
+322702954459,410088668,massmachine5000,515025,Overwatch,215,2026-12-03T01:06:48Z,en,"['English', 'DropsEnabeled', 'drops', 'LurkersWelcome', 'funny', 'LGBTQ', 'LGBTQFriendly', 'PlayingwithViewers', 'overwatch']",2026-12-03,10-20-54,Thursday
+321482891356,24196062,maldiva,18122,World of Warcraft,215,2026-12-02T21:53:27Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322577081690,40661821,armintf,386821,Black Desert,215,2026-12-03T02:20:06Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+322572772954,143074087,fattymcfatfuh,1478650472,Call of Duty: Modern Warfare 4,215,2026-12-02T21:55:07Z,en,['English'],2026-12-03,10-20-54,Thursday
+321484926684,26760353,panoots,614806865,Hello Kitty Island Adventure,215,2026-12-03T00:00:14Z,en,"['English', 'nintendo', 'funny', 'switch', 'panoots', 'variety', 'PC', 'Edutainment', 'Retro', 'pcgaming']",2026-12-03,10-20-54,Thursday
+322574601050,517656934,speakupkj,509658,Just Chatting,215,2026-12-03T00:02:39Z,en,"['Black', 'music', 'IRL', 'English', 'discord', 'Basketball', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319660725110,1201751945,misuki_star,509658,Just Chatting,215,2026-12-03T02:21:48Z,es,"['Español', 'Vtuber', 'Anime', 'VtuberES', 'Latino', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+316402237161,40301856,hazvsrpg,66082,Games + Demos,215,2026-12-03T00:15:34Z,en,"['NewZealand', 'RPG', 'ADHD', 'slowplay', 'Completionist', '100Percent', 'English', 'NoSpoilersNoBackseating', 'ImmersiveGameplay', 'survival']",2026-12-03,10-20-54,Thursday
+319585247205,544788954,cpentagon,512710,Call of Duty: Warzone,214,2026-12-02T19:51:40Z,de,"['Deutsch', 'WSOW', 'mw4', 'warzone', 'modernwarfare4', 'cod', 'cpentagon', 'MW4Beta', 'winchallenge', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+322530838489,616176693,itz_reported,1867279146,Grand Theft Auto VI,214,2026-12-03T01:00:09Z,en,"['gta6', 'GTA5Online', 'English', 'gta', 'gtavRP', 'gta5funny', 'GTARPLIVE', 'GTA5', 'gtaonline']",2026-12-03,10-20-54,Thursday
+319743564405,38548231,malena0202,1867279146,Grand Theft Auto VI,214,2026-12-02T17:53:53Z,pt,"['LGBT', 'Português', 'Gamer', 'Streamer', 'Aposentada', 'minecraft', 'arkanis']",2026-12-03,10-20-54,Thursday
+321486419932,156918454,maplechicken,509658,Just Chatting,214,2026-12-03T01:10:17Z,en,"['Vtuber', 'Kitsune', 'CozyChaos', 'feet', 'Canadian', 'lewdtuber', 'HagTuber', 'UNC', 'NeuroSpicy', 'English']",2026-12-03,10-20-54,Thursday
+319812782452,535062433,bolenquebtw,498566,Slots,214,2026-12-03T02:45:55Z,en,"['gambling', 'slotscasino', 'English']",2026-12-03,10-20-54,Thursday
+320127202135,124494583,peterpark,509658,Just Chatting,214,2026-12-02T23:24:31Z,en,"['English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319660888310,728110730,ortivatzz,498566,Slots,214,2026-12-03T02:36:38Z,es,"['Español', 'Chile', 'Argentina', 'slots']",2026-12-03,10-20-54,Thursday
+321419354846,823473652,wifellc,509658,Just Chatting,213,2026-12-03T01:15:56Z,en,"['forsen', 'xqc', 'English', 'divvity', 'freaky', 'Irish', 'variety', 'brazil', 'Linux', 'Australia']",2026-12-03,10-20-54,Thursday
+321485521244,1027031431,toxinaaaz,509658,Just Chatting,213,2026-12-03T00:29:14Z,es,"['Español', 'reaccionando', 'toxina', 'toxinaaaz', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+319646940774,104681292,arnulfvonkawau,509658,Just Chatting,213,2026-12-02T19:08:44Z,de,"['Österreich', 'Deutsch', 'chill', 'Gemütlich', 'Mittelalter', 'Fantasy', 'DropsAktiviert']",2026-12-03,10-20-54,Thursday
+322575933402,145151151,americandad,1753787976,ROB RUN,213,2026-12-03T01:18:41Z,en,"['English', 'funny', 'comedian', 'Boomer', 'handsome', 'notfamilyfriendly']",2026-12-03,10-20-54,Thursday
+321482189276,69599769,captainrichard,1867279146,Grand Theft Auto VI,212,2026-12-02T20:57:45Z,en,"['AMA', 'Comedy', 'English', 'Helpful', 'NoSpoilers', 'Variety', 'GTA6', 'GrandTheftAutoVI']",2026-12-03,10-20-54,Thursday
+319810474612,433181760,enchantingbunny,509659,ASMR,212,2026-12-03T00:00:43Z,en,"['English', 'PortuguêsBR', 'ASMR', 'NoLicking', 'SleepAid', 'relaxing', 'LurkerFriendly', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+321485978716,564302532,metapodparapresidente,1867279146,Grand Theft Auto VI,212,2026-12-03T00:52:20Z,es,"['VICE', 'CITY', 'gta6', 'Español']",2026-12-03,10-20-54,Thursday
+322698560475,45143025,poach,1753787976,ROB RUN,212,2026-12-02T19:03:47Z,en,"['English', 'Competitive', 'Pro', 'Chill', 'FPS', 'drops', 'Educational', 'ExtractionShooter']",2026-12-03,10-20-54,Thursday
+321484335708,817301617,khloecosmos,65876,Cyberpunk 2077,211,2026-12-02T23:28:17Z,en,"['Friendly', 'Horror', 'English', 'happy', 'Space', 'cyberpunk', 'TogetherForGood', 'SeasonofGive', 'AnonymousFollows', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+320128819671,223382383,everythingnowshow,1000178598,Football Manager 27,211,2026-12-03T01:51:24Z,en,"['improv', 'comedy', 'interactive', 'playingwithviewers', 'irl', 'roleplay', 'English', 'Creative']",2026-12-03,10-20-54,Thursday
+317361922517,601488505,a1r1sh,509658,Just Chatting,211,2026-12-02T21:32:44Z,ru,"['Русский', 'DropsВключены', 'девушка', 'фильмы', 'общение']",2026-12-03,10-20-54,Thursday
+319811927284,181077473,gaules,1867279146,Grand Theft Auto VI,211,2026-12-03T01:33:06Z,pt,['Português'],2026-12-03,10-20-54,Thursday
+319640986470,663103118,visky,1867279146,Grand Theft Auto VI,211,2026-12-02T10:16:43Z,de,['Deutsch'],2026-12-03,10-20-54,Thursday
+316804681458,252257695,sonic10j,515025,Overwatch,210,2026-12-03T00:20:26Z,ja,"['日本語', 'genjimain']",2026-12-03,10-20-54,Thursday
+318772912984,664168605,asheliarinkou,24241,FINAL FANTASY XIV ONLINE,210,2026-12-03T01:20:24Z,en,"['phaseconnect', 'vtuber', 'anime', 'adhd', 'English', 'FinalFantasy']",2026-12-03,10-20-54,Thursday
+321416489950,82603912,deku,2132205352,Deadlock,210,2026-12-02T22:34:11Z,en,"['English', 'spanish', 'depressed', 'fps', 'Zangief', 'TallestStreamer']",2026-12-03,10-20-54,Thursday
+318547792484,53567674,miikelmst,1867279146,Grand Theft Auto VI,210,2026-12-02T23:00:54Z,es,"['españa', 'español', 'miikelmst', 'futchampions', 'Español', 'TOTY', 'fc27', 'fc27packopening', 'fc27futchampion', 'FC27ESPAÑOL']",2026-12-03,10-20-54,Thursday
+316866765043,983789976,sawaa0816,513143,Teamfight Tactics,210,2026-12-02T20:44:42Z,zh,"['掛台', '中文', '遊戲', '聊天', '爆音', '戀愛粉滾', '反差', 'Vtype', '台語']",2026-12-03,10-20-54,Thursday
+318012845303,808496027,cliptis,515024,Diablo IV,210,2026-12-02T21:37:20Z,en,"['Newplayerfriendly', 'gaming', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+317399844566,85128009,surprise011,464339927,ARC Raiders,209,2026-12-02T23:35:46Z,ru,"['Русский', 'аниме', 'наруто', 'общение', 'Английский', 'arcraiders', 'аркрайдерс', 'арк']",2026-12-03,10-20-54,Thursday
+318012551159,185574861,gorilla,1282866981,Delta Force,209,2026-12-02T20:21:36Z,en,"['deltaforce', 'fps', 'english', 'English', 'DropsEnabled']",2026-12-03,10-20-54,Thursday
+319748042741,69671402,ilonqueen,509658,Just Chatting,209,2026-12-03T01:21:38Z,es,"['Español', 'DropsActivados']",2026-12-03,10-20-54,Thursday
+315772441072,824564628,uzacc,509658,Just Chatting,209,2026-12-03T02:29:43Z,zh,"['中文', '启用掉宝']",2026-12-03,10-20-54,Thursday
+321397476446,535981997,bowuh,1889057295,Muck,209,2026-12-01T17:00:13Z,en,"['English', 'minecraft', 'civilization', 'SMP', 'UHC', 'MSMP', 'moneysmp', 'MSMP', 'StrengthSMP', 'StrengthTrials']",2026-12-03,10-20-54,Thursday
+322576631514,857933703,notoxic8,511399,Super Mario Maker 2,208,2026-12-03T01:57:21Z,es,"['SuperMarioMaker2', 'marioworld', 'Mario3DWorld', 'mariobros', 'SuperMarioBros3', 'NintendoSwitch', 'Español']",2026-12-03,10-20-54,Thursday
+322702608859,41362305,nescardinality,27284,Retro,208,2026-12-03T00:49:20Z,en,"['English', 'NES', 'Speedrunning', 'OriginalHardware']",2026-12-03,10-20-54,Thursday
+319747709685,1434471808,elyoon399,1267582829,Aniimo,208,2026-12-03T00:54:54Z,es,"['English', 'Español', 'supervivencia', 'shotter', 'RPG', 'salvarelmundo']",2026-12-03,10-20-54,Thursday
+319584672229,1468973220,miladeva,509672,IRL,207,2026-12-02T19:17:49Z,en,"['girl', 'game', 'English', 'Україна']",2026-12-03,10-20-54,Thursday
+317399323862,496989608,zeliboba_zz,1393304883,Mir Tankov,207,2026-12-02T20:48:16Z,ru,['Русский'],2026-12-03,10-20-54,Thursday
+322701905371,207629298,ryantheninja_,491931,Escape from Tarkov,207,2026-12-03T00:04:31Z,en,['English'],2026-12-03,10-20-54,Thursday
+321419036126,656385382,degen_lotus,499634,Crypto,207,2026-12-03T01:00:40Z,en,['English'],2026-12-03,10-20-54,Thursday
+318771241432,28627097,hyf1re,32502,World of Warships,206,2026-12-02T20:56:49Z,en,"['English', 'Welcoming', 'Chill', 'Playwithviewers', 'goodvibes', 'youtube']",2026-12-03,10-20-54,Thursday
+320127091031,422296368,misslalavt,1288749557,Dressmaker (2026),206,2026-12-02T23:10:30Z,en,"['English', 'Vtuber', 'PuertoRican', 'ADHD', 'TwitchAmbassador', 'Latina', 'vintage', 'NoBackseatingUnlessAsked', 'NoSpoilers']",2026-12-03,10-20-54,Thursday
+319658813430,205732812,guhstrik,29452,Virtual Casino,206,2026-12-02T23:54:14Z,pt,"['Português', 'Reposição']",2026-12-03,10-20-54,Thursday
+322703328475,1435464403,ryebreadyummy,509672,IRL,206,2026-12-03T01:27:18Z,en,"['English', 'interactiveStreamer', 'gaming', 'Community', 'justchattıng', 'Glassesguy', 'Nerd', 'Catboy', 'LeonKennedy']",2026-12-03,10-20-54,Thursday
+321478226140,123613960,derna,516575,VALORANT,206,2026-12-02T12:59:50Z,en,"['English', 'women', 'Anniversary', 'gamergirl', 'egirl', 'comfy', 'cozy', 'chatty', 'LGBTQ']",2026-12-03,10-20-54,Thursday
+320127435479,538506717,marinemammalrescue,272263131,"Animals, Aquariums, and Zoos",206,2026-12-02T23:50:42Z,en,"['Animals', 'ASMRvisual', '24HourStream', 'Wildlife', 'FamilyFriendly', 'wholesome', 'English', 'DropsEnabled', 'Rerun']",2026-12-03,10-20-54,Thursday
+318014132087,51032629,moohoodles,509670,Science & Technology,206,2026-12-03T02:16:01Z,en,"['English', 'ADHD', 'ClosedCaptions', 'Educational', 'Chatty', 'Astronomy', 'Space', 'scicomm', 'wowforever']",2026-12-03,10-20-54,Thursday
+319812483828,160062337,shelao,498566,Slots,206,2026-12-03T02:18:51Z,es,['Español'],2026-12-03,10-20-54,Thursday
+321482191708,217965779,punz,516575,VALORANT,206,2026-12-02T20:57:57Z,en,['English'],2026-12-03,10-20-54,Thursday
+319742342773,35782417,denissnidertv,18122,World of Warcraft,206,2026-12-02T14:39:32Z,pt,"['Português', 'wow', 'WorldfofWarcraft', 'fivem', 'GTAVFiveM', 'gta', 'gtavi', 'DropsAtivados']",2026-12-03,10-20-54,Thursday
+316292444626,1299621329,samdawggg01_tlc,33214,Fortnite,205,2026-12-03T01:10:17Z,en,"['ADHDStreamer', 'English', 'chill', 'Relax', 'hype', 'Hyper', 'cod', 'ADHD', 'bo7multiplayer', 'fun']",2026-12-03,10-20-54,Thursday
+316803629426,464480572,nukomaro2020,272263131,"Animals, Aquariums, and Zoos",205,2026-12-02T16:27:43Z,ja,"['日本語', 'Drops有効']",2026-12-03,10-20-54,Thursday
+318772042072,21418609,sirlarr,1867279146,Grand Theft Auto VI,205,2026-12-02T23:13:09Z,en,"['English', 'cybergaming', 'CYBERGAMING', 'GamerTime', 'soapopera']",2026-12-03,10-20-54,Thursday
+321487485404,121434862,deskies_,490948,The Isle,205,2026-12-03T02:01:26Z,en,"['English', '420friendly', 'alien', 'VTuber', 'MonsterLover', 'loudwarning', 'PlayingWithViwers', 'CursesALot']",2026-12-03,10-20-54,Thursday
+321488869852,961105682,xkarutaclanx,66082,Games + Demos,204,2026-12-03T03:08:21Z,en,"['English', 'Horror', 'jumpscare', 'scary', 'funny', 'funny', 'AwesomeGamer', 'mustsee']",2026-12-03,10-20-54,Thursday
