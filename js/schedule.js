@@ -1,22 +1,181 @@
+const ALL_VALUE = 'ALL';
 let DATA = null;
+let PERIODS = null;              // schedule_periods.json: per-snapshot building blocks (null if the file is missing)
 let currentMode = 'time_of_day';  // default view: streamer-local time of day
 let currentCountry = 'ALL';
+let currentYear = ALL_VALUE;      // Year / Month / Date dropdowns (default = the latest day collected)
+let currentMonth = ALL_VALUE;
+let currentDate = ALL_VALUE;
 
-DataStore.data().then(d => {
+/* schedule_periods.json is optional: without it the board still works exactly as
+   before (whole dataset) and the Year/Month/Date row is simply hidden. */
+const periodsFile = fetch('schedule_periods.json')
+  .then(r => (r.ok ? r.json() : null))
+  .catch(() => null);
+
+Promise.all([DataStore.data(), periodsFile]).then(([d, periods]) => {
   DATA = d;
+  PERIODS = periods && periods.snapshots && periods.snapshots.length ? periods : null;
   renderLatestUpdate(DATA);
 
   renderCountrySelect();
   renderExplanations();
+  initPeriodControls();
   renderBoard();
   bindControls();
   GRDownload.attach(document.getElementById('boardHost'), {
     title: () => t('sched.dl_title'),
-    subtitle: () => `${currentMode === 'standardized' ? 'UTC' : t('common.local')}${currentCountry === 'ALL' ? '' : ' · ' + currentCountry}`,
+    subtitle: () => `${currentMode === 'standardized' ? 'UTC' : t('common.local')}${currentCountry === 'ALL' ? '' : ' · ' + currentCountry} · ${periodKey()}`,
     png: boardPng,
     csv: boardCsv,
   });
 });
+
+/* ---------- Year / Month / Date ----------
+   Dates follow the COLLECTION date (collector clock), the same basis the Deep Analysis
+   dropdowns use. Only dates that really have snapshots are offered. */
+function periodDates() {
+  return [...new Set(PERIODS.snapshots.map(s => s[0]))].sort();
+}
+function periodYears() {
+  return [...new Set(periodDates().map(d => d.slice(0, 4)))];
+}
+function periodMonths(year) {
+  return [...new Set(periodDates().filter(d => d.startsWith(year + '-')).map(d => d.slice(5, 7)))];
+}
+function periodDays(year, month) {
+  return periodDates().filter(d => d.startsWith(`${year}-${month}-`)).map(d => d.slice(8, 10));
+}
+
+function initPeriodControls() {
+  const box = document.getElementById('boardPeriodControls');
+  const hint = document.getElementById('boardPeriodHint');
+  if (!PERIODS) {
+    box.hidden = true;
+    hint.hidden = true;
+    return;
+  }
+  // Default: the latest day that has data.
+  const latest = periodDates().pop();
+  currentYear = latest.slice(0, 4);
+  currentMonth = latest.slice(5, 7);
+  currentDate = latest.slice(8, 10);
+  renderYearSelect();
+  renderMonthSelect();
+  renderDateSelect();
+  bindPeriodControls();
+}
+
+function renderYearSelect() {
+  const select = document.getElementById('boardYearSelect');
+  select.innerHTML = `<option value="${ALL_VALUE}">${t('ins.all_years')}</option>` +
+    periodYears().map(y => `<option value="${y}">${y}</option>`).join('');
+  select.value = currentYear;
+}
+
+function renderMonthSelect() {
+  const select = document.getElementById('boardMonthSelect');
+  const months = currentYear === ALL_VALUE ? [] : periodMonths(currentYear);
+  select.disabled = currentYear === ALL_VALUE;     // a month only means something inside a year
+  select.innerHTML = `<option value="${ALL_VALUE}">${t('ins.all_months')}</option>` +
+    months.map(m => `<option value="${m}">${localeMonthName(parseInt(m, 10) - 1) || m}</option>`).join('');
+  select.value = months.includes(currentMonth) ? currentMonth : ALL_VALUE;
+  currentMonth = select.value;
+}
+
+function renderDateSelect() {
+  const select = document.getElementById('boardDateSelect');
+  const disabled = currentYear === ALL_VALUE || currentMonth === ALL_VALUE;
+  const days = disabled ? [] : periodDays(currentYear, currentMonth);
+  select.disabled = disabled;
+  select.innerHTML = `<option value="${ALL_VALUE}">${t('sched.all_dates')}</option>` +
+    days.map(d => {
+      const dow = new Date(Date.UTC(+currentYear, +currentMonth - 1, +d)).getUTCDay();   // 0 = Sunday
+      return `<option value="${d}">${dayShortLabel(DAY_ORDER[(dow + 6) % 7])} ${parseInt(d, 10)}</option>`;
+    }).join('');
+  select.value = days.includes(currentDate) ? currentDate : ALL_VALUE;
+  currentDate = select.value;
+}
+
+function bindPeriodControls() {
+  document.getElementById('boardYearSelect').addEventListener('change', e => {
+    currentYear = e.target.value;
+    currentMonth = ALL_VALUE;
+    currentDate = ALL_VALUE;
+    renderMonthSelect();
+    renderDateSelect();
+    renderBoard();
+  });
+  document.getElementById('boardMonthSelect').addEventListener('change', e => {
+    currentMonth = e.target.value;
+    currentDate = ALL_VALUE;
+    renderDateSelect();
+    renderBoard();
+  });
+  document.getElementById('boardDateSelect').addEventListener('change', e => {
+    currentDate = e.target.value;
+    renderBoard();
+  });
+}
+
+/* "2026-10-29" / "2026-10" / "2026" / "all" -- the date prefix the dropdowns resolve to. */
+function periodKey() {
+  if (!PERIODS || currentYear === ALL_VALUE) return 'all';
+  if (currentMonth === ALL_VALUE) return currentYear;
+  if (currentDate === ALL_VALUE) return `${currentYear}-${currentMonth}`;
+  return `${currentYear}-${currentMonth}-${currentDate}`;
+}
+
+function periodSnapshots() {
+  const key = periodKey();
+  return key === 'all' ? PERIODS.snapshots : PERIODS.snapshots.filter(s => s[0] === key || s[0].startsWith(key + '-'));
+}
+
+/* Rebuilds the same numbers EDA.py's _compute_schedule_stats writes into data.json, but for any
+   subset of snapshots: per snapshot, viewers / streamers in each day x hour cell (one ratio per
+   pull), then the average of those ratios over the snapshots in the period. */
+function computeSchedule(snaps, mode, countryName) {
+  const local = mode === 'time_of_day';
+  const cIdx = countryName && countryName !== 'ALL' ? PERIODS.countries.indexOf(countryName) : -1;
+  if (countryName && countryName !== 'ALL' && cIdx < 0) return {};
+  const cells = new Map(), days = new Map(), hours = new Map();
+  const add = (map, key, v, st) => {
+    const a = map.get(key) || { ratio: 0, n: 0, st: 0, v: 0 };
+    a.ratio += v / st; a.n += 1; a.st += st; a.v += v;
+    map.set(key, a);
+  };
+  snaps.forEach(([, utcDay, utcHour, rows]) => {
+    const c = new Map(), d = new Map(), h = new Map();
+    const bump = (map, key, v, st) => { const a = map.get(key) || [0, 0]; a[0] += v; a[1] += st; map.set(key, a); };
+    rows.forEach(([ci, ld, lh, v, st]) => {
+      if (cIdx >= 0 && ci !== cIdx) return;
+      const dd = local ? ld : utcDay, hh = local ? lh : utcHour;
+      bump(c, dd * 24 + hh, v, st); bump(d, dd, v, st); bump(h, hh, v, st);
+    });
+    c.forEach(([v, st], k) => { if (st > 0) add(cells, k, v, st); });
+    d.forEach(([v, st], k) => { if (st > 0) add(days, k, v, st); });
+    h.forEach(([v, st], k) => { if (st > 0) add(hours, k, v, st); });
+  });
+  if (!cells.size) return {};
+
+  const r1 = x => Math.round(x * 10) / 10;
+  let bestDay = null, bestDayRatio = -Infinity;
+  DAY_ORDER.forEach((name, i) => {
+    const a = days.get(i);
+    if (a && a.ratio / a.n > bestDayRatio) { bestDayRatio = a.ratio / a.n; bestDay = name; }
+  });
+  let bestHour = null, bestHourRatio = -Infinity;
+  for (let hh = 0; hh < 24; hh++) {
+    const a = hours.get(hh);
+    if (a && a.ratio / a.n > bestHourRatio) { bestHourRatio = a.ratio / a.n; bestHour = hh; }
+  }
+  const heatmap = [];
+  cells.forEach((a, k) => heatmap.push({
+    day: DAY_ORDER[Math.floor(k / 24)], hour: k % 24,
+    ratio: r1(a.ratio / a.n), n: a.n, streamers: r1(a.st / a.n), viewers: Math.round(a.v / a.n),
+  }));
+  return { best_day_overall: bestDay, best_hour_overall: bestHour, heatmap };
+}
 
 function renderCountrySelect() {
   const select = document.getElementById('countrySelect');
@@ -26,13 +185,20 @@ function renderCountrySelect() {
   select.value = currentCountry;
 }
 
+const scheduleCache = {};
 function currentSchedule() {
-  const sched = DATA.schedule || {};
-  if (currentCountry !== 'ALL') {
-    const countryData = (sched.by_country || {})[currentCountry];
-    if (countryData) return countryData[currentMode] || {};
+  // Whole dataset (or no period file): the precomputed numbers in data.json, exactly as before.
+  if (!PERIODS || periodKey() === 'all') {
+    const sched = DATA.schedule || {};
+    if (currentCountry !== 'ALL') {
+      const countryData = (sched.by_country || {})[currentCountry];
+      if (countryData) return countryData[currentMode] || {};
+    }
+    return sched[currentMode] || {};
   }
-  return sched[currentMode] || {};
+  const key = `${periodKey()}|${currentMode}|${currentCountry}`;
+  if (!(key in scheduleCache)) scheduleCache[key] = computeSchedule(periodSnapshots(), currentMode, currentCountry);
+  return scheduleCache[key];
 }
 
 /* Static explanations whose numbers come from the real collection coverage
@@ -64,6 +230,13 @@ function renderBoard() {
   const sched = currentSchedule();
   const isLocal = currentMode === 'time_of_day';
   const regionLabel = currentCountry === 'ALL' ? '' : ` \u2014 ${currentCountry}`;
+
+  if (PERIODS) {
+    const key = periodKey();
+    const label = key === 'all' ? t('ins.showing_all') : t('ins.showing', { label: key });
+    const nSnaps = periodSnapshots().length;
+    document.getElementById('boardPeriodCurrent').textContent = `${label} · ${t('sched.period_snaps', { n: nSnaps })}`;
+  }
 
   document.getElementById('bestHourLabel').textContent = isLocal ? t('sched.best_hour_local') : t('sched.best_hour_utc');
   document.getElementById('modeNote').textContent = (isLocal ? t('sched.note.local') : t('sched.note.utc')) + regionLabel;
@@ -99,7 +272,7 @@ function renderBoard() {
       const hh = String(h).padStart(2, '0');
       let tip;
       if (c == null) {
-        tip = isLocal ? t('sched.tip_nodata_local', { day: dayShortLabel(day), hour: hh }) : t('sched.tip_nodata_utc', { day: dayShortLabel(day), hour: hh });
+        tip = t('sched.tip_nodata');   // "There were no streaming during this time"
       } else {
         tip = t('sched.tip', { day: dayShortLabel(day), hour: hh, clock, ratio: localeNumber(Math.round(c.ratio)), n: c.n }) + (c.n <= 1 ? t('sched.tip_weak') : '');
       }
@@ -113,14 +286,14 @@ function renderBoard() {
 /* ---- exporters for the heatmap (a CSS grid, so it has its own PNG/CSV) ---- */
 function boardCsv() {
   const sched = currentSchedule();
-  const rows = [['day', 'hour', 'clock', 'region', 'viewers_per_streamer', 'n_snapshots', 'avg_streamers', 'avg_viewers']];
+  const rows = [['day', 'hour', 'clock', 'region', 'viewers_per_streamer', 'n_snapshots', 'avg_streamers', 'avg_viewers', 'period']];
   const lookup = {};
   (sched.heatmap || []).forEach(h => { lookup[`${h.day}|${h.hour}`] = h; });
   DAY_ORDER.forEach(day => {
     for (let h = 0; h < 24; h++) {
       const c = lookup[`${day}|${h}`];
       rows.push([day, h, currentMode === 'standardized' ? 'UTC' : 'local', currentCountry,
-        c ? c.ratio : '', c ? c.n : 0, c ? c.streamers : '', c ? c.viewers : '']);
+        c ? c.ratio : '', c ? c.n : 0, c ? c.streamers : '', c ? c.viewers : '', periodKey()]);
     }
   });
   return rows;

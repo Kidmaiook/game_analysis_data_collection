@@ -1007,6 +1007,55 @@ def build_schedule_recommendations(df_twitch_time):
     return schedule
 
 
+def build_schedule_snapshots(df_twitch_time):
+    """Compact per-snapshot table behind the Signal Board's Year / Month / Date dropdowns.
+
+    data.json already holds the board for the WHOLE dataset. To redraw it for any
+    single day / month / year the browser needs the building blocks instead, so for
+    every snapshot (one Twitch pull) this keeps, per broadcast country:
+        [country_index, streamer-local weekday index, streamer-local hour, viewers, streamers]
+    plus the snapshot's collector date and its UTC weekday index + hour (the UTC cell is
+    the same for every stream in a pull). The page then does exactly what
+    _compute_schedule_stats does here: viewers / streamers per snapshot per cell,
+    averaged over the snapshots in the chosen period. (A streamer only ever sits in one
+    country/cell per pull, so summing per-country streamer counts equals the unique count.)
+    Dates follow the COLLECTION date (collector clock), like the Deep Analysis dropdowns."""
+    df = df_twitch_time.dropna(subset=['snapshot_utc']).copy()
+    if df.empty:
+        return {}
+    countries = sorted(df['country'].unique())
+    c_idx = {c: i for i, c in enumerate(countries)}
+    d_idx = {d: i for i, d in enumerate(DAY_ORDER)}
+
+    cells = df.groupby(['snapshot_id', 'country', 'day_of_week_local', 'hour_local']).agg(
+        viewers=('viewer_count', 'sum'), streamers=('user_id', 'nunique')).reset_index()
+    rows_by_snap = {}
+    for r in cells.itertuples(index=False):
+        rows_by_snap.setdefault(r.snapshot_id, []).append(
+            [c_idx[r.country], d_idx[r.day_of_week_local], int(r.hour_local), int(r.viewers), int(r.streamers)])
+
+    snaps = df.drop_duplicates('snapshot_id')[['snapshot_id', 'snapshot_utc', 'date', 'day_of_week', 'hour']]
+    snaps = snaps.sort_values('snapshot_utc')
+    return {
+        'days': list(DAY_ORDER),
+        'countries': countries,
+        'snapshots': [
+            [str(r.date), d_idx[r.day_of_week], int(r.hour), rows_by_snap.get(r.snapshot_id, [])]
+            for r in snaps.itertuples(index=False)
+        ],
+    }
+
+
+def export_schedule_periods(payload, generated_at, out_path):
+    if not payload:
+        return
+    payload = dict(payload, generated_at=generated_at.isoformat())
+    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+    with open(out_path, 'w') as f:
+        json.dump(payload, f, separators=(',', ':'), allow_nan=False)
+    print(f"Wrote {len(payload['snapshots'])} snapshots for the Signal Board date dropdowns to {out_path}")
+
+
 def _stack_by_game(df_time, axis_col, axis_values):
     """Consistent top-5-games-by-total-viewership + 'Others' stack across a
     given axis (day-of-week or hour-of-day), so the resulting chart keeps
@@ -1495,6 +1544,8 @@ def run_analysis():
     games = build_game_recommendations(df_twitch_time, fact_table, game_info)
     games = compute_opportunity_scores(games)
     schedule = build_schedule_recommendations(df_twitch_time)
+    export_schedule_periods(build_schedule_snapshots(df_twitch_time), generated_at,
+                            os.path.join(SITE_DIR, 'schedule_periods.json'))
     gpu_market = build_gpu_market(gpu, GPU_ASSETS_DIR)
     meta = {
         'months_covered': sorted(fact_table['year_month'].unique().tolist()),
